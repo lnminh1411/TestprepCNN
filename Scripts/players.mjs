@@ -1,4 +1,4 @@
-// Who is playing: people active in the last 5 minutes, then everyone with their tests. Only reads.
+// Who is playing now, who played earlier, and who joined but left early. Only reads.
 // node --env-file=.env.local Scripts/players.mjs
 import { neon } from '@neondatabase/serverless';
 
@@ -19,10 +19,24 @@ const [people, tests] = await sql.transaction([
 ], { readOnly: true });
 
 const time = (d) => new Date(d).toLocaleString('vi', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'short', timeStyle: 'short' });
-console.log(`Active in the last 5 minutes: ${people.filter((p) => p.active).length}. All: ${people.length}, with a name: ${people.filter((p) => p.name).length}.\n`);
+const MIN_ANSWERS = 3; // fewer means someone who joined and left, or only just started
+const groups = { playing: [], played: [], brief: [] };
+let visits = 0;
 for (const p of people) {
-  console.log(`${p.active ? '* ' : '  '}${p.name ?? '(no name)'}, last seen ${time(p.last)}`);
-  for (const t of tests.filter((x) => x.browser === p.browser)) {
-    console.log(`      ${t.test}: ${t.answered ?? 0} answered, ${t.correct ?? 0} right first time${t.score == null ? '' : `, best ${t.score} points (${t.pct}%)`}`);
-  }
+  p.tests = tests.filter((t) => t.browser === p.browser);
+  const answered = p.tests.reduce((n, t) => n + (t.answered ?? 0), 0);
+  if (!answered && !p.name) visits++;
+  else groups[answered < MIN_ANSWERS ? 'brief' : p.active ? 'playing' : 'played'].push(p);
 }
+const list = (title, group) => {
+  console.log(`${title}: ${group.length}`);
+  for (const p of group) {
+    console.log(`  ${p.name ?? '(no name)'}, last seen ${time(p.last)}`);
+    for (const t of p.tests) console.log(`      ${t.test}: ${t.answered ?? 0} answered, ${t.correct ?? 0} right first time${t.score == null ? '' : `, best ${t.score} points (${t.pct}%)`}`);
+  }
+  console.log();
+};
+list('Playing now (seen in the last 5 minutes)', groups.playing);
+list('Played earlier', groups.played);
+list(`Left early or just started (under ${MIN_ANSWERS} answers)`, groups.brief);
+console.log(`Opened a test page only: ${visits}`);
