@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350" width="350" height="350">
+<rect width="350" height="350" fill="#fff"/>
+<path stroke="#dde3ea" d="M50 0V350M100 0V350M150 0V350M200 0V350M250 0V350M300 0V350M0 300H350M0 250H350M0 200H350M0 150H350M0 100H350M0 50H350"/>
+<path stroke="#333" stroke-width="2" d="M0 250H350M50 0V350"/>
+<polyline fill="none" stroke="#3b62b8" stroke-width="4" points="30,12 35,36 40,58 45,80 50,100 55,120 60,138 65,156 70,172 75,188 80,202 85,216 90,228 95,240 100,250 105,260 110,268 115,276 120,282 125,288 130,292 135,296 140,298 145,300 150,300 155,300 160,298 165,296 170,292 175,288 180,282 185,276 190,268 195,260 200,250 205,239 210,228 215,216 220,202 225,188 230,172 235,155 240,138 245,119 250,100 255,79 260,58 265,35 270,12"/>
+<circle cx="150" cy="300" r="6" fill="#b83b4b"/><text x="120" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#222">(2; -1)</text>
+<circle cx="50" cy="100" r="6" fill="#b83b4b"/><text x="62" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#222">(0; 3)</text>
+</svg>

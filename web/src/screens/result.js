@@ -6,6 +6,7 @@ import { finalMood, newSession, summary } from '../game/session.js';
 import { showMeme } from '../fun/memes.js';
 import { burst } from '../fun/confetti.js';
 import { play as sound } from '../lib/sound.js';
+import { helpView } from './help.js';
 import { board } from './board.js';
 import { header, footer } from './chrome.js';
 
@@ -21,7 +22,7 @@ export function result(root, test) {
   root.append(
     header(),
     h('main mx-auto w-full max-w-3xl px-4 py-6', null,
-      h('h1 text-center', null, title), h('p text-center text-text-2', null, test.title, s.redo ? ' · Làm lại câu sai' : ''),
+      h('h1 text-center', null, title), h('p text-center text-text-2', null, test.subject && `${test.subject} · `, test.title, s.redo ? ' · Làm lại câu sai' : ''),
       s.isBest && h('p mt-2 text-center font-semibold text-ok', null, 'Kỷ lục mới!'),
       h('div mt-5 flex flex-wrap gap-3', null,
         stat(sum.score.toLocaleString('vi'), 'Điểm'), stat(`${sum.pct}%`, 'Chính xác'), stat(`${sum.correct}/${sum.total}`, 'Câu đúng'), stat(sum.bestStreak, 'Chuỗi dài nhất')),
@@ -37,7 +38,7 @@ export function result(root, test) {
             h('summary flex min-h-12 cursor-pointer items-center gap-3 px-4 py-2', null,
               h('span', { class: ok ? 'text-ok' : 'text-bad' }, icon(ok ? 'checkmark_circle' : 'dismiss_circle', 'filled')),
               h('span min-w-0 grow', { html: rich(q.prompt) }), h('span caption shrink-0', null, ok ? 'Đúng' : r.share > 0 ? `Đúng ${Math.round(r.share * 100)}%` : 'Sai')),
-            h('div border-t border-divider p-4 pl-12', { html: rich(q.explanation ?? 'Câu này chưa có giải thích.') }));
+            h('div border-t border-divider p-4 sm:pl-12', null, helpView(test.slug, q, ['guide', 'image']) ?? 'Câu này chưa có giải thích.'));
         }))),
     footer());
   if (!s.celebrated) {

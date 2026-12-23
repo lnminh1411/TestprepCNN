@@ -1,3 +1,4 @@
+import { leave, reducedMotion } from '../lib/motion.js';
 import userFiles from 'virtual:memes';
 import { h } from '../lib/dom.js';
 import { play } from '../lib/sound.js';
@@ -8,10 +9,12 @@ import a from './pack/a.js';
 import b from './pack/b.js';
 import c from './pack/c.js';
 import d from './pack/d.js';
+import e from './pack/e.js';
 
 const SHOW_MS = 2000;
 const WAIT_MS = 700; // extra time for a picture that is still loading
-const VI_SHARE = 0.3;
+const MIX_SHARE = 0.25; // Vietnamese and English in one caption
+const VI_SHARE = 0.3; // of the others
 // The pack knows exact situations. Emoji, GIPHY and dropped files only know the broad mood.
 const MOOD = {
   right_fast: 'right', right: 'right', right_slow: 'right', comeback: 'right', streak: 'streak', powerup: 'powerup',
@@ -19,13 +22,12 @@ const MOOD = {
   final_high: 'final', final_mid: 'final', final_low: 'final',
 };
 const memes = [
-  ...[...a, ...b, ...c, ...d].map((m) => ({ ...m, art: { kind: 'template' } })),
+  ...[...a, ...b, ...c, ...d, ...e].map((m) => ({ ...m, art: { kind: 'template' } })),
   ...builtIn,
   ...userFiles.map(({ lang, file, caption, moods }) => ({ lang, moods, caption, art: { kind: 'file', file } })),
 ];
 const seen = new Map(); // 'mood:lang' -> memes already used from that pool
 const prepared = new Map(); // mood -> hidden slide waiting for its turn
-const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function draw(mood, lang, random, usable = () => true) {
   const pool = memes.filter((m) => m.lang === lang && (m.on ? m.on === mood : !m.moods || m.moods.includes(MOOD[mood])) && usable(m));
@@ -43,6 +45,7 @@ function draw(mood, lang, random, usable = () => true) {
 }
 
 export function pickMeme(mood, random = Math.random) {
+  if (random() < MIX_SHARE) return draw(mood, 'mix', random);
   const [first, second] = random() < VI_SHARE ? ['vi', 'en'] : ['en', 'vi'];
   return draw(mood, first, random) ?? draw(mood, second, random);
 }
@@ -142,7 +145,8 @@ export function preloadMeme(mood, values) {
   prepared.set(mood, build(still ? emojiFor(mood, meme.lang) : meme, values));
 }
 
-const emojiFor = (mood, lang) => draw(mood, lang, Math.random, (m) => m.art.kind === 'emoji') ?? draw(mood, 'en', Math.random, (m) => m.art.kind === 'emoji');
+const emojiFor = (mood, lang) => // a mixed one has no emoji pool and falls back to English
+  draw(mood, lang, Math.random, (m) => m.art.kind === 'emoji') ?? draw(mood, 'en', Math.random, (m) => m.art.kind === 'emoji');
 
 /** Full-screen meme for 2 seconds. Call preloadMeme earlier, or media has no time to load and an emoji meme is used. */
 export async function showMeme(mood, values) {
@@ -158,10 +162,11 @@ export async function showMeme(mood, values) {
   }
   slide.el.style.visibility = '';
   if (!reducedMotion()) {
+    slide.el.animate({ opacity: [0, 1] }, 120);
     slide.art.start?.();
     slide.glow.animate([{ opacity: 0.15 }, { opacity: 0.6 }], { duration: 250, iterations: Infinity, direction: 'alternate' });
   }
   play('meme');
   await new Promise((done) => setTimeout(done, SHOW_MS));
-  slide.el.remove();
+  leave(slide.el, { scale: 1.05 }, 180).then(() => slide.el.remove()); // not awaited: the next question is drawn behind it
 }

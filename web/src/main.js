@@ -1,5 +1,6 @@
 import './styles.css';
 import { h } from './lib/dom.js';
+import { leave } from './lib/motion.js';
 import { initTheme } from './lib/theme.js';
 import { home } from './screens/home.js';
 
@@ -13,9 +14,10 @@ async function route() {
   const mine = ++turn;
   cleanup?.();
   cleanup = null;
+  const gone = leave(app.firstElementChild);
   const [, slug, screen] = location.hash.replace(/^#\/?/, '').split('/');
   const root = document.createElement('div');
-  root.className = 'flex min-h-dvh flex-col';
+  root.className = 'fade flex min-h-dvh flex-col';
   let done = null;
   if (slug) {
     try {
@@ -29,6 +31,7 @@ async function route() {
         h('div flex justify-center gap-2', null, h('button btn btn-accent', { type: 'button', onclick: () => location.reload() }, 'Tải lại'), h('a btn', { href: '#/' }, 'Về trang chủ'))));
     }
   } else done = home(root);
+  await gone;
   if (mine !== turn) return done?.();
   cleanup = done;
   app.replaceChildren(root);

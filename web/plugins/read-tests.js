@@ -27,9 +27,15 @@ export function readTests(dir) {
   const catalog = sections.map((s) => ({
     title: s.title,
     tests: Object.values(tests).filter((t) => t.section === s.title)
-      .map((t) => ({ slug: t.slug, title: t.title, description: t.description, count: t.questions.filter((q) => q.kind !== 'content').length })),
+      .map((t) => ({ slug: t.slug, title: t.title, subject: t.subject, description: t.description, count: t.questions.filter((q) => q.kind !== 'content').length })),
+    subjects: s.subjects ?? [],
     comingSoon: s.coming_soon ?? [],
   }));
-  for (const t of Object.values(tests)) if (!sections.some((s) => s.title === t.section)) errors.push(`${t.slug}: section "${t.section}" is not in catalog.toml`);
+  for (const s of sections) if (s.subjects !== undefined && !Array.isArray(s.subjects)) errors.push(`catalog.toml: "subjects" of section "${s.title}" must be a list, like ["Hóa học 12"]`);
+  for (const t of Object.values(tests)) {
+    const section = sections.find((s) => s.title === t.section);
+    if (!section) errors.push(`${t.slug}: section "${t.section}" is not in catalog.toml`);
+    else if (t.subject !== null && !section.subjects?.includes(t.subject)) errors.push(`${t.slug}: subject "${t.subject}" is not in "subjects" of section "${t.section}" in catalog.toml`);
+  }
   return { catalog, tests, errors };
 }

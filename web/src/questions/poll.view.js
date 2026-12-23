@@ -27,8 +27,8 @@ export function mount(root, q, ctx) {
       if (!stats?.total) return;
       tiles.forEach((tile, i) => {
         const percent = Math.round((stats.counts[i] / stats.total) * 100);
-        tile.prepend(h('span', { class: 'absolute inset-y-0 left-0 bg-black/20', style: { width: `${percent}%` } }));
-        tile.append(h('span', { class: 'relative ml-auto tabular-nums' }, `${percent}%`));
+        tile.prepend(h('span', { class: 'grow-x absolute inset-y-0 left-0 bg-black/20', style: { width: `${percent}%` } }));
+        tile.append(h('span', { class: 'fade relative ml-auto tabular-nums' }, `${percent}%`));
       });
     },
     destroy() {},

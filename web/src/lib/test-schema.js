@@ -18,6 +18,8 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
   if (!raw.section) errors.push(`${slug}: missing "section"`);
   if (!Array.isArray(raw.questions) || !raw.questions.length) errors.push(`${slug}: needs at least one [[questions]]`);
 
+  const HELP = ['hint', 'guide', 'example_image', 'example_alt'];
+
   const add = (q, id, extra = {}) => {
     const fail = (msg) => errors.push(`${slug} > question "${id}" (${q.type ?? 'no type'}): ${msg}`);
     const asset = (path, field = 'media') => {
@@ -32,6 +34,15 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
     if (type.kind !== 'content' && !q.prompt) fail('missing "prompt"');
     if (q.time !== undefined && !(Number(q.time) > 0)) fail('"time" must be seconds above 0');
     for (const field of ['image', 'audio', 'video']) if (q[field] !== undefined) asset(q[field], field);
+    for (const field of ['hint', 'guide', 'example_alt']) if (q[field] !== undefined && !(typeof q[field] === 'string' && q[field].trim())) fail(`"${field}" must be a text`);
+    if (q.explanation !== undefined) fail('"explanation" is now called "guide"');
+    if (q.example_image !== undefined) {
+      asset(q.example_image, 'example_image');
+      if (!q.example_alt) fail('"example_image" needs "example_alt", a text that says what the image shows');
+    }
+    if (type.kind === 'content') for (const field of HELP) if (q[field] !== undefined) fail(`a slide cannot have "${field}"`);
+    if (q.pinned && type.kind === 'content') fail('"pinned" goes on the question after the slide, the slide moves with it');
+    if (q.pinned !== undefined && extra.group) fail('"pinned" goes on the passage or video, not on a question inside it');
     try {
       type.validate(q, fail, asset);
     } catch (e) {
@@ -44,12 +55,15 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
     const id = String(q.id ?? '');
     if (!id) return errors.push(`${slug} > question ${i + 1}: missing "id"`);
     const bad = (msg) => errors.push(`${slug} > question "${id}" (${q.type}): ${msg}`);
+    if (q.pinned !== undefined && typeof q.pinned !== 'boolean') bad('"pinned" must be true or false');
+    const group = { group: id, pinned: q.pinned };
+    if (Array.isArray(q.questions)) for (const field of HELP) if (q[field] !== undefined) bad(`"${field}" goes on the questions inside, not on the ${q.type}`);
     if (q.type === 'passage') {
       if (!q.text) bad('missing "text"');
       if (q.image && !hasAsset(q.image)) bad(`"image" file not found: ${q.image}`);
       if (!list(q.questions).length) bad('needs [[questions.questions]]');
       const passage = { title: q.title ?? '', text: q.text ?? '', image: q.image ?? null };
-      list(q.questions).forEach((c, j) => add(c, `${id}.${c.id ?? j + 1}`, { group: id, passage }));
+      list(q.questions).forEach((c, j) => add(c, `${id}.${c.id ?? j + 1}`, { ...group, passage }));
     } else if (q.type === 'interactive_video') {
       if (!q.video === !q.youtube) bad('needs exactly one of "video" (file) or "youtube" (video id)');
       if (q.youtube && !/^[\w-]{11}$/.test(q.youtube)) bad('"youtube" must be the 11-character video id, not a link');
@@ -58,10 +72,10 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
       let start = 0;
       list(q.questions).forEach((c, j) => {
         if (!(c.at > start)) bad(`child ${j + 1}: "at" must be above ${start} seconds`);
-        add(c, `${id}.${c.id ?? j + 1}`, { group: id, clip: { video: q.video ?? null, youtube: q.youtube ?? null, start, end: c.at } });
+        add(c, `${id}.${c.id ?? j + 1}`, { ...group, clip: { video: q.video ?? null, youtube: q.youtube ?? null, start, end: c.at } });
         start = c.at;
       });
     } else add(q, id);
   });
-  return { test: { slug, title: raw.title, section: raw.section, description: raw.description ?? '', questions }, errors };
+  return { test: { slug, title: raw.title, section: raw.section, subject: raw.subject ?? null, description: raw.description ?? '', questions }, errors };
 }

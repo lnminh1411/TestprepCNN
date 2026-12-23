@@ -14,7 +14,7 @@ export function tiles(root, options, order, ctx, onPick) {
   const els = [];
   order.forEach((i, pos) => {
     const { text, image } = items[i];
-    els[i] = h('button tile', { type: 'button', class: `tile-${pos} flex-col px-6 sm:px-9`, onclick: () => onPick(i) },
+    els[i] = h('button tile', { type: 'button', class: `tile-${pos} min-w-0 flex-col px-3 sm:px-9`, onclick: () => onPick(i) },
       h('span', { class: 'absolute left-3 top-2 hidden text-[12px] leading-4 sm:block', 'aria-hidden': 'true' }, pos + 1),
       image && h('img', { src: ctx.asset(image), alt: text ? '' : `Hình ${pos + 1}`, class: 'max-h-40 max-w-full rounded bg-white object-contain p-1' }),
       text && h('span', { html: rich(text) }));
@@ -23,7 +23,7 @@ export function tiles(root, options, order, ctx, onPick) {
   const short = items.every((o) => (o.text ?? '').length <= 24);
   const wide = !short || items.length < 3 ? '' : items.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3';
   const tall = items.length < 3 || items.length === 4 && short ? 'sm:auto-rows-[minmax(18dvh,auto)] lg:auto-rows-[minmax(38dvh,auto)]' : 'sm:auto-rows-[minmax(18dvh,auto)]';
-  root.append(h('div', { class: `grid gap-3 ${short && items.length > 2 ? 'grid-cols-2' : 'sm:grid-cols-2'} ${wide} ${tall}`, role: 'group', 'aria-label': 'Các lựa chọn' }, order.map((i) => els[i])));
+  root.append(h('div', { class: `grid gap-3 ${short && items.length > 2 ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'} ${wide} ${tall}`, role: 'group', 'aria-label': 'Các lựa chọn' }, order.map((i) => els[i])));
 
   // `code`, not `key`: the Windows Vietnamese layout types letters on the number row.
   const onKey = (e) => {
@@ -44,7 +44,7 @@ export function tiles(root, options, order, ctx, onPick) {
     mark(i, ok, note) {
       if (els[i].querySelector('[data-mark]')) return;
       els[i].classList.add(ok ? 'is-right' : 'is-wrong');
-      els[i].append(h('span', { class: note ? '' : 'absolute right-2 top-2', 'data-mark': '' }, verdict(ok, note)));
+      els[i].append(h('span', { class: note ? 'pop' : 'pop absolute right-2 top-2', 'data-mark': '' }, verdict(ok, note)));
     },
     /** Hides n random live wrong tiles and returns their indexes. */
     erase(n, isRight) {

@@ -6,15 +6,15 @@ const THEMES = { system: ['desktop', 'Theo máy'], light: ['weather_sunny', 'Sá
 
 function themeButton() {
   const btn = h('button btn btn-subtle', { type: 'button' });
-  const draw = () => {
+  const draw = (cls = '') => {
     const [name, label] = THEMES[getSettings().theme];
-    btn.replaceChildren(icon(name), h('span hidden sm:inline', null, label));
+    btn.replaceChildren(h('span inline-flex', { class: cls }, icon(name)), h('span hidden sm:inline', null, label));
     btn.setAttribute('aria-label', `Giao diện: ${label}. Bấm để đổi`);
   };
   btn.onclick = () => {
     const keys = Object.keys(THEMES);
     setSettings({ theme: keys[(keys.indexOf(getSettings().theme) + 1) % keys.length] });
-    draw();
+    draw('pop');
   };
   draw();
   return btn;
@@ -23,14 +23,14 @@ function themeButton() {
 /** Icon toggle bound to one boolean setting. */
 export function toggle(key, on, off, label) {
   const btn = h('button btn btn-subtle btn-icon', { type: 'button', title: label });
-  const draw = () => {
+  const draw = (cls = '') => {
     const value = getSettings()[key];
-    btn.replaceChildren(icon(value ? on : off));
+    btn.replaceChildren(h('span inline-flex', { class: cls }, icon(value ? on : off)));
     btn.classList.toggle('text-text-3', !value);
     btn.setAttribute('aria-label', label);
     btn.setAttribute('aria-pressed', String(value));
   };
-  btn.onclick = () => { setSettings({ [key]: !getSettings()[key] }); draw(); };
+  btn.onclick = () => { setSettings({ [key]: !getSettings()[key] }); draw('pop'); };
   draw();
   return btn;
 }

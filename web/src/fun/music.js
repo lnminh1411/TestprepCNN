@@ -1,3 +1,4 @@
+import { leave } from '../lib/motion.js';
 import { h } from '../lib/dom.js';
 import { icon } from '../lib/icons.js';
 import { getSettings, onSettings } from '../lib/store.js';
@@ -26,12 +27,13 @@ export function mountMusic(root) {
   let ducked = false;
   let failures = 0;
   let destroyed = false;
+  let fading = null; // stops the fade-out of the card
 
   const screen = h('div', { class: 'h-[200px] w-full overflow-hidden rounded-md bg-black' });
   const title = h('div', { class: 'truncate font-semibold' });
   const artist = h('div', { class: 'truncate text-sm text-text-2' });
   const nextButton = h('button btn btn-subtle btn-icon', { type: 'button', disabled: true, 'aria-label': 'Chuyển bài khác', title: 'Chuyển bài khác', onclick: next }, icon('chevron_right'));
-  const card = h('section card', { class: 'flex w-full min-w-[218px] max-w-[320px] flex-col gap-2 p-2', hidden: true, 'aria-label': 'Nhạc nền' },
+  const card = h('section card rise', { class: 'flex w-full min-w-[218px] max-w-[320px] flex-col gap-2 p-2', hidden: true, 'aria-label': 'Nhạc nền' },
     screen,
     h('div', { class: 'flex items-center gap-2' }, icon('music_note_2'), h('div', { class: 'min-w-0 flex-1' }, title, artist), nextButton));
   root.append(card);
@@ -52,7 +54,14 @@ export function mountMusic(root) {
   }
   function sync() {
     const want = !destroyed && started && getSettings().music && failures < MAX_FAILURES;
-    card.hidden = !want;
+    if (want) {
+      card.hidden = false;
+      fading?.();
+    } else if (!card.hidden && !fading) {
+      const stop = () => { fading = null; card.getAnimations().forEach((a) => a.cancel()); };
+      fading = stop;
+      leave(card).then(() => { if (fading === stop) { card.hidden = true; stop(); } });
+    }
     if (want && !player) return create();
     if (want === playing) return;
     playing = want;

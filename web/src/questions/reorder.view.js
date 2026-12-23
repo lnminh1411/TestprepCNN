@@ -1,5 +1,6 @@
 import { h } from '../lib/dom.js';
 import { icon } from '../lib/icons.js';
+import { glide } from '../lib/motion.js';
 import { rich } from '../lib/rich.js';
 import { enableDrag } from './_drag.js';
 import { isRight } from './reorder.logic.js';
@@ -42,7 +43,8 @@ export function mount(root, q, ctx) {
     touched = true;
     order.splice(order.indexOf(i), 1);
     order.splice(pos, 0, i);
-    paint();
+    // The dragged row hangs on the pointer, only the others glide.
+    glide(rows.map((r) => r.el), paint);
   }
 
   function shift(i, step) {
@@ -60,8 +62,8 @@ export function mount(root, q, ctx) {
     move(el, hit, y) {
       const i = Number(el.dataset.row);
       const middle = (j) => {
-        const box = rows[j].el.getBoundingClientRect();
-        return box.top + box.height / 2;
+        const { offsetTop, offsetHeight } = rows[j].el; // where the row will be, also while it glides
+        return list.getBoundingClientRect().top + offsetTop - list.offsetTop + offsetHeight / 2;
       };
       moveTo(i, order.filter((j) => j !== i && middle(j) < y).length);
     },

@@ -1,5 +1,7 @@
 # Dropdown sections on the home page, in order.
-# A test joins a section when its test.toml has the same `section` text.
+# A test joins a section when its test.toml has the same `section` text, and a group when it has the same `subject`.
+# `subjects` sets the order of the groups. A test without `subject` comes before them.
 [[sections]]
 title = "Cuối Học Kỳ 1"
-coming_soon = ["Đề số 1", "Đề số 2", "Đề số 3"]
+subjects = ["Hóa học 12", "Sinh học 12", "Tiếng Anh 12"]
+coming_soon = ["Hóa học 12", "Sinh học 12", "Tiếng Anh 12"]

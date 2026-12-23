@@ -1,5 +1,6 @@
 import { h } from '../lib/dom.js';
 import { claimName, leaderboard } from '../lib/api.js';
+import { resize } from '../lib/motion.js';
 import { load, save } from '../lib/store.js';
 
 const ERRORS = {
@@ -40,17 +41,17 @@ export function board(test, { askName = true } = {}) {
   const fill = async () => {
     const res = await leaderboard(test.slug, load(`best:${test.slug}`));
     if (!res?.rows) {
-      body.replaceChildren(h('div flex items-center justify-between gap-3 p-4', null, h('p', null, 'Chưa tải được bảng xếp hạng.'), h('button btn', { type: 'button', onclick: fill }, 'Thử lại')));
+      resize(body, () => body.replaceChildren(h('div rise flex items-center justify-between gap-3 p-4', null, h('p', null, 'Chưa tải được bảng xếp hạng.'), h('button btn', { type: 'button', onclick: fill }, 'Thử lại'))));
       return;
     }
     if (res.name) save('name', res.name);
-    body.replaceChildren(
+    resize(body, () => body.replaceChildren(
       res.rows.length
-        ? h('ol divide-y divide-divider', null, res.rows.map((r) => h('li', { class: `flex min-h-11 items-center gap-3 px-4 py-2 ${r.me ? 'bg-ok-bg font-semibold' : ''}` },
+        ? h('ol rise divide-y divide-divider', null, res.rows.map((r) => h('li', { class: `flex min-h-11 items-center gap-3 px-4 py-2 ${r.me ? 'bg-ok-bg font-semibold' : ''}` },
           h('span w-8 shrink-0 text-right tabular-nums', null, r.rank), h('span min-w-0 grow truncate', null, r.name, r.me && ' (bạn)'),
           h('span caption shrink-0', null, `${r.pct}%`), h('span shrink-0 tabular-nums', null, r.score.toLocaleString('vi')))))
-        : h('p p-4 text-text-2', null, 'Chưa có ai. Làm xong đề để đứng đầu bảng.'),
-      res.name || !askName ? '' : h('div border-t border-divider p-4', null, nameForm({ onDone: fill })));
+        : h('p rise p-4 text-text-2', null, 'Chưa có ai. Làm xong đề để đứng đầu bảng.'),
+      res.name || !askName ? '' : h('div border-t border-divider p-4', null, nameForm({ onDone: fill }))));
   };
   fill();
   return Object.assign(h('section mt-8', null, h('h2 mb-3', null, 'Bảng xếp hạng'), h('div card overflow-hidden', null, body)), { refresh: fill });

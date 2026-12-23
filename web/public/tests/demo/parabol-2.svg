@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<rect width="300" height="300" fill="#fff"/>
+<path stroke="#dde3ea" d="M50 0V300M100 0V300M150 0V300M200 0V300M250 0V300M0 250H300M0 200H300M0 150H300M0 100H300M0 50H300"/>
+<path stroke="#333" stroke-width="2" d="M0 200H300M100 0V300"/>
+<polyline fill="none" stroke="#3b62b8" stroke-width="4" points="40,8 45,29 50,50 55,70 60,88 65,106 70,122 75,138 80,152 85,166 90,178 95,190 100,200 105,210 110,218 115,226 120,232 125,238 130,242 135,246 140,248 145,250 150,250 155,250 160,248 165,246 170,242 175,238 180,232 185,226 190,218 195,209 200,200 205,189 210,178 215,166 220,152 225,138 230,122 235,105 240,88 245,69 250,50 255,29 260,8"/>
+<circle cx="150" cy="250" r="6" fill="#b83b4b"/><text x="120" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#222">(1; -1)</text>
+<circle cx="100" cy="200" r="6" fill="#b83b4b"/><text x="78" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#222">0</text>
+<circle cx="200" cy="200" r="6" fill="#b83b4b"/><text x="212" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#222">2</text>
+</svg>

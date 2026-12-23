@@ -11,12 +11,33 @@ type = "multiple_choice"
 prompt = "Đạo hàm của $x^2$ là?"
 options = ["$2x$", "$x$", "$x^2$", "$2$"]
 answer = 0                      # lists count from 0
-explanation = "Dùng $(x^n)' = nx^{n-1}$."
+hint = "Nhớ công thức đạo hàm của $x^n$."
+guide = "Dùng $(x^n)' = nx^{n-1}$."
 ```
 
 Text: `$math$` in LaTeX, `$$centred math$$`, `**bold**`, `*italic*`, `<u>underline</u>`, `\n` for a new line. In `"double quotes"` write `\\` for every LaTeX backslash. In `'single quotes'` write it once.
 
 Every question may also have `time` (seconds), `image` with `image_alt`, `audio`, `video`. Files sit in the test folder.
+
+## Top of the file
+
+| field | meaning |
+|---|---|
+| `title`, `section` | required. `section` must be a title in `catalog.toml` |
+| `subject` | optional. Groups the tests of a section on the home page, must be in `subjects` of that section |
+| `description` | optional |
+
+## Help
+
+All optional, on any question except a slide. On a passage or video they go on the questions inside.
+
+| field | meaning |
+|---|---|
+| `hint` | a nudge that does not give the answer away |
+| `guide` | how to solve it, step by step |
+| `example_image`, `example_alt` | a picture that explains the answer, and a text that says what it shows. Several questions may share one file |
+
+The hint button appears when a question has any of these. It shows `hint` and a button that gives the answer away: the right answer plus `example_image`. That counts as a wrong answer. After a wrong answer the student sees all three, after a right one only `guide`.
 
 ## Graded
 
@@ -72,4 +93,4 @@ prompt = "..."
 answer = true
 ```
 
-Order is random in every game. A passage or video keeps its questions together, and a slide stays in front of the question after it.
+Order is random in every game. Questions with `pinned = true` come first, in the order of the file. Their options are still shuffled. Pin a passage or video as a whole, not the questions inside it. A slide cannot be pinned, it moves with the question after it. A passage or video keeps its questions together, and a slide stays in front of the question after it.

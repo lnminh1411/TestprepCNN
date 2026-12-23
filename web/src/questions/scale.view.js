@@ -39,7 +39,7 @@ export function mountSteps(root, ctx, { min, max, minLabel, maxLabel, summary })
         const n = stats.counts[i];
         chart.append(
           h('span caption', { class: 'tabular-nums' }, `${Math.round((n / stats.total) * 100)}%`),
-          h('div', { class: 'w-full rounded-t bg-accent', style: { height: `${(n / top) * 56}px` } }),
+          h('div', { class: 'grow-y w-full rounded-t bg-accent', style: { height: `${(n / top) * 56}px` } }),
         );
         chart.hidden = false;
       });

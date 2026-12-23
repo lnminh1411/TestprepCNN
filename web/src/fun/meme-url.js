@@ -4,9 +4,9 @@ const CODES = { _: '__', '-': '--', ' ': '_', '?': '~q', '&': '~a', '%': '~p', '
 const BOXED = new Set(['pooh', 'woman-cat', 'bongo', 'same', 'touch', 'both']);
 
 /** Image URL on memegen.link, a free meme API that renders and hosts the picture.
- * Noto Sans is its only font with full Vietnamese, but it cuts off a wrapped second line, so Vietnamese captions use no-break spaces. */
+ * Noto Sans is its only font with full Vietnamese, but it cuts off a wrapped second line, so Vietnamese and mixed captions use no-break spaces. */
 export function memeUrl(entry, values = {}) {
-  const vi = entry.lang === 'vi';
+  const vi = entry.lang !== 'en';
   const oneLine = vi && entry.text.length === 2 && !BOXED.has(entry.t);
   const lines = entry.text.map((line) => {
     const filled = line.replace(/\{(\w+)\}/g, (_, k) => values[k] ?? '?');

@@ -78,7 +78,7 @@
   .icon svg { width: 100%; height: 100%; fill: currentColor; }
 
   /* Answer tiles. Text contrast on every tile is 4.5:1 or better. */
-  .tile { --tile: var(--tile-0); --tile-text: #fff; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; gap: 8px; min-height: 72px; padding: 16px; border-radius: 8px; border: 0; background: var(--tile); color: var(--tile-text); font-size: 18px; line-height: 26px; font-weight: 600; box-shadow: inset 0 -4px 0 #0000002e; transition: transform .12s, opacity .2s, filter .12s; overflow-wrap: anywhere; user-select: none; touch-action: manipulation; }
+  .tile { --tile: var(--tile-0); --tile-text: #fff; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; gap: 8px; min-height: 72px; padding: 16px; border-radius: 8px; border: 0; background: var(--tile); color: var(--tile-text); font-size: 18px; line-height: 26px; font-weight: 600; box-shadow: inset 0 -4px 0 #0000002e; transition: transform .12s, opacity .25s, scale .25s, filter .12s, background-color .2s, color .2s; overflow-wrap: anywhere; user-select: none; touch-action: manipulation; }
   .tile:hover:not(:disabled) { filter: brightness(1.08); }
   .tile:active:not(:disabled) { transform: scale(.98); }
   .tile-1 { --tile: var(--tile-1); } .tile-2 { --tile: var(--tile-2); --tile-text: #1b1300; } .tile-3 { --tile: var(--tile-3); } .tile-4 { --tile: var(--tile-4); } .tile-5 { --tile: var(--tile-5); }
@@ -86,28 +86,41 @@
   .tile.is-right { --tile: #107c10; --tile-text: #fff; opacity: 1; }
   .tile.is-wrong { --tile: #c42b1c; --tile-text: #fff; opacity: 1; }
   .tile.is-dim { background: color-mix(in srgb, var(--tile) 25%, var(--solid)); color: var(--text-2); box-shadow: none; opacity: 1; }
-  .tile.is-erased { visibility: hidden; }
+  .tile.is-erased { visibility: hidden; opacity: 0; scale: .8; transition: opacity .25s, scale .25s, visibility 0s .25s; }
+  .tile.is-right { animation: pulse .35s; }
+  .tile.is-wrong { animation: shake .4s; }
 
   /* Movable or selectable pieces on a plain background. */
-  .chip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 6px 14px; border-radius: 6px; background: var(--solid); border: 1px solid var(--strong-stroke); color: var(--text); font-size: 16px; line-height: 22px; user-select: none; touch-action: manipulation; overflow-wrap: anywhere; }
+  .chip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 6px 14px; border-radius: 6px; background: var(--solid); border: 1px solid var(--strong-stroke); color: var(--text); font-size: 16px; line-height: 22px; user-select: none; touch-action: manipulation; overflow-wrap: anywhere; transition: background-color .2s, border-color .2s, color .2s; }
   .chip.is-selected { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
-  .slot { display: inline-flex; align-items: center; justify-content: center; min-width: 88px; min-height: 40px; padding: 4px 8px; border-radius: 6px; border: 1px dashed var(--strong-stroke); background: var(--control); }
+  .slot { display: inline-flex; align-items: center; justify-content: center; min-width: 88px; min-height: 40px; padding: 4px 8px; border-radius: 6px; border: 1px dashed var(--strong-stroke); background: var(--control); transition: background-color .12s, border-color .12s; }
   .slot.is-over { border-style: solid; border-color: var(--accent); background: var(--subtle-hover); }
   .is-right:not(.tile) { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
   .is-wrong:not(.tile) { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
 }
 
 @layer base {
+  /* Browsers without interpolate-size fade the content and skip the height. */
+  :root { interpolate-size: allow-keywords; }
+  details::details-content { block-size: 0; opacity: 0; overflow: clip; transition: block-size .25s cubic-bezier(0, 0, 0, 1), opacity .2s, content-visibility .25s allow-discrete; }
+  details[open]::details-content { block-size: auto; opacity: 1; }
   .katex-display { overflow: auto hidden; max-width: 100%; }
 }
 @layer utilities {
   .shake { animation: shake .4s; }
   .pop { animation: pop .35s cubic-bezier(.2, 1.6, .4, 1); }
   .rise { animation: rise .25s cubic-bezier(0, 0, 0, 1); }
+  .fade { animation: fade .2s; }
+  .grow-x { animation: grow-x .5s cubic-bezier(0, 0, 0, 1); }
+  .grow-y { animation: grow-y .5s cubic-bezier(0, 0, 0, 1); }
 }
 @keyframes shake { 20%, 60% { translate: -8px } 40%, 80% { translate: 8px } }
 @keyframes pop { from { scale: .6; opacity: 0 } }
 @keyframes rise { from { translate: 0 16px; opacity: 0 } }
+@keyframes fade { from { opacity: 0 } }
+@keyframes pulse { 40% { scale: 1.03 } }
+@keyframes grow-x { from { width: 0 } }
+@keyframes grow-y { from { height: 0 } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

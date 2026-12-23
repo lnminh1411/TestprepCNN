@@ -36,8 +36,12 @@ function units(questions) {
   return out;
 }
 
-/** Question ids in play order. */
-export const pickOrder = (questions, random) => shuffled(units(questions), random).flatMap((u) => u.items.map((q) => q.id));
+/** Question ids in play order: pinned ones first as written, the rest shuffled behind them. */
+export function pickOrder(questions, random) {
+  const all = units(questions);
+  const pinned = (u) => u.items.some((q) => q.pinned);
+  return [...all.filter(pinned), ...shuffled(all.filter((u) => !pinned(u)), random)].flatMap((u) => u.items.map((q) => q.id));
+}
 
 export function newSession(test, only = null) {
   const seed = crypto.randomUUID();

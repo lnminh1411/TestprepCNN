@@ -1,5 +1,6 @@
 /** Drag code shared by reorder, match, categorize, drag_drop and labeling. Safe to import without a DOM. */
 import { h } from '../lib/dom.js';
+import { collapse, glide } from '../lib/motion.js';
 
 export { countBlanks, fillBlanks, markBlanks } from './_text.js';
 
@@ -202,14 +203,14 @@ export function board(root, { chips, order, slots, many = false, changed }) {
     paint();
   }
 
-  function put(i, s) {
+  function put(i, s, dropped = false) {
     if (!many && s != null) {
       const other = at.indexOf(s);
       if (other >= 0) at[other] = at[i];
     }
     at[i] = s;
     picked = pickedSlot = null;
-    arrange();
+    glide(dropped ? chips.filter((el, j) => j !== i) : chips, arrange); // a dropped chip is already where the finger is
     chips[i].focus({ preventScroll: true });
     changed();
   }
@@ -242,7 +243,7 @@ export function board(root, { chips, order, slots, many = false, changed }) {
       const i = Number(el.dataset.chip);
       const s = slotOf(hit);
       if (at[i] === s || (s == null && !tray.contains(hit))) paint(); // dropped nowhere: stays where it was
-      else put(i, s);
+      else put(i, s, true);
     },
     cancel: () => paint(),
   });
@@ -270,7 +271,7 @@ export function board(root, { chips, order, slots, many = false, changed }) {
         el.classList.add('shake');
         el.addEventListener('animationend', () => el.classList.remove('shake'), { once: true });
       });
-      arrange();
+      glide(chips, arrange);
       changed();
     },
     /** Marks placed chips. fixes = [[chip, slot]] to show as the right answer, by default chip s for each slot s without a right chip. */
@@ -278,7 +279,7 @@ export function board(root, { chips, order, slots, many = false, changed }) {
       this.lock();
       const mark = (ok, text) => [icon(ok ? 'checkmark_circle' : 'dismiss_circle', 'filled'), h('span sr-only', {}, text)];
       fixes ??= bySlot().flatMap((i, s) => (i != null && right(s, i) ? [] : [[s, s]]));
-      const copies = fixes.map(([i, s]) => [s, h('span chip is-right max-w-full', {}, [...chips[i].cloneNode(true).childNodes], mark(true, 'Đáp án đúng'))]);
+      const copies = fixes.map(([i, s]) => [s, h('span chip is-right pop max-w-full', {}, [...chips[i].cloneNode(true).childNodes], mark(true, 'Đáp án đúng'))]);
       chips.forEach((el, i) => {
         if (at[i] == null) return;
         const ok = right(at[i], i);
@@ -289,7 +290,7 @@ export function board(root, { chips, order, slots, many = false, changed }) {
         slots[s].button.hidden = !many;
         slots[s].hold.append(el);
       }
-      tray.hidden = true;
+      collapse(tray);
     },
     destroy() {
       drag.destroy();

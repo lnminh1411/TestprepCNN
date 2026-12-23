@@ -22,7 +22,7 @@ export default {
 
 ```js
 export function mount(root, q, ctx) {
-  // draw the ANSWER AREA only. The play screen already draws prompt, image, audio, video, explanation, timer
+  // draw the ANSWER AREA only. The play screen already draws prompt, image, audio, video, hint, guide, timer
   return {
     answer() {},   // JSON-serialisable, or null when nothing/incomplete. Always original indexes, never shuffled ones
     partial() {},  // optional, multi-part graded types: the unfinished answer when the timer runs out, so finished parts still score

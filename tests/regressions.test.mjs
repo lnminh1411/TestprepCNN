@@ -6,6 +6,7 @@ import { isBlocked } from '../api/_lib/blocklist.js';
 import { checkMath } from '../web/plugins/check-math.js';
 import { readTests } from '../web/plugins/read-tests.js';
 import { memeUrl } from '../web/src/fun/meme-url.js';
+import { pickOrder, seeded } from '../web/src/game/session.js';
 import { maxScore, scoreAnswer } from '../web/src/game/scoring.js';
 import { rich } from '../web/src/lib/rich.js';
 import { normalizeTest } from '../web/src/lib/test-schema.js';
@@ -30,6 +31,17 @@ test('scoring matches the agreed rules', () => {
   assert.equal(points({ share: 0, power: 'jeopardy', score: 200 }), -200, 'agreed: the score never drops below 0');
   assert.equal(scoreAnswer({ ...base, share: 0, streak: 4, power: 'streak_saver' }).streak, 4, 'agreed: streak saver keeps the streak');
   assert.equal(points({ streak: 99, power: 'double', supersonic: true }), maxScore(1), 'API rejects scores above maxScore, so it must be the real maximum');
+});
+
+test('pinned questions come first, in file order', () => {
+  const list = [...Array(50)].map((_, i) => ({ id: `q${i}`, kind: 'graded', pinned: i % 5 === 0 || undefined }));
+  const orders = ['a', 'b', 'c'].map((seed) => pickOrder(list, seeded(seed)));
+  const pinned = list.filter((q) => q.pinned).map((q) => q.id);
+  for (const o of orders) {
+    assert.deepEqual(o.slice(0, 10), pinned, 'agreed: the 10 fundamental questions are always asked first, in the same order');
+    assert.equal(new Set(o).size, 50, 'no question may be lost or repeated');
+  }
+  assert.notDeepEqual(orders[0].slice(10), orders[1].slice(10), 'agreed: the questions behind them are shuffled');
 });
 
 test('fill_blank accepts both Vietnamese tone placements', () => {

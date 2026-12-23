@@ -21,3 +21,25 @@ export function rich(text) {
     .replaceAll('\n', '<br>')
     .replaceAll(HOLE, () => formulas.shift());
 }
+
+function shrink(root) {
+  for (const box of root.querySelectorAll('h2, .tile, [data-fit]')) {
+    const css = getComputedStyle(box);
+    const room = box.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
+    for (const m of box.querySelectorAll('.katex')) {
+      m.style.fontSize = '';
+      const widest = Math.max(...[...m.querySelectorAll('.katex-html > *')].map((part) => part.getBoundingClientRect().width));
+      if (room > 0 && widest > room) m.style.fontSize = `${Math.max(0.6, room / widest) * 1.19}em`; // KaTeX draws at 1.21em
+    }
+  }
+}
+
+/**
+ * Shrinks formulas that are wider than their box, such as structural formulas on a phone.
+ * Waits because screens are built before they are on the page, and for the formula font because it changes the width.
+ */
+export const fitMath = (root, tries = 60) => requestAnimationFrame(() => {
+  if (!root.isConnected) return tries && fitMath(root, tries - 1);
+  shrink(root);
+  document.fonts.ready.then(() => shrink(root));
+});

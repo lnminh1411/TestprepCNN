@@ -1,8 +1,8 @@
 // Asks memegen.link for every meme in web/src/fun/pack once and lists the ones that fail.
-// Usage: node Scripts/check_memes.mjs [folder to save the images in]
+// Usage: node Scripts/check_memes.mjs [folder to save the images in] [pack letters, such as e]
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { memeUrl } from '../web/src/fun/meme-url.js';
-const pack = (await Promise.all(['a', 'b', 'c', 'd'].map((k) => import(`../web/src/fun/pack/${k}.js`)))).flatMap((m) => m.default);
+const pack = (await Promise.all((process.argv[3] ?? 'abcde').split('').map((k) => import(`../web/src/fun/pack/${k}.js`)))).flatMap((m) => m.default);
 const dir = process.argv[2];
 if (dir) mkdirSync(dir, { recursive: true });
 const values = { sec: 7, left: 4, streak: 6, pct: 73 };
