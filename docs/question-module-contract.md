@@ -9,10 +9,10 @@ export default {
   type: 'multiple_choice',
   kind: 'graded',        // 'graded' | 'opinion' | 'free' | 'content'
   erases: true,          // graded only: view implements erase(n). Omit otherwise
-  time: 30,              // default seconds for this type
+  time: 30,              // default seconds until the speed points are gone
   validate(q, fail, asset) {}, // fail('message') for each authoring mistake, English, names the field.
                                // asset('file.png') checks that a media file exists in the test folder
-  grade(q, answer) {},   // graded only: 0..1 share correct. answer may be null (timeout): return 0
+  grade(q, answer) {},   // graded only: 0..1 share correct. answer may be null (gave up): return 0
   clean(q, value) {},    // opinion only: sanitised JSON value to store, or null when invalid. Runs on the server on untrusted input
   tally(q, rows) {},     // opinion only: rows = [{ value, n }], n = number of browsers. Returns what reveal() shows
 };
@@ -22,10 +22,10 @@ export default {
 
 ```js
 export function mount(root, q, ctx) {
-  // draw the ANSWER AREA only. The play screen already draws prompt, image, audio, video, hint, guide, timer
+  // draw the ANSWER AREA only. The play screen already draws prompt, image, audio, video, hint, guide
   return {
     answer() {},   // JSON-serialisable, or null when nothing/incomplete. Always original indexes, never shuffled ones
-    partial() {},  // optional, multi-part graded types: the unfinished answer when the timer runs out, so finished parts still score
+    partial() {},  // optional, multi-part graded types: the unfinished answer when the student asks for the solution, so finished parts are marked right
     lock() {},     // stop input
     retry() {},    // graded: called after a wrong try with the Immunity powerup. Clear or mark the wrong try, accept input again
     reveal({ answer, share, stats }) {}, // graded: mark right and wrong, show the right answer. opinion: stats = tally result, or null offline

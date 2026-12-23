@@ -162,6 +162,7 @@ example_alt = "Aniline tan trong HCl và tách lại bởi NaOH"
 
 [[questions]]
 id = "tn-3"
+calc = true
 type = "multiple_choice"
 prompt = "Số amine bậc hai là đồng phân cấu tạo có công thức $\\mathrm{C_4H_{11}N}$ là"
 options = ["1", "2", "3", "4"]
@@ -198,6 +199,7 @@ example_alt = "Dạng ion lưỡng cực của glycine"
 
 [[questions]]
 id = "tn-6"
+calc = true
 type = "multiple_choice"
 prompt = "Có bao nhiêu α-amino acid (chứa một nhóm $\\mathrm{NH_2}$ và một nhóm COOH) là đồng phân cấu tạo có công thức $\\mathrm{C_4H_9NO_2}$?"
 options = ["2", "4", "5", "3"]
@@ -222,6 +224,7 @@ example_alt = "Peptide tác dụng với NaOH"
 
 [[questions]]
 id = "tn-8"
+calc = true
 type = "multiple_choice"
 prompt = "Có bao nhiêu tripeptide mạch hở mà mỗi phân tử chứa đủ ba đơn vị Gly, Ala và Val?"
 options = ["3", "6", "27", "9"]
@@ -294,6 +297,7 @@ example_alt = "Điều kiện của monomer"
 
 [[questions]]
 id = "tn-14"
+calc = true
 type = "multiple_choice"
 prompt = "Một loại cao su thiên nhiên lưu hoá chứa 2,0% sulfur về khối lượng. Giả thiết mỗi cầu $\\mathrm{{-}S{-}S{-}}$ thay thế hai nguyên tử H của mạch cao su. Trung bình khoảng bao nhiêu mắt xích isoprene ($\\mathrm{C_5H_8}$) thì có một cầu disulfide? (Cho H = 1, C = 12, S = 32)"
 options = ["23", "32", "46", "92"]
@@ -471,6 +475,7 @@ example_alt = "Bảng monomer của các chất dẻo"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Phần trăm khối lượng của chlorine trong PVC là 56,8%. (Cho H = 1, C = 12, Cl = 35,5)"
 answer = true
@@ -510,6 +515,7 @@ text = "Ghép lần lượt điện cực Zn và điện cực Cu với điện 
 
 [[questions.questions]]
 id = "a"
+calc = true
 type = "true_false"
 prompt = "Pin Zn – hydrogen có suất điện động chuẩn 0,762 V."
 answer = true
@@ -554,6 +560,7 @@ example_alt = "Quy tắc chiều phản ứng"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Amino acid X có %C = 40,82%; %H = 6,12%; %N = 9,52% về khối lượng, còn lại là oxygen. Phổ khối lượng cho biết phân tử khối của X là 147. Một phân tử X có bao nhiêu nguyên tử oxygen? (Cho H = 1, C = 12, N = 14, O = 16. Chỉ điền số.)"
 answers = [["4"]]
@@ -565,6 +572,7 @@ example_alt = "Lập công thức từ % khối lượng và phổ MS"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Biết E° của $\\mathrm{Fe^{2+}/Fe}$ là −0,440 V và của $\\mathrm{Sn^{2+}/Sn}$ là −0,137 V. Suất điện động chuẩn của pin Fe–Sn bằng bao nhiêu vôn? (Viết đủ ba chữ số sau dấu phẩy.)"
 answers = [["0,303", "0.303"]]
@@ -576,6 +584,7 @@ example_alt = "Cách tính suất điện động chuẩn"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Cho 9,3 gam aniline tác dụng hết với nước bromine dư. Khối lượng kết tủa 2,4,6-tribromoaniline thu được là bao nhiêu gam? (Cho H = 1, C = 12, N = 14, Br = 80. Chỉ điền số.)"
 answers = [["33", "33,0", "33.0"]]
@@ -587,6 +596,7 @@ example_alt = "Phản ứng của aniline với bromine"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Thuỷ phân hoàn toàn 0,1 mol peptide mạch hở Gly-Ala-Glu trong dung dịch NaOH đun nóng cần tối thiểu bao nhiêu mol NaOH để mọi nhóm COOH đều chuyển thành muối? (Viết một chữ số sau dấu phẩy.)"
 answers = [["0,4", "0.4"]]
@@ -598,6 +608,7 @@ example_alt = "Cách đếm NaOH phản ứng với peptide"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Hàm lượng protein trong sữa được ước tính từ lượng nitrogen, với giả thiết protein chứa 16% nitrogen về khối lượng. Một mẫu sữa không pha tạp có 0,56 gam nitrogen trong protein. Khối lượng protein trong mẫu là bao nhiêu gam? (Viết một chữ số sau dấu phẩy.)"
 answers = [["3,5", "3.5"]]

@@ -61,7 +61,6 @@ const memes = [
 const sounds = {
   right: () => notes([659, 988], 0.09, 0.22, { type: 'triangle' }),
   wrong: () => notes([247, 185], 0.13, 0.22, { type: 'triangle', vol: 0.45 }),
-  tick: () => tone(1100, 0, 0.04, { vol: 0.2 }),
   powerup: () => tone(330, 0, 0.32, { type: 'triangle', to: 1320 }),
   streak: () => notes([523, 659, 784, 1047], 0.07, 0.2, { type: 'triangle' }),
   meme: () => memes[Math.floor(Math.random() * memes.length)](),

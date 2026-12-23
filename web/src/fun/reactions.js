@@ -21,7 +21,7 @@ const WRONG = [
   'Oof, đau đấy!', 'Bruh moment', 'Bro có đọc đề không?', 'The answer was right there!', 'Brain.exe has stopped working',
   'Nice try, though', 'Let\'s pretend that never happened', 'Plot twist: no', 'Ain\'t no way, sai thật à?', 'Autocorrect can\'t save you here',
   'Gần đúng! Just kidding.', 'That\'s a no from me', 'Vở ghi is crying', 'Did the cat pick that?', 'Respectfully, no',
-  'Back to the textbook, buddy', 'Error 404: answer not found', 'Even the timer felt that', 'So close, yet so wrong', 'We\'ll get the next one',
+  'Back to the textbook, buddy', 'Error 404: answer not found', 'Even the calculator felt that', 'So close, yet so wrong', 'We\'ll get the next one',
 ];
 
 // Deals each list out in random order, so nothing repeats before the whole list was shown.

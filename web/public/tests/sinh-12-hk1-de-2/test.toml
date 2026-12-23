@@ -150,6 +150,7 @@ example_alt = "Các bước nghiên cứu của Mendel"
 
 [[questions]]
 id = "tn-2"
+calc = true
 type = "multiple_choice"
 prompt = "Một bạn có hai cây cà chua quả đỏ. Cây 1 tự thụ phấn cho toàn quả đỏ. Cây 2 tự thụ phấn cho 302 cây quả đỏ và 98 cây quả vàng. Lai cây 1 với cây 2 thì đời con có"
 options = ["75% quả đỏ, 25% quả vàng.", "100% quả vàng.", "50% quả đỏ, 50% quả vàng.", "100% quả đỏ."]
@@ -186,6 +187,7 @@ example_alt = "Bảng lai Aa x Aa"
 
 [[questions]]
 id = "tn-5"
+calc = true
 type = "multiple_choice"
 prompt = "Lai hai cây đậu đều có hạt vàng, trơn (hai tính trạng trội hoàn toàn, phân li độc lập), đời con có cây hạt xanh, nhăn. Theo lí thuyết, cây hạt vàng, trơn chiếm tỉ lệ"
 options = ["3/8.", "1/2.", "9/16.", "3/4."]
@@ -198,6 +200,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions]]
 id = "tn-6"
+calc = true
 type = "multiple_choice"
 prompt = "A: hạt vàng, a: hạt xanh; B: trơn, b: nhăn. Lai cây AaBb với cây X được 3 vàng, trơn : 3 vàng, nhăn : 1 xanh, trơn : 1 xanh, nhăn. Kiểu gene của cây X là"
 options = ["aaBb.", "AABb.", "AaBb.", "Aabb."]
@@ -210,6 +213,7 @@ example_alt = "Quy tắc nhân, ví dụ AaBb x Aabb"
 
 [[questions]]
 id = "tn-7"
+calc = true
 type = "multiple_choice"
 prompt = "Vợ chồng đều mang allele gây một bệnh lặn trên NST thường (Aa). Họ dự định sinh hai con. Xác suất có một con khoẻ và một con bị bệnh, không kể thứ tự, là"
 options = ["1/2.", "3/8.", "1/4.", "3/16."]
@@ -222,6 +226,7 @@ example_alt = "Cách tính xác suất cho hai con"
 
 [[questions]]
 id = "tn-8"
+calc = true
 type = "multiple_choice"
 prompt = "Cây AaBb tự thụ phấn, hai gene phân li độc lập. Tỉ lệ cây dị hợp về **đúng một** cặp gene ở đời con là"
 options = ["3/4.", "1/4.", "1/2.", "1/8."]
@@ -270,6 +275,7 @@ example_alt = "Con đường chuyển hoá cần cả hai enzyme"
 
 [[questions]]
 id = "tn-12"
+calc = true
 type = "multiple_choice"
 prompt = "Ở một giống bí, A-B- cho quả dẹt, A-bb và aaB- cho quả tròn, aabb cho quả dài, hai gene phân li độc lập. Cây AaBb tự thụ phấn. Trong số cây **quả tròn** ở đời con, cây thuần chủng chiếm"
 options = ["1/3.", "2/3.", "1/6.", "1/8."]
@@ -282,6 +288,7 @@ example_alt = "Bảng các tỉ lệ biến đổi"
 
 [[questions]]
 id = "tn-13"
+calc = true
 type = "multiple_choice"
 prompt = "Một tính trạng do ba gene, mỗi gene hai allele, tương tác cộng gộp. Kiểu hình chỉ phụ thuộc số allele trội. Quần thể có tối đa bao nhiêu mức kiểu hình về tính trạng này?"
 options = ["8", "6", "27", "7"]
@@ -342,6 +349,7 @@ example_alt = "Mẹ mang allele lặn lai với bố bình thường"
 
 [[questions]]
 id = "tn-18"
+calc = true
 type = "multiple_choice"
 prompt = "Ở ruồi giấm, W: mắt đỏ, w: mắt trắng, gene chỉ có trên X. Lai ruồi cái mắt đỏ với ruồi đực mắt trắng, F₁ có cả ruồi mắt đỏ và mắt trắng ở hai giới. Cho ruồi cái mắt đỏ F₁ lai với ruồi đực mắt đỏ F₁. Tỉ lệ ruồi mắt trắng ở F₂ là"
 options = ["1/2.", "3/8.", "1/4.", "1/8."]
@@ -382,6 +390,7 @@ example_alt = "Bốn phép lai một gene"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Trong số cây quả đỏ F₁, cây thuần chủng chiếm 1/3."
 answer = true
@@ -393,6 +402,7 @@ example_alt = "Cấu trúc nhóm trội ở F2"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Cho các cây quả đỏ F₁ giao phấn ngẫu nhiên với nhau, đời sau có 1/9 cây quả vàng."
 answer = true
@@ -410,6 +420,7 @@ text = "Ở một giống lúa mì, màu đỏ của hạt do hai gene phân li 
 
 [[questions.questions]]
 id = "a"
+calc = true
 type = "true_false"
 prompt = "Đời con có 5 mức màu hạt."
 answer = true
@@ -421,6 +432,7 @@ example_alt = "Tỉ lệ cộng gộp hai gene"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Hạt đỏ đậm nhất chiếm 1/16."
 answer = true
@@ -443,6 +455,7 @@ example_alt = "Tỉ lệ cộng gộp hai gene"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Hạt trắng chiếm 7/16."
 answer = false
@@ -532,6 +545,7 @@ example_alt = "Bảng lai gà trống không vằn x mái vằn"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Cho F₁ giao phối với nhau, F₂ có tỉ lệ 3 lông vằn : 1 không vằn."
 answer = false
@@ -554,6 +568,7 @@ example_alt = "Bảng lai gà trống không vằn x mái vằn"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Cây đậu dị hợp hai cặp gene (vàng, trơn trội hoàn toàn, phân li độc lập) tự thụ phấn, thu được 1600 hạt. Theo lí thuyết có bao nhiêu hạt vàng, nhăn?"
 answers = [["300"]]
@@ -565,6 +580,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Gene quy định nhóm máu ABO có 3 allele $\\mathrm{I^A}$, $\\mathrm{I^B}$, $\\mathrm{I^O}$ trên NST thường. Trong quần thể người có tối đa bao nhiêu loại kiểu gene về nhóm máu này?"
 answers = [["6"]]
@@ -576,6 +592,7 @@ example_alt = "Công thức đếm kiểu gene"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Ở một loài, có cả A và B thì hoa đỏ, các kiểu gene khác cho hoa trắng, hai gene phân li độc lập. Phép lai AaBb × Aabb cho đời con có bao nhiêu phần trăm cây hoa đỏ? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["37,5", "37.5"]]
@@ -587,6 +604,7 @@ example_alt = "Quy tắc nhân khi tách từng cặp gene"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Ba gene phân li độc lập, trội hoàn toàn. Phép lai AaBbDd × aabbdd cho đời con có bao nhiêu phần trăm cây mang **ít nhất một** tính trạng trội? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["87,5", "87.5"]]
@@ -598,6 +616,7 @@ example_alt = "Lai phân tích với hai cặp gene"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Bệnh mù màu do allele lặn trên vùng không tương đồng của X. Người vợ nhìn màu bình thường có bố mù màu. Người chồng mù màu. Xác suất con đầu lòng của họ bị mù màu, không kể trai hay gái, là bao nhiêu phần trăm? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["50"]]
@@ -609,6 +628,7 @@ example_alt = "Đường truyền của gene trên X"
 
 [[questions]]
 id = "tl-6"
+calc = true
 type = "fill_blank"
 prompt = "Một bệnh ở người do allele lặn a trên NST thường. Người chồng bình thường có em gái bị bệnh. Người vợ bình thường có em trai bị bệnh. Bố mẹ của cả hai bên đều bình thường, không có đột biến.\nXác suất con đầu lòng của họ là **con gái và không bị bệnh** là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
 answers = [["0,44", "0.44"]]

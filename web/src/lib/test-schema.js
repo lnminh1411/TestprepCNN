@@ -32,6 +32,7 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
     const type = TYPES[q.type];
     if (!type) return fail(`unknown "type". Known: ${Object.keys(TYPES).join(', ')}, passage, interactive_video`);
     if (type.kind !== 'content' && !q.prompt) fail('missing "prompt"');
+    if (q.calc !== undefined && (typeof q.calc !== 'boolean' || type.kind !== 'graded')) fail('"calc" must be true or false, on a graded question');
     if (q.time !== undefined && !(Number(q.time) > 0)) fail('"time" must be seconds above 0');
     for (const field of ['image', 'audio', 'video']) if (q[field] !== undefined) asset(q[field], field);
     for (const field of ['hint', 'guide', 'example_alt']) if (q[field] !== undefined && !(typeof q[field] === 'string' && q[field].trim())) fail(`"${field}" must be a text`);

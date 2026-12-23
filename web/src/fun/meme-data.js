@@ -25,7 +25,7 @@ export default [
   emoji('vi', 'powerup', 'Triệu hồi chiến thần phòng thi', '🧙📐', 'zoom'),
   emoji('vi', 'final', 'Nộp bài xong: tâm hồn đang ở quán trà sữa', '🧋😌', 'wobble'),
   emoji('vi', 'final', 'Đề đã xử lý xong. Mời đề tiếp theo', '🕶️📑', 'slide'),
-  emoji('vi', 'final', 'Hết giờ! Não xin nghỉ phép 5 phút', '🧠🏖️', 'bounce'),
+  emoji('vi', 'final', 'Xong rồi! Não xin nghỉ phép 5 phút', '🧠🏖️', 'bounce'),
   emoji('vi', 'final', 'Xong đề, giờ flex với cả nhóm chat', '📱🔥', 'zoom'),
   emoji('vi', 'final', 'Cả nhà ơi, tui làm xong rồi nèee', '📣🐸', 'wobble'),
 

@@ -7,7 +7,7 @@ import { checkMath } from '../web/plugins/check-math.js';
 import { readTests } from '../web/plugins/read-tests.js';
 import { memeUrl } from '../web/src/fun/meme-url.js';
 import { pickOrder, seeded } from '../web/src/game/session.js';
-import { maxScore, scoreAnswer } from '../web/src/game/scoring.js';
+import { maxScore, scoreAnswer, speedLeft } from '../web/src/game/scoring.js';
 import { rich } from '../web/src/lib/rich.js';
 import { normalizeTest } from '../web/src/lib/test-schema.js';
 import { equivalent, parse as readMath, toTex } from '../web/src/questions/_math.js';
@@ -22,10 +22,10 @@ test('published tests are valid', () => {
 });
 
 test('scoring matches the agreed rules', () => {
-  const base = { share: 1, timeLeft: 1, streak: 0, score: 5000 };
+  const base = { share: 1, speed: 1, streak: 0, score: 5000 };
   const points = (o) => scoreAnswer({ ...base, ...o }).points;
   assert.equal(points({}), 1000, 'agreed: 600 + 400 for speed');
-  assert.equal(points({ timeLeft: 0, streak: 9 }), 850, 'agreed: streak bonus stops at 250');
+  assert.equal(points({ speed: 0, streak: 9 }), 850, 'agreed: streak bonus stops at 250');
   assert.equal(points({ share: 0.5, streak: 3 }), 500, 'agreed: part of the answer gives part of the points, no streak bonus');
   assert.equal(points({ share: 0, power: 'jeopardy' }), -600, 'agreed: wrong with double or nothing loses 600');
   assert.equal(points({ share: 0, power: 'jeopardy', score: 200 }), -200, 'agreed: the score never drops below 0');

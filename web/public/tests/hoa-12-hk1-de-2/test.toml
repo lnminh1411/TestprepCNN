@@ -186,6 +186,7 @@ example_alt = "Amine với nitrous acid"
 
 [[questions]]
 id = "tn-5"
+calc = true
 type = "multiple_choice"
 prompt = "Từ glycine và alanine có thể tạo ra tối đa bao nhiêu dipeptide mạch hở?"
 options = ["1", "3", "2", "4"]
@@ -330,6 +331,7 @@ example_alt = "Quy tắc chiều phản ứng"
 
 [[questions]]
 id = "tn-17"
+calc = true
 type = "multiple_choice"
 prompt = "Pin Galvani gồm điện cực kim loại X (cực âm) và điện cực Cu (cực dương) có suất điện động chuẩn 0,466 V. Biết E° của $\\mathrm{Cu^{2+}/Cu}$ là +0,340 V. X là kim loại nào?"
 options = ["Ag (E° của $\\mathrm{Ag^+/Ag}$ = +0,799 V)", "Fe (E° của $\\mathrm{Fe^{2+}/Fe}$ = −0,44 V)", "Pb (E° của $\\mathrm{Pb^{2+}/Pb}$ = −0,126 V)", "Sn (E° của $\\mathrm{Sn^{2+}/Sn}$ = −0,137 V)"]
@@ -421,6 +423,7 @@ example_alt = "Bảng đếm trong peptide"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Thuỷ phân hoàn toàn 0,1 mol X cần 0,3 mol NaOH."
 answer = true
@@ -521,6 +524,7 @@ example_alt = "Sơ đồ pin Zn–Cu"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Suất điện động chuẩn của pin là 0,78 V."
 answer = true
@@ -554,6 +558,7 @@ example_alt = "So sánh anode và cathode"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "α-Amino acid X có %C = 51,28%; %H = 9,40%; %N = 11,97% về khối lượng, còn lại là oxygen. Phổ khối lượng cho biết phân tử khối của X là 117. Một phân tử X có bao nhiêu nguyên tử carbon? (Cho H = 1, C = 12, N = 14, O = 16. Chỉ điền số.)"
 answers = [["5"]]
@@ -565,6 +570,7 @@ example_alt = "Lập công thức từ % khối lượng và phổ MS"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Biết E° của $\\mathrm{Al^{3+}/Al}$ là −1,676 V và của $\\mathrm{Cu^{2+}/Cu}$ là +0,340 V. Suất điện động chuẩn của pin Al–Cu bằng bao nhiêu vôn? (Làm tròn đến hàng phần trăm.)"
 answers = [["2,02", "2.02"]]
@@ -587,6 +593,7 @@ example_alt = "So sánh trùng hợp và trùng ngưng"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Một loại polyethylene có phân tử khối trung bình 420 000. Hệ số polymer hoá trung bình của loại PE này là bao nhiêu? (Cho H = 1, C = 12. Chỉ điền số, viết liền.)"
 answers = [["15000", "15 000", "15.000"]]
@@ -609,6 +616,7 @@ example_alt = "Thang thế điện cực chuẩn"
 
 [[questions]]
 id = "tl-6"
+calc = true
 type = "fill_blank"
 prompt = "Pentapeptide mạch hở X được tạo từ 2 đơn vị Gly (M = 75), 2 đơn vị Ala (M = 89) và 1 đơn vị Val (M = 117). Phân tử khối của X là bao nhiêu? (Chỉ điền số.)"
 answers = [["373"]]

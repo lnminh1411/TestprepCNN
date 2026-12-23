@@ -5,7 +5,7 @@ import { memeUrl } from '../web/src/fun/meme-url.js';
 const pack = (await Promise.all((process.argv[3] ?? 'abcde').split('').map((k) => import(`../web/src/fun/pack/${k}.js`)))).flatMap((m) => m.default);
 const dir = process.argv[2];
 if (dir) mkdirSync(dir, { recursive: true });
-const values = { sec: 7, left: 4, streak: 6, pct: 73 };
+const values = { sec: 7, streak: 6, pct: 73 };
 const failed = [];
 let next = 0;
 await Promise.all(Array.from({ length: 10 }, async () => {

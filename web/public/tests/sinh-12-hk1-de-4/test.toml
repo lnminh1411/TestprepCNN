@@ -174,6 +174,7 @@ example_alt = "Bảng các tỉ lệ biến đổi"
 
 [[questions]]
 id = "tn-4"
+calc = true
 type = "multiple_choice"
 prompt = "Hai gene phân li độc lập, trội hoàn toàn. Phép lai nào cho đời con có 1/8 số cây mang cả hai tính trạng lặn?"
 options = ["AaBb × AaBb", "AaBb × aabb", "Aabb × aaBb", "AaBb × Aabb"]
@@ -186,6 +187,7 @@ example_alt = "Quy tắc nhân, ví dụ AaBb x Aabb"
 
 [[questions]]
 id = "tn-5"
+calc = true
 type = "multiple_choice"
 prompt = "Cho cây AABbDd tự thụ phấn qua nhiều thế hệ. Các gene phân li độc lập. Có thể tạo ra tối đa bao nhiêu dòng thuần khác nhau?"
 options = ["4", "9", "8", "2"]
@@ -198,6 +200,7 @@ example_alt = "Tạo dòng thuần bằng tự thụ phấn"
 
 [[questions]]
 id = "tn-6"
+calc = true
 type = "multiple_choice"
 prompt = "Hai bệnh lặn do hai gene phân li độc lập trên NST thường. Bố và mẹ đều có kiểu gene AaBb. Xác suất con đầu lòng mắc **đúng một** trong hai bệnh là"
 options = ["9/16.", "3/16.", "3/8.", "7/16."]
@@ -234,6 +237,7 @@ example_alt = "Bảng kiểu hình thể dị hợp"
 
 [[questions]]
 id = "tn-9"
+calc = true
 type = "multiple_choice"
 prompt = "Ở một loài hoa, chất trắng được enzyme A chuyển thành chất vàng, rồi enzyme B chuyển thành chất đỏ. Allele a, b không tạo enzyme. Hai gene phân li độc lập. Phép lai AaBb × aaBb cho đời con"
 options = ["1 đỏ : 1 vàng : 2 trắng.", "9 đỏ : 3 vàng : 4 trắng.", "3 đỏ : 4 vàng : 1 trắng.", "3 đỏ : 1 vàng : 4 trắng."]
@@ -270,6 +274,7 @@ example_alt = "Hemoglobin gồm sản phẩm của hai gene"
 
 [[questions]]
 id = "tn-12"
+calc = true
 type = "multiple_choice"
 prompt = "Bệnh mù màu do allele lặn m trên vùng không tương đồng của X. Bố mù màu, mẹ bình thường và không mang allele m. Con trai họ là XXY, nhìn màu bình thường, mang một allele m. Không có đột biến gene. NST giới tính đã không phân li"
 options = ["ở mẹ, trong giảm phân II.", "ở mẹ, trong giảm phân I.", "ở bố, trong giảm phân II.", "ở bố, trong giảm phân I."]
@@ -306,6 +311,7 @@ example_alt = "Bảng lai thuận và lai nghịch"
 
 [[questions]]
 id = "tn-15"
+calc = true
 type = "multiple_choice"
 prompt = "Nữ hoàng Victoria mang allele lặn gây máu khó đông trên X. Con trai bà, hoàng tử Leopold, bị bệnh và có một con gái. Con gái của Leopold"
 options = ["mang allele gây bệnh với xác suất 1/4.", "mang allele gây bệnh với xác suất 1/2.", "chắc chắn mang allele gây bệnh.", "chắc chắn không mang allele gây bệnh."]
@@ -330,6 +336,7 @@ example_alt = "Bảng lai XX x XY"
 
 [[questions]]
 id = "tn-17"
+calc = true
 type = "multiple_choice"
 prompt = "Lai gà trống và gà mái đều có chân bình thường được 2 trống bình thường : 1 mái bình thường : 1 mái chân ngắn. Gene nằm ở đâu và bố mẹ có kiểu gene thế nào? (B: bình thường, b: chân ngắn.)"
 options = ["Trên Z, bố $\\mathrm{Z^BZ^b}$, mẹ $\\mathrm{Z^BW}$", "Trên NST thường, bố Bb, mẹ Bb", "Trên Z, bố $\\mathrm{Z^BZ^B}$, mẹ $\\mathrm{Z^bW}$", "Trên W, bố ZZ, mẹ $\\mathrm{ZW^b}$"]
@@ -342,6 +349,7 @@ example_alt = "Ví dụ gene trên Z ở gà"
 
 [[questions]]
 id = "tn-18"
+calc = true
 type = "multiple_choice"
 prompt = "Ở ruồi giấm, W: mắt đỏ, w: mắt trắng, gene chỉ có trên X. Cho $\\mathrm{X^WX^w}$ × $\\mathrm{X^WY}$ được F₁. Lấy **các** ruồi cái mắt đỏ F₁ lai với ruồi đực mắt trắng. Theo lí thuyết, ruồi mắt trắng ở đời sau chiếm"
 options = ["1/3.", "1/8.", "1/2.", "1/4."]
@@ -360,6 +368,7 @@ text = "Trong một thí nghiệm lai hai tính trạng ở đậu Hà Lan, Mend
 
 [[questions.questions]]
 id = "a"
+calc = true
 type = "true_false"
 prompt = "Số liệu này gần với tỉ lệ 9 : 3 : 3 : 1."
 answer = true
@@ -371,6 +380,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Xét riêng màu hạt thì tỉ lệ vàng : xanh gần 9 : 7."
 answer = false
@@ -393,6 +403,7 @@ example_alt = "Bốn phép lai một gene"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Trong số hạt vàng, trơn ở F₂, theo lí thuyết có 4/9 dị hợp cả hai cặp gene."
 answer = true
@@ -410,6 +421,7 @@ text = "Giả sử màu da người do ba gene phân li độc lập, tương t�
 
 [[questions.questions]]
 id = "a"
+calc = true
 type = "true_false"
 prompt = "Con của họ có thể thuộc 4 mức màu da."
 answer = true
@@ -432,6 +444,7 @@ example_alt = "Tỉ lệ cộng gộp hai gene"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Xác suất sinh con mang đúng 1 allele trội là 3/8."
 answer = true
@@ -443,6 +456,7 @@ example_alt = "Tỉ lệ cộng gộp ba gene"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Xác suất con không mang allele trội nào là 1/64."
 answer = false
@@ -532,6 +546,7 @@ example_alt = "Bệnh do allele trội trên X"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Con gái của họ lấy chồng khoẻ mạnh, xác suất sinh con bị bệnh là 1/2, như nhau ở con trai và con gái."
 answer = true
@@ -554,6 +569,7 @@ example_alt = "Bệnh do allele trội trên X"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Cây AaBb tự thụ phấn, hai gene phân li độc lập, thu được 800 cây. Theo lí thuyết có bao nhiêu cây thuần chủng về cả hai cặp gene?"
 answers = [["200"]]
@@ -565,6 +581,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Bố $\\mathrm{I^AI^O}$ và mẹ $\\mathrm{I^BI^O}$ dự định sinh hai con. Xác suất cả hai con đều nhóm máu O là bao nhiêu phần trăm? (Chỉ ghi số, không làm tròn, không ghi dấu %.)"
 answers = [["6,25", "6.25"]]
@@ -576,6 +593,7 @@ example_alt = "Bảng lai bố A dị hợp và mẹ B dị hợp"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Ở một giống bí, A-B- quả dẹt, A-bb và aaB- quả tròn, aabb quả dài, hai gene phân li độc lập. Lai cây AaBb với cây aabb. Cây quả tròn chiếm bao nhiêu phần trăm ở đời con? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["50"]]
@@ -587,6 +605,7 @@ example_alt = "Lai phân tích cây AaBb"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Ở ong mật, ong thợ có 2n = 32. Một tinh trùng bình thường của ong đực có bao nhiêu NST?"
 answers = [["16"]]
@@ -598,6 +617,7 @@ example_alt = "Xác định giới tính ở ong mật"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Ở gà, A: lông vằn, a: không vằn, gene chỉ có trên Z. Lai gà trống $\\mathrm{Z^AZ^a}$ với gà mái $\\mathrm{Z^AW}$. Gà mái lông không vằn chiếm bao nhiêu phần trăm **tổng số** gà con? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["25"]]
@@ -609,6 +629,7 @@ example_alt = "Ví dụ gene trên Z ở gà"
 
 [[questions]]
 id = "tl-6"
+calc = true
 type = "fill_blank"
 prompt = "Máu khó đông do allele lặn h trên vùng không tương đồng của X. Người vợ bình thường, có bố mẹ bình thường và một em trai bị bệnh. Người chồng bình thường. Con đầu của họ là **con trai khoẻ mạnh**. Không có đột biến.\nNếu con thứ hai là con trai, xác suất đứa trẻ này bị bệnh là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
 answers = [["0,17", "0.17"]]

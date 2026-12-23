@@ -18,7 +18,7 @@ const VI_SHARE = 0.3; // of the others
 // The pack knows exact situations. Emoji, GIPHY and dropped files only know the broad mood.
 const MOOD = {
   right_fast: 'right', right: 'right', right_slow: 'right', comeback: 'right', streak: 'streak', powerup: 'powerup',
-  wrong_fast: 'wrong', wrong: 'wrong', wrong_slow: 'wrong', partial: 'wrong', timeout: 'wrong', streak_lost: 'wrong', jeopardy_lost: 'wrong',
+  wrong_fast: 'wrong', wrong: 'wrong', wrong_slow: 'wrong', partial: 'wrong', streak_lost: 'wrong', jeopardy_lost: 'wrong',
   final_high: 'final', final_mid: 'final', final_low: 'final',
 };
 const memes = [
@@ -136,7 +136,7 @@ function build(meme, values) {
   return { meme, art, el, glow };
 }
 
-/** mood: a key of MOOD. values: { sec, left, streak, pct } for the captions. */
+/** mood: a key of MOOD. values: { sec, streak, pct } for the captions. */
 export function preloadMeme(mood, values) {
   if (!getSettings().memes || prepared.has(mood)) return;
   const meme = pickMeme(mood);

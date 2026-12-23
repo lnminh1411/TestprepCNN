@@ -17,7 +17,7 @@ guide = "Dùng $(x^n)' = nx^{n-1}$."
 
 Text: `$math$` in LaTeX, `$$centred math$$`, `**bold**`, `*italic*`, `<u>underline</u>`, `\n` for a new line. In `"double quotes"` write `\\` for every LaTeX backslash. In `'single quotes'` write it once.
 
-Every question may also have `time` (seconds), `image` with `image_alt`, `audio`, `video`. Files sit in the test folder.
+Every question may also have `time` (seconds, there is no time limit: the speed points run out after this long), `calc = true` for a calculation (they run out 3 times slower), `image` with `image_alt`, `audio`, `video`. Files sit in the test folder.
 
 ## Top of the file
 

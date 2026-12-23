@@ -282,6 +282,7 @@ example_alt = "Các loại vật liệu polymer"
 
 [[questions]]
 id = "tn-13"
+calc = true
 type = "multiple_choice"
 prompt = "Một mạch nylon-6 có phân tử khối 15 820. Mỗi mắt xích $\\mathrm{{-}NH{-}[CH_2]_5{-}CO{-}}$ có M = 113. Bỏ qua hai đầu mạch, số mắt xích trong mạch là"
 options = ["113", "140", "70", "280"]
@@ -318,6 +319,7 @@ example_alt = "Quy tắc chiều phản ứng"
 
 [[questions]]
 id = "tn-16"
+calc = true
 type = "multiple_choice"
 prompt = "Hai pin Galvani chuẩn đều dùng Cu làm cực dương. Pin X–Cu có suất điện động 0,780 V, pin Y–Cu có suất điện động 1,102 V. Ghép X với Y thành một pin chuẩn thì"
 options = ["X là cực âm, suất điện động bằng 1,882 V", "Y là cực âm, suất điện động bằng 1,882 V", "Y là cực âm, suất điện động bằng 0,322 V", "X là cực âm, suất điện động bằng 0,322 V"]
@@ -382,6 +384,7 @@ example_alt = "Cách nhìn các gốc nối với nitrogen"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Phần trăm khối lượng của nitrogen trong dopamine là khoảng 9,15%. (Cho N = 14)"
 answer = true
@@ -521,6 +524,7 @@ example_alt = "So sánh anode và cathode"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Suất điện động chuẩn của pin là 1,539 V."
 answer = true
@@ -543,6 +547,7 @@ example_alt = "Quy tắc chiều phản ứng"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Khi có 2 mol electron chuyển qua dây dẫn thì có 1 mol Al bị oxi hoá."
 answer = false
@@ -554,6 +559,7 @@ example_alt = "Tính theo số mol electron"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Cho 9,0 gam amine X no, đơn chức, mạch hở tác dụng vừa đủ với dung dịch HCl, thu được 16,3 gam muối. Một phân tử X có bao nhiêu nguyên tử hydrogen? (Cho H = 1, C = 12, N = 14, Cl = 35,5. Chỉ điền số.)"
 answers = [["7"]]
@@ -565,6 +571,7 @@ example_alt = "Amine tác dụng với HCl tạo muối"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Hợp chất X có %C = 77,42%; %H = 7,53%; %N = 15,05% về khối lượng. Phổ khối lượng cho biết phân tử khối của X là 93. Tổng số nguyên tử trong một phân tử X là bao nhiêu? (Cho H = 1, C = 12, N = 14. Chỉ điền số.)"
 answers = [["14"]]
@@ -576,6 +583,7 @@ example_alt = "Lập công thức từ % khối lượng và phổ MS"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Biết E° của $\\mathrm{Mg^{2+}/Mg}$ là −2,356 V và của $\\mathrm{Ag^+/Ag}$ là +0,799 V. Suất điện động chuẩn của pin Mg–Ag bằng bao nhiêu vôn? (Viết đủ ba chữ số sau dấu phẩy.)"
 answers = [["3,155", "3.155"]]
@@ -598,6 +606,7 @@ example_alt = "Chất nào có phản ứng biuret"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Poly(methyl methacrylate) được điều chế từ methacrylic acid (M = 86) qua hai giai đoạn: ester hoá với methanol, rồi trùng hợp methyl methacrylate (M = 100). Hiệu suất chung là 60%. Từ 43 tấn methacrylic acid thu được bao nhiêu tấn polymer? (Chỉ điền số.)"
 answers = [["30"]]

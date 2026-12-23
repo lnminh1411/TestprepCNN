@@ -174,6 +174,7 @@ example_alt = "Bảng lai thuận và lai nghịch"
 
 [[questions]]
 id = "tn-4"
+calc = true
 type = "multiple_choice"
 prompt = "Lai phân tích một cây hạt vàng, trơn, đời con gồm 1 vàng, trơn : 1 vàng, nhăn. (A: vàng, B: trơn, trội hoàn toàn, phân li độc lập.) Kiểu gene cây đem lai là"
 options = ["AaBB.", "AaBb.", "AABb.", "AABB."]
@@ -186,6 +187,7 @@ example_alt = "Kết quả lai phân tích với AA và Aa"
 
 [[questions]]
 id = "tn-5"
+calc = true
 type = "multiple_choice"
 prompt = "A: thân cao, a: thân thấp; B: hoa đỏ, b: hoa trắng; trội hoàn toàn, phân li độc lập. Phép lai nào cho đời con **toàn** cây cao, hoa đỏ?"
 options = ["AABb × AaBB", "AaBB × AaBb", "AaBB × aaBB", "AABb × AaBb"]
@@ -198,6 +200,7 @@ example_alt = "Bốn phép lai một gene"
 
 [[questions]]
 id = "tn-6"
+calc = true
 type = "multiple_choice"
 prompt = "Hạt vàng (A) trội hoàn toàn so với hạt xanh (a). Cây Aa tự thụ phấn cho một quả có 4 hạt. Xác suất cả 4 hạt đều vàng là"
 options = ["81/256.", "3/16.", "1/256.", "3/4."]
@@ -210,6 +213,7 @@ example_alt = "Cách tính xác suất cho nhiều con"
 
 [[questions]]
 id = "tn-7"
+calc = true
 type = "multiple_choice"
 prompt = "Cây AaBbDd tự thụ phấn, các gene phân li độc lập. Tỉ lệ cây con có kiểu gene **giống** cây mẹ là"
 options = ["27/64.", "1/64.", "1/8.", "1/4."]
@@ -258,6 +262,7 @@ example_alt = "Bảng kiểu hình thể dị hợp"
 
 [[questions]]
 id = "tn-11"
+calc = true
 type = "multiple_choice"
 prompt = "Ở một giống bí, có allele A thì quả trắng bất kể gene B. Khi không có A, B cho quả vàng, bb cho quả xanh. Hai gene phân li độc lập. Phép lai AaBb × aabb cho đời con"
 options = ["12 trắng : 3 vàng : 1 xanh.", "1 trắng : 1 vàng : 1 xanh.", "1 trắng : 2 vàng : 1 xanh.", "2 trắng : 1 vàng : 1 xanh."]
@@ -342,6 +347,7 @@ example_alt = "Đường truyền của gene trên X"
 
 [[questions]]
 id = "tn-18"
+calc = true
 type = "multiple_choice"
 prompt = "Ở ruồi giấm, A: thân xám, a: thân đen, gene trên NST thường. B: mắt đỏ, b: mắt trắng, gene chỉ có trên X. Phép lai Aa$\\mathrm{X^BX^b}$ × Aa$\\mathrm{X^BY}$ cho đời con có tỉ lệ ruồi **đực** thân xám, mắt đỏ là"
 options = ["1/4.", "9/16.", "3/16.", "3/8."]
@@ -393,6 +399,7 @@ example_alt = "Cấu trúc nhóm trội ở F2"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Đời con có 6 loại kiểu gene."
 answer = true
@@ -421,6 +428,7 @@ example_alt = "Con đường chuyển hoá cần cả hai enzyme"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Cho F₁ tự thụ phấn, đời con có tỉ lệ 9 đỏ : 7 trắng."
 answer = true
@@ -432,6 +440,7 @@ example_alt = "Bảng 16 ô, tỉ lệ 9 : 7"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Khi F₁ tự thụ phấn, trong số cây hạt trắng, cây thuần chủng chiếm 1/7."
 answer = false
@@ -443,6 +452,7 @@ example_alt = "Bảng 16 ô, tỉ lệ 9 : 7"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Kí hiệu hai cặp gene là A, a và B, b (chữ hoa là allele trội). Lai F₁ với dòng AAbb được 1 đỏ : 1 trắng."
 answer = true
@@ -471,6 +481,7 @@ example_alt = "Mẹ mang allele lặn lai với bố bình thường"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Trong số con trai của họ, xác suất bị bệnh là 50%."
 answer = true
@@ -493,6 +504,7 @@ example_alt = "Bảng lai XX x XY"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Con gái họ có xác suất 25% bị bệnh."
 answer = false
@@ -521,6 +533,7 @@ example_alt = "Bảng lai F1 x F1 của Morgan"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Mọi ruồi cái mắt đỏ ở F₂ đều thuần chủng."
 answer = false
@@ -543,6 +556,7 @@ example_alt = "Bảng lai F1 x F1 của Morgan"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Lai ruồi cái F₁ với ruồi đực mắt trắng, đời con có 1/4 là ruồi cái mắt trắng."
 answer = true
@@ -554,6 +568,7 @@ example_alt = "Lai nghịch của Morgan"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Cây AaBbDdEe tự thụ phấn. Mỗi gene quy định một tính trạng, trội hoàn toàn, phân li độc lập. Đời con có tối đa bao nhiêu loại kiểu hình?"
 answers = [["16"]]
@@ -565,6 +580,7 @@ example_alt = "Quy tắc nhân khi tách từng cặp gene"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Một gene ở người có 2 allele, chỉ nằm trên NST X. Tính cả nam và nữ, có tối đa bao nhiêu loại kiểu gene về gene này?"
 answers = [["5"]]
@@ -576,6 +592,7 @@ example_alt = "Công thức đếm kiểu gene"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Ở một loài hoa, RR đỏ, Rr hồng, rr trắng. Gene khác, phân li độc lập: B thân cao trội hoàn toàn so với b thân thấp. Cây RrBb tự thụ phấn. Cây hoa hồng, thân cao chiếm bao nhiêu phần trăm ở đời con? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["37,5", "37.5"]]
@@ -587,6 +604,7 @@ example_alt = "Bảng lai của trội không hoàn toàn"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Chiều cao cây do ba gene phân li độc lập, tương tác cộng gộp. Cây thấp nhất (aabbdd) cao 130 cm, cây cao nhất (AABBDD) cao 190 cm. Cây AaBbDd cao bao nhiêu cm? (Chỉ ghi số.)"
 answers = [["160"]]
@@ -598,6 +616,7 @@ example_alt = "Tỉ lệ cộng gộp ba gene"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Hai vợ chồng đều có kiểu gene Aa, a gây bệnh lặn trên NST thường. Họ sinh hai con (không phải sinh đôi cùng trứng). Xác suất có **ít nhất một** con bị bệnh là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
 answers = [["0,44", "0.44"]]
@@ -609,6 +628,7 @@ example_alt = "Cách tính xác suất cho hai con"
 
 [[questions]]
 id = "tl-6"
+calc = true
 type = "fill_blank"
 prompt = "Người vợ nhóm máu A, nhìn màu bình thường, có mẹ nhóm máu O và bố mù màu. Người chồng nhóm máu B, nhìn màu bình thường, có bố nhóm máu O. Mù màu do allele lặn trên vùng không tương đồng của X, gene nhóm máu nằm trên NST thường.\nXác suất con đầu lòng của họ là **con trai, nhóm máu O, nhìn màu bình thường** là bao nhiêu phần trăm? (Chỉ ghi số, không làm tròn, không ghi dấu %.)"
 answers = [["6,25", "6.25"]]

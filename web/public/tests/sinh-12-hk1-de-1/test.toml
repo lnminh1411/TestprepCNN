@@ -162,6 +162,7 @@ example_alt = "Các bước lai chủ động"
 
 [[questions]]
 id = "tn-3"
+calc = true
 type = "multiple_choice"
 prompt = "Ở đậu Hà Lan, A quy định hoa tím trội hoàn toàn so với a quy định hoa trắng. Cho cây Aa tự thụ phấn, rồi cho từng cây hoa tím ở đời con tự thụ phấn riêng. Theo lí thuyết, tỉ lệ cây hoa tím cho đời sau có cả hoa trắng là"
 options = ["3/4.", "1/2.", "2/3.", "1/3."]
@@ -198,6 +199,7 @@ example_alt = "Cơ sở tế bào học của quy luật phân li"
 
 [[questions]]
 id = "tn-6"
+calc = true
 type = "multiple_choice"
 prompt = "**Một** tế bào sinh tinh có kiểu gene AaBb giảm phân bình thường, hai cặp gene nằm trên hai cặp NST khác nhau, không có trao đổi chéo. Tế bào này tạo ra bao nhiêu loại giao tử?"
 options = ["2", "4", "1", "8"]
@@ -210,6 +212,7 @@ example_alt = "Giảm phân của một tế bào AaBb"
 
 [[questions]]
 id = "tn-7"
+calc = true
 type = "multiple_choice"
 prompt = "Ở đậu Hà Lan, A: hạt vàng, a: hạt xanh; B: vỏ trơn, b: vỏ nhăn; trội hoàn toàn, phân li độc lập. Phép lai AaBb × aaBb cho đời con có tỉ lệ kiểu hình"
 options = ["3 vàng, trơn : 3 vàng, nhăn : 1 xanh, trơn : 1 xanh, nhăn.", "9 vàng, trơn : 3 vàng, nhăn : 3 xanh, trơn : 1 xanh, nhăn.", "1 vàng, trơn : 1 xanh, trơn : 1 vàng, nhăn : 1 xanh, nhăn.", "3 vàng, trơn : 3 xanh, trơn : 1 vàng, nhăn : 1 xanh, nhăn."]
@@ -222,6 +225,7 @@ example_alt = "Quy tắc nhân khi tách từng cặp gene"
 
 [[questions]]
 id = "tn-8"
+calc = true
 type = "multiple_choice"
 prompt = "Xét ba gene phân li độc lập, trội hoàn toàn. Phép lai AaBbDd × AaBbdd cho đời con có kiểu hình A-B-dd với tỉ lệ"
 options = ["9/32.", "3/32.", "9/64.", "27/64."]
@@ -258,6 +262,7 @@ example_alt = "Bảng lai hai cây hoa hồng"
 
 [[questions]]
 id = "tn-11"
+calc = true
 type = "multiple_choice"
 prompt = "Ở một loài ốc, vỏ nâu chỉ có khi mang cả allele A và allele B, các kiểu gene khác cho vỏ trắng. Hai gene phân li độc lập. Phép lai AaBb × aaBb cho đời con có tỉ lệ"
 options = ["9 nâu : 7 trắng.", "1 nâu : 1 trắng.", "3 nâu : 5 trắng.", "3 nâu : 1 trắng."]
@@ -270,6 +275,7 @@ example_alt = "Con đường chuyển hoá cần cả hai enzyme"
 
 [[questions]]
 id = "tn-12"
+calc = true
 type = "multiple_choice"
 prompt = "Chiều cao một loài cây do ba gene phân li độc lập, tương tác cộng gộp. Cây aabbdd cao 100 cm, mỗi allele trội làm cây cao thêm 10 cm. Cây AaBbDD cao bao nhiêu?"
 options = ["130 cm", "160 cm", "120 cm", "140 cm"]
@@ -330,6 +336,7 @@ example_alt = "Phả hệ của gene trên Y"
 
 [[questions]]
 id = "tn-17"
+calc = true
 type = "multiple_choice"
 prompt = "Ở ruồi giấm, W: mắt đỏ, w: mắt trắng, gene chỉ có trên X. Lai ruồi cái mắt trắng với ruồi đực mắt đỏ được F₁, cho F₁ giao phối với nhau được F₂. Tỉ lệ ruồi mắt trắng ở F₂ là"
 options = ["50%.", "75%.", "25%.", "12,5%."]
@@ -342,6 +349,7 @@ example_alt = "Lai nghịch của Morgan"
 
 [[questions]]
 id = "tn-18"
+calc = true
 type = "multiple_choice"
 prompt = "Bệnh máu khó đông do allele lặn h trên vùng không tương đồng của X. Bố bình thường $\\mathrm{X^HY}$, mẹ bình thường $\\mathrm{X^HX^h}$ sinh con trai XXY bị máu khó đông. Biết không có đột biến gene. Lỗi phân li NST giới tính đã xảy ra"
 options = ["ở bố, trong giảm phân II.", "ở bố, trong giảm phân I.", "ở mẹ, trong giảm phân I.", "ở mẹ, trong giảm phân II."]
@@ -371,6 +379,7 @@ example_alt = "Hai cặp gene trên hai cặp NST"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Trong số cây hạt vàng, trơn ở F₂, cây thuần chủng chiếm 1/9."
 answer = true
@@ -382,6 +391,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Các cây có kiểu hình khác cả hai cây P chiếm 3/8 ở F₂."
 answer = true
@@ -393,6 +403,7 @@ example_alt = "Bảng 16 ô của AaBb x AaBb"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Lấy ngẫu nhiên một cây hạt xanh, trơn ở F₂ cho tự thụ phấn, xác suất để đời con toàn hạt xanh, trơn là 1/4."
 answer = false
@@ -432,6 +443,7 @@ example_alt = "Bảng nhóm máu ABO"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Xác suất họ sinh con nhóm máu A là 50%."
 answer = true
@@ -443,6 +455,7 @@ example_alt = "Ví dụ bảng lai nhóm máu"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Nếu họ có người con nhóm máu B lấy người nhóm máu O thì xác suất đứa cháu sinh ra có nhóm máu O là 1/2."
 answer = true
@@ -460,6 +473,7 @@ text = "Ở một loài chuột, allele D cần để tạo sắc tố, kiểu g
 
 [[questions.questions]]
 id = "a"
+calc = true
 type = "true_false"
 prompt = "Đời con có tỉ lệ 9 đen : 3 nâu : 4 trắng."
 answer = true
@@ -482,6 +496,7 @@ example_alt = "So sánh gene allele và gene không allele"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Trong số chuột lông trắng ở đời con, chuột đồng hợp cả hai cặp gene chiếm 1/4."
 answer = false
@@ -493,6 +508,7 @@ example_alt = "Gene D quyết định có sắc tố hay không"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Lai chuột nâu bbDd với chuột trắng bbdd, đời con có tỉ lệ 1 nâu : 1 trắng."
 answer = true
@@ -543,6 +559,7 @@ example_alt = "Mẹ mang allele lặn lai với bố bình thường"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Con gái của họ lấy chồng nhìn màu bình thường, xác suất con đầu lòng mù màu là 1/8."
 answer = true
@@ -554,6 +571,7 @@ example_alt = "Đường truyền của gene trên X"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Các gene phân li độc lập. Phép lai AaBbDdEe × AaBbddEE cho đời con có tối đa bao nhiêu loại kiểu gene?"
 answers = [["36"]]
@@ -565,6 +583,7 @@ example_alt = "Quy tắc nhân khi tách từng cặp gene"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "Cây AaBbDd tự thụ phấn, các gene phân li độc lập. Theo lí thuyết, cây đồng hợp về cả ba cặp gene chiếm bao nhiêu phần trăm ở đời con? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["12,5", "12.5"]]
@@ -576,6 +595,7 @@ example_alt = "Tỉ lệ AA, Aa, aa ở F2"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Màu hạt do ba gene phân li độc lập, tương tác cộng gộp. Cây AaBbDd tự thụ phấn. Tỉ lệ hạt mang đúng 2 allele trội là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
 answers = [["0,23", "0.23"]]
@@ -587,6 +607,7 @@ example_alt = "Tỉ lệ cộng gộp ba gene"
 
 [[questions]]
 id = "tl-4"
+calc = true
 type = "fill_blank"
 prompt = "Ở một loài châu chấu, con cái XX, con đực XO. Tế bào sinh dưỡng của con đực có 23 NST. Trứng bình thường của con cái có bao nhiêu NST?"
 answers = [["12"]]
@@ -598,6 +619,7 @@ example_alt = "Ví dụ loài có 2n = 18"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "Ở một loài hoa, có cả A và B thì hoa đỏ, các kiểu gene khác cho hoa trắng, hai gene phân li độc lập. Cây AaBb tự thụ phấn. Lấy ngẫu nhiên một cây hoa **đỏ** ở đời con, xác suất cây này thuần chủng là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
 answers = [["0,11", "0.11"]]
@@ -609,6 +631,7 @@ example_alt = "Bảng 16 ô, tỉ lệ 9 : 7"
 
 [[questions]]
 id = "tl-6"
+calc = true
 type = "fill_blank"
 prompt = "Bệnh bạch tạng do allele lặn a trên NST thường. Bệnh mù màu do allele lặn m trên vùng không tương đồng của X.\nNgười vợ không bị bệnh nào, có bố mù màu (không bạch tạng), mẹ không bị bệnh nào và em trai bạch tạng. Người chồng không bị bệnh nào, có mẹ bạch tạng.\nTheo lí thuyết, xác suất họ sinh con đầu lòng **không bị bệnh nào** là bao nhiêu phần trăm? (Chỉ ghi số, không ghi dấu %.)"
 answers = [["62,5", "62.5"]]

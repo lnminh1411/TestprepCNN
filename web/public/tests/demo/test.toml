@@ -168,6 +168,7 @@ hint = "Nitrogen chiếm gần bốn phần năm."
 
 [[questions]]
 id = "do-thi"
+calc = true
 type = "graphing"
 prompt = "Vẽ đồ thị hàm số $y = x^2 - 4x + 3$. Đặt đỉnh trước, rồi một điểm nữa."
 mode = "parabola"
@@ -182,6 +183,7 @@ example_alt = "Parabol y = x² - 4x + 3 có đỉnh (2; -1), cắt trục tung t
 
 [[questions]]
 id = "bieu-thuc"
+calc = true
 type = "math_response"
 prompt = "Tính đạo hàm của $y = x^3 - 3x^2 + 2$."
 answer = "3x^2 - 6x"
@@ -221,6 +223,7 @@ video = "roi-tu-do.mp4"
 
 [[questions.questions]]
 id = "giay-1"
+calc = true
 at = 5.8
 type = "multiple_choice"
 prompt = "Sau 1 giây, viên bi rơi được bao nhiêu mét?"
@@ -231,6 +234,7 @@ hint = "Dùng $h = \\dfrac{1}{2}gt^2$ với $g = 10$ m/s²."
 
 [[questions.questions]]
 id = "giay-2"
+calc = true
 at = 11.5
 type = "fill_blank"
 prompt = "Riêng trong giây thứ hai, viên bi rơi thêm bao nhiêu mét? (chỉ điền số)"

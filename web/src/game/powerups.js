@@ -5,7 +5,7 @@ export const POWERUPS = {
   fifty: { name: '50-50', icon: 'dual_screen_group', text: 'Bỏ một nửa đáp án sai', erases: true },
   eraser: { name: 'Cục tẩy', icon: 'eraser', text: 'Xóa 1 đáp án sai', erases: true },
   immunity: { name: 'Miễn nhiễm', icon: 'heart', text: 'Sai thì được chọn lại 1 lần' },
-  freeze: { name: 'Đóng băng', icon: 'timer', text: 'Dừng đồng hồ câu này', timed: true },
+  freeze: { name: 'Đóng băng', icon: 'timer', text: 'Từ giờ nghĩ lâu không mất điểm câu này' },
   jeopardy: { name: 'Được ăn cả', icon: 'scales', text: 'Đúng: x2 điểm. Sai: mất 600 điểm' },
   supersonic: { name: 'Siêu thanh', icon: 'rocket', text: 'x1.5 điểm trong 20 giây' },
   streak_saver: { name: 'Giữ chuỗi', icon: 'shield', text: 'Sai câu này vẫn giữ chuỗi' },

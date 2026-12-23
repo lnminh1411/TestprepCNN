@@ -150,6 +150,7 @@ example_alt = "Bậc của amine"
 
 [[questions]]
 id = "tn-2"
+calc = true
 type = "multiple_choice"
 prompt = "Ứng với công thức phân tử $\\mathrm{C_4H_{11}N}$ có bao nhiêu amine bậc một là đồng phân cấu tạo của nhau?"
 options = ["3", "4", "2", "8"]
@@ -186,6 +187,7 @@ example_alt = "Chiều di chuyển của amino acid trong điện trường"
 
 [[questions]]
 id = "tn-5"
+calc = true
 type = "multiple_choice"
 prompt = "Thuỷ phân hoàn toàn 1 mol tetrapeptide X thu được 2 mol Gly, 1 mol Ala và 1 mol Val. Thuỷ phân không hoàn toàn X thu được các dipeptide Gly-Ala, Ala-Val và Val-Gly. Trình tự của X là"
 options = ["Ala-Val-Gly-Gly", "Gly-Gly-Ala-Val", "Val-Gly-Ala-Gly", "Gly-Ala-Val-Gly"]
@@ -330,6 +332,7 @@ example_alt = "Cách tính suất điện động chuẩn"
 
 [[questions]]
 id = "tn-17"
+calc = true
 type = "multiple_choice"
 prompt = "Pin Galvani tạo từ hai cặp $\\mathrm{Sn^{2+}/Sn}$ (E° = −0,137 V) và $\\mathrm{Cu^{2+}/Cu}$ (E° = +0,340 V) đang hoạt động. Phát biểu nào đúng?"
 options = ["Electron chuyển từ thanh Cu sang thanh Sn qua cầu muối", "Nồng độ $\\mathrm{Sn^{2+}}$ giảm dần", "Thanh Cu là cực âm", "Electron chuyển từ thanh Sn sang thanh Cu qua dây dẫn"]
@@ -393,6 +396,7 @@ example_alt = "Phản ứng của aniline"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Nếu ống 3 chứa 0,93 gam aniline và lượng bromine dư thì thu được tối đa 3,30 gam kết tủa. (Cho H = 1, C = 12, N = 14, Br = 80)"
 answer = true
@@ -443,6 +447,7 @@ example_alt = "Chất nào có phản ứng biuret"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "1 mol X phản ứng được tối đa với 3 mol NaOH khi đun nóng."
 answer = false
@@ -493,6 +498,7 @@ example_alt = "Vì sao polyamide kém bền trong kiềm"
 
 [[questions.questions]]
 id = "d"
+calc = true
 type = "true_false"
 prompt = "Mỗi mắt xích của X, $\\mathrm{{-}NH{-}[CH_2]_6{-}NH{-}CO{-}[CH_2]_4{-}CO{-}}$, có phân tử khối bằng 226. (Cho H = 1, C = 12, N = 14, O = 16)"
 answer = true
@@ -521,6 +527,7 @@ example_alt = "So sánh anode và cathode"
 
 [[questions.questions]]
 id = "b"
+calc = true
 type = "true_false"
 prompt = "Suất điện động chuẩn của pin là 0,037 V."
 answer = false
@@ -532,6 +539,7 @@ example_alt = "Cách tính suất điện động chuẩn"
 
 [[questions.questions]]
 id = "c"
+calc = true
 type = "true_false"
 prompt = "Khi điện cực Zn giảm 0,65 gam thì điện cực Ag tăng 1,08 gam. (Cho Zn = 65, Ag = 108)"
 answer = false
@@ -554,6 +562,7 @@ example_alt = "Ion từ cầu muối đi về hai điện cực"
 
 [[questions]]
 id = "tl-1"
+calc = true
 type = "fill_blank"
 prompt = "Amine X có thành phần khối lượng: %C = 61,02%; %H = 15,25%; %N = 23,73%. Phổ khối lượng cho biết phân tử khối của X là 59. Có bao nhiêu công thức cấu tạo amine phù hợp với X? (Cho H = 1, C = 12, N = 14. Chỉ điền số.)"
 answers = [["4"]]
@@ -565,6 +574,7 @@ example_alt = "Lập công thức từ % khối lượng và phổ MS"
 
 [[questions]]
 id = "tl-2"
+calc = true
 type = "fill_blank"
 prompt = "α-Amino acid Y có %C = 40,45%; %H = 7,87%; %N = 15,73% về khối lượng, còn lại là oxygen. Phổ khối lượng cho biết phân tử khối của Y là 89. Một phân tử Y có bao nhiêu nguyên tử hydrogen? (Cho H = 1, C = 12, N = 14, O = 16. Chỉ điền số.)"
 answers = [["7"]]
@@ -576,6 +586,7 @@ example_alt = "Lập công thức từ % khối lượng và phổ MS"
 
 [[questions]]
 id = "tl-3"
+calc = true
 type = "fill_blank"
 prompt = "Biết E° của $\\mathrm{Pb^{2+}/Pb}$ là −0,126 V và của $\\mathrm{Ag^+/Ag}$ là +0,799 V. Suất điện động chuẩn của pin Pb–Ag bằng bao nhiêu vôn? (Viết đủ ba chữ số sau dấu phẩy.)"
 answers = [["0,925", "0.925"]]
@@ -598,6 +609,7 @@ example_alt = "Phân loại polymer theo nguồn gốc"
 
 [[questions]]
 id = "tl-5"
+calc = true
 type = "fill_blank"
 prompt = "PVC được sản xuất từ ethylene theo sơ đồ $\\mathrm{C_2H_4 \\rightarrow C_2H_3Cl \\rightarrow PVC}$ với hiệu suất chung của cả quá trình là 60%. Từ 2,8 tấn ethylene thu được bao nhiêu tấn PVC? (Cho H = 1, C = 12, Cl = 35,5. Viết đủ hai chữ số sau dấu phẩy.)"
 answers = [["3,75", "3.75"]]

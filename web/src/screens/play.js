@@ -7,7 +7,7 @@ import { mountSegment } from '../lib/segment.js';
 import { play as sound } from '../lib/sound.js';
 import { TYPES } from '../questions/types.js';
 import { VIEWS } from '../questions/views.js';
-import { scoreAnswer, SUPERSONIC_MS } from '../game/scoring.js';
+import { scoreAnswer, speedLeft, SUPERSONIC_MS } from '../game/scoring.js';
 import { POWERUPS, MAX_HELD, EARN_EVERY, draw } from '../game/powerups.js';
 import { finalMood, finish, loadSession, saveSession, seeded, shuffled, summary } from '../game/session.js';
 import { mountMusic } from '../fun/music.js';
@@ -31,9 +31,6 @@ export function play(root, test) {
   const counter = h('span tabular-nums text-text-2');
   const score = h('span font-semibold tabular-nums');
   const streak = h('span inline-flex items-center gap-1 tabular-nums');
-  const timeText = h('span w-8 text-right font-semibold tabular-nums');
-  const timeFill = h('div h-full origin-left bg-accent transition-[transform,background-color] duration-100 ease-linear');
-  const timeBar = h('div h-1 5 bg-divider', { 'aria-hidden': 'true' }, timeFill);
   const stage = h('div flex min-w-0 grow flex-col');
   const side = h('aside shrink-0 empty:hidden');
   const dock = h('div sticky bottom-0 z-10 mt-auto border-t border-divider bg-bg transition-[background-color] duration-200 pb-[env(safe-area-inset-bottom)]');
@@ -92,9 +89,7 @@ export function play(root, test) {
     const q = byId.get(s.order[s.i]);
     const type = TYPES[q.type];
     const graded = type.kind === 'graded';
-    const timed = graded;
-    const total = q.time * 1000;
-    let left = total, running = !q.clip, done = false, retried = false;
+    let spent = 0, running = !q.clip, done = false, retried = false;
 
     const area = h('div mt-4');
     const note = h('p mt-3 font-semibold text-warn', { role: 'status' });
@@ -142,7 +137,7 @@ export function play(root, test) {
       q.passage && h('article card max-h-[45dvh] overflow-y-auto p-4 text-base leading-7 lg:max-h-[70dvh] lg:w-2/5 lg:shrink-0', { tabindex: '0', 'aria-label': 'Đoạn đọc', 'data-fit': '' },
         q.passage.title && h('h3 mb-2', { html: rich(q.passage.title) }), q.passage.image && h('img mb-3 rounded', { src: ctx.asset(q.passage.image), alt: '' }), h('div', { html: rich(q.passage.text) })),
       card));
-    resize(dock, () => dock.replaceChildren(timed ? timeBar : '', h('div mx-auto flex min-h-18 max-w-6xl items-center gap-3 p-3', null, timed && timeText, tray, type.kind === 'free' && h('button btn btn-subtle min-h-12', { type: 'button', onclick: () => { if (done) return; done = true; view.lock(); collapse(help); s.results[q.id] = { kind: 'skipped' }; next(null); } }, 'Bỏ qua'), !ONE_TAP.has(q.type) && submit)));
+    resize(dock, () => dock.replaceChildren(h('div mx-auto flex min-h-18 max-w-6xl items-center gap-3 p-3', null, tray, type.kind === 'free' && h('button btn btn-subtle min-h-12', { type: 'button', onclick: () => { if (done) return; done = true; view.lock(); collapse(help); s.results[q.id] = { kind: 'skipped' }; next(null); } }, 'Bỏ qua'), !ONE_TAP.has(q.type) && submit)));
     dock.className = dock.className.replace(/ (bg-ok-bg|bg-bad-bg)/g, '');
     dock.classList.add('bg-bg');
 
@@ -173,7 +168,7 @@ export function play(root, test) {
       ctx.changed();
     };
     function drawTray() {
-      if (!timed) return tray.replaceChildren();
+      if (!graded) return tray.replaceChildren();
       const active = [s.power, s.supersonicLeft > 0 && s.power !== 'supersonic' && 'supersonic'].filter(Boolean);
       tray.replaceChildren(
         ...active.map((id) => h('span chip is-selected pop', { title: POWERUPS[id].text }, icon(POWERUPS[id].icon, 'filled'), `${POWERUPS[id].name}`)),
@@ -190,29 +185,21 @@ export function play(root, test) {
       segment = mountSegment(clipBox, q.clip, { asset: ctx.asset, onRunning: (on) => quiet(q.clip, on), onDone: unlock, onError: () => { say('Video không tải được. Bạn vẫn trả lời được câu này.'); unlock(); } });
     }
 
-    if (timed) {
-      let last = performance.now(), lastSecond = null;
-      const tick = () => {
+    if (graded) {
+      let last = performance.now();
+      timer = setInterval(() => {
         const now = performance.now();
-        const step = Math.min(250, now - last); // a hidden tab ticks slowly, so the clock nearly stops there
+        const step = Math.min(250, now - last); // a hidden tab ticks slowly, so thinking time nearly stops there
         last = now;
         if (done || !running) return;
         if (s.supersonicLeft > 0) { s.supersonicLeft = Math.max(0, s.supersonicLeft - step); if (!s.supersonicLeft) drawTray(); }
-        if (s.power !== 'freeze') left -= step;
-        const sec = Math.max(0, Math.ceil(left / 1000));
-        timeFill.style.transform = `scaleX(${Math.max(0, left / total)})`;
-        timeFill.classList.toggle('bg-bad', sec <= 5);
-        timeFill.classList.toggle('bg-accent', sec > 5);
-        if (sec !== lastSecond) { timeText.textContent = sec; if (sec <= 5 && sec > 0 && lastSecond != null && s.power !== 'freeze') sound('tick'); lastSecond = sec; }
-        if (left <= 0) answer(true);
-      };
-      tick();
-      timer = setInterval(tick, 100);
+        if (s.power !== 'freeze') spent += step;
+      }, 100);
     }
 
     function giveUp() {
       if (done || !running) return;
-      if (graded) return answer(false, true);
+      if (graded) return answer(true);
       done = true;
       view.lock();
       collapse(help);
@@ -223,12 +210,12 @@ export function play(root, test) {
     }
 
     // gaveUp: the student asked for the answer. Same as a wrong answer, whatever was picked so far.
-    async function answer(timeout = false, gaveUp = false) {
-      if (done || (!running && !timeout)) return;
-      const value = view.answer() ?? (timeout || gaveUp ? view.partial?.() ?? null : null);
-      if (value == null && !timeout && !gaveUp) return;
+    async function answer(gaveUp = false) {
+      if (done || !running) return;
+      const value = view.answer() ?? (gaveUp ? view.partial?.() ?? null : null);
+      if (value == null && !gaveUp) return;
       const share = graded ? (gaveUp ? 0 : type.grade(q, value)) : null;
-      if (graded && share < 1 && s.power === 'immunity' && !retried && !timeout && !gaveUp) {
+      if (graded && share < 1 && s.power === 'immunity' && !retried && !gaveUp) {
         retried = true;
         say('Miễn nhiễm! Chọn lại một lần nữa.');
         area.classList.remove('shake'); void area.offsetWidth; area.classList.add('shake');
@@ -273,7 +260,7 @@ export function play(root, test) {
       let gained = null;
       const power = s.power;
       const before = { streak: s.streak, misses: s.misses ?? 0 };
-      const r = scoreAnswer({ share, timeLeft: left / total, streak: s.streak, score: s.score, power, supersonic: s.supersonicLeft > 0 });
+      const r = scoreAnswer({ share, speed: speedLeft(spent, q), streak: s.streak, score: s.score, power, supersonic: s.supersonicLeft > 0 });
       Object.assign(s, { score: r.score, streak: r.streak, bestStreak: Math.max(s.bestStreak, r.streak) });
       const { points } = r;
       if (full && ++s.rights % EARN_EVERY === 0 && s.held.length < MAX_HELD) s.held.push((gained = draw(s.held)));
@@ -283,7 +270,7 @@ export function play(root, test) {
       saveSession(s);
       drawHud();
       const onStreak = full && s.streak >= 3 && s.streak % 3 === 0;
-      const used = 1 - Math.max(0, left) / total;
+      const used = spent / (q.time * 1000); // for the choice of meme
       const lastOne = s.i + 1 >= s.order.length;
       const pct = lastOne ? summary(test, s).pct : Math.round(share * 100);
       let mood = null;
@@ -291,24 +278,23 @@ export function play(root, test) {
       else {
         mood = full
           ? onStreak ? 'streak' : power ? 'powerup' : before.misses >= 2 ? 'comeback' : used < 0.3 ? 'right_fast' : used > 0.75 ? 'right_slow' : 'right'
-          : gaveUp ? 'wrong' : timeout && !share ? 'timeout' : power === 'jeopardy' ? 'jeopardy_lost' : before.streak >= 3 && !s.streak ? 'streak_lost' : share > 0 ? 'partial' : used < 0.3 ? 'wrong_fast' : used > 0.75 ? 'wrong_slow' : 'wrong';
+          : gaveUp ? 'wrong' : power === 'jeopardy' ? 'jeopardy_lost' : before.streak >= 3 && !s.streak ? 'streak_lost' : share > 0 ? 'partial' : used < 0.3 ? 'wrong_fast' : used > 0.75 ? 'wrong_slow' : 'wrong';
       }
-      if (mood) preloadMeme(mood, { sec: Math.max(1, Math.round((used * total) / 1000)), left: Math.max(0, Math.floor(left / 1000)), streak: s.streak || before.streak, pct });
+      if (mood) preloadMeme(mood, { sec: Math.max(1, Math.round(spent / 1000)), streak: s.streak || before.streak, pct });
       sound(full ? (onStreak ? 'streak' : 'right') : 'wrong');
       if (full) burst(onStreak ? 'streak' : 'right');
       const stats = h('span');
       sendAnswer(test.slug, q.id, { correct: full && !retried }).then((res) => { if (res?.total > 1) stats.textContent = `${res.correctPct}% các bạn trả lời đúng ngay lần đầu.`; });
       feedback({
-        timeout,
         tone: full ? 'ok' : 'bad', points, stats,
         help: full ? ['guide'] : gaveUp ? ['image'] : ['hint', 'guide', 'image'],
-        title: gaveUp ? 'Đáp án đây' : full ? praise() : timeout && !share ? 'Hết giờ!' : share > 0 ? `Đúng ${Math.round(share * 100)}%` : tease(),
+        title: gaveUp ? 'Đáp án đây' : full ? praise() : share > 0 ? `Đúng ${Math.round(share * 100)}%` : tease(),
         extra: gained && `Nhận powerup: ${POWERUPS[gained].name}`,
         mood: lastOne ? null : mood,
       });
     }
 
-    function feedback({ timeout = false, tone, title, points, help: parts = [], extra, stats, mood = null }) {
+    function feedback({ tone, title, points, help: parts = [], extra, stats, mood = null }) {
       const go = h('button btn btn-accent min-h-12 min-w-32 text-base', { type: 'button', onclick: () => next(mood) }, s.i + 1 < s.order.length ? 'Câu tiếp' : 'Xem kết quả', icon('chevron_right'));
       dock.classList.remove('bg-bg');
       dock.classList.add(tone === 'ok' ? 'bg-ok-bg' : tone === 'bad' ? 'bg-bad-bg' : 'bg-bg');
@@ -319,10 +305,9 @@ export function play(root, test) {
           ((v) => v && h('div max-h-[42dvh] overflow-y-auto', null, v))(helpView(test.slug, q, parts, parts.length > 1)),
           h('p caption mt-1 empty:hidden', null, extra, extra && stats && ' ', stats)), go)));
       fitMath(dock);
-      // Out of time in the middle of typing: the next key must not skip the explanation.
       onEnter = null;
-      (timeout ? dock.lastChild : go).focus({ preventScroll: true });
-      setTimeout(() => { if (go.isConnected) onEnter = () => go.click(); }, timeout ? 1000 : 0);
+      go.focus({ preventScroll: true });
+      setTimeout(() => { if (go.isConnected) onEnter = () => go.click(); }); // not for the key press that sent the answer
     }
 
     let leaving = false;
