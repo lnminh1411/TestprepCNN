@@ -1,0 +1,619 @@
+title = "Đề số 2"
+
+subject = "Sinh học 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "Mendel, tương tác gene, di truyền giới tính. 10 câu nền tảng và 40 câu luyện đề."
+
+[[questions]]
+id = "cb-1"
+type = "multiple_choice"
+prompt = "\"Hạt vàng\", \"thân cao\", \"nhóm máu A\" là ví dụ về"
+options = ["allele.", "kiểu gene.", "kiểu hình.", "giao tử."]
+answer = 2
+time = 30
+pinned = true
+hint = "Đây là những điều ta quan sát hoặc xét nghiệm được."
+guide = "Kiểu hình là đặc điểm biểu hiện ra của cơ thể. Kiểu gene là tổ hợp allele nằm bên dưới, ví dụ Aa."
+example_image = "khai-niem.svg"
+example_alt = "Bảng các khái niệm di truyền cơ bản"
+
+[[questions]]
+id = "cb-2"
+type = "multiple_choice"
+prompt = "Hai gene **không** allele là hai gene"
+options = ["luôn quy định cùng một tính trạng.", "nằm ở hai locus khác nhau.", "nằm ở cùng một locus.", "luôn nằm trên NST giới tính."]
+answer = 1
+time = 30
+pinned = true
+hint = "So sánh cặp A và a với cặp A và B."
+guide = "Allele của nhau thì chung một locus. Khác locus, như A và B, là gene không allele.\nGene không allele có thể quy định các tính trạng khác nhau hoặc cùng một tính trạng."
+example_image = "allele.svg"
+example_alt = "So sánh gene allele và gene không allele"
+
+[[questions]]
+id = "cb-3"
+type = "multiple_choice"
+prompt = "Cơ thể nào sau đây đồng hợp về cả hai cặp gene?"
+options = ["AaBb", "AaBB", "AAbb", "AABb"]
+answer = 2
+time = 30
+pinned = true
+hint = "Mỗi cặp phải gồm hai chữ giống hệt nhau."
+guide = "AAbb có AA và bb, cả hai cặp đều gồm hai allele giống nhau.\nĐồng hợp không có nghĩa là toàn trội."
+example_image = "khai-niem.svg"
+example_alt = "Bảng các khái niệm di truyền cơ bản"
+
+[[questions]]
+id = "cb-4"
+type = "multiple_choice"
+prompt = "Cặp nào sau đây là hai đặc tính tương phản của cùng một tính trạng?"
+options = ["Thân thấp và hạt xanh", "Hạt vàng và thân cao", "Hoa tím và vỏ hạt trơn", "Vỏ hạt trơn và vỏ hạt nhăn"]
+answer = 3
+time = 30
+pinned = true
+hint = "Hai đặc tính phải cùng nói về một thứ."
+guide = "Trơn và nhăn đều nói về hình dạng vỏ hạt. Các cặp còn lại ghép hai tính trạng khác nhau."
+example_image = "tinh-trang.svg"
+example_alt = "Các tính trạng tương phản ở đậu Hà Lan"
+
+[[questions]]
+id = "cb-5"
+type = "multiple_choice"
+prompt = "Lai thuận nghịch là hai phép lai trong đó"
+options = ["cả hai lần đều dùng cùng một cây làm mẹ.", "vai trò làm bố và làm mẹ của hai dạng được đổi cho nhau.", "cây tự thụ phấn hai thế hệ liên tiếp.", "F₁ được lai trở lại với cây lặn."]
+answer = 1
+time = 30
+pinned = true
+hint = "Từ \"nghịch\" ở đây nói về vị trí của bố và mẹ."
+guide = "Lần một lấy hoa tím làm mẹ, lần hai lấy hoa trắng làm mẹ.\nSo sánh hai kết quả giúp nhận ra gene nằm trên NST thường hay NST giới tính."
+example_image = "thuan-nghich.svg"
+example_alt = "Bảng lai thuận và lai nghịch"
+
+[[questions]]
+id = "cb-6"
+type = "multiple_choice"
+prompt = "Theo quy luật phân li, mỗi giao tử của cơ thể lưỡng bội mang"
+options = ["chỉ các allele trội.", "một nửa của mỗi allele.", "một allele của mỗi cặp allele.", "cả hai allele của mỗi cặp."]
+answer = 2
+time = 30
+pinned = true
+hint = "Giao tử có bộ NST n."
+guide = "Hai allele trong cặp tách nhau khi tạo giao tử, nên giao tử chỉ nhận một allele, còn nguyên vẹn."
+example_image = "phan-li.svg"
+example_alt = "Cơ sở tế bào học của quy luật phân li"
+
+[[questions]]
+id = "cb-7"
+type = "multiple_choice"
+prompt = "Kiểu tương tác trong đó mỗi allele trội của các gene khác nhau góp một phần như nhau vào kiểu hình là"
+options = ["di truyền liên kết với giới tính.", "trội không hoàn toàn.", "tương tác cộng gộp.", "đồng trội."]
+answer = 2
+time = 30
+pinned = true
+hint = "Càng nhiều allele trội thì mức biểu hiện càng cao."
+guide = "Các phần đóng góp cộng lại, ví dụ màu da: càng nhiều allele trội, da càng sẫm.\nĐồng trội và trội không hoàn toàn là quan hệ giữa các allele của **một** gene."
+example_image = "cong-gop.svg"
+example_alt = "Tỉ lệ cộng gộp hai gene"
+
+[[questions]]
+id = "cb-8"
+type = "multiple_choice"
+prompt = "Vùng tương đồng trên cặp NST X và Y chứa"
+options = ["các gene có mặt trên cả X và Y.", "các gene chỉ có trên X.", "gene SRY.", "các gene chỉ có trên Y."]
+answer = 0
+time = 30
+pinned = true
+hint = "\"Tương đồng\" nghĩa là giống nhau về vị trí gene."
+guide = "Gene ở vùng tương đồng (PAR1, PAR2) có locus trên cả hai NST.\nSRY nằm ở vùng chỉ có trên Y."
+example_image = "vung-xy.svg"
+example_alt = "Các vùng trên NST X và Y"
+
+[[questions]]
+id = "cb-9"
+type = "multiple_choice"
+prompt = "Ở chim, cá thể có cặp NST giới tính ZW là"
+options = ["con cái.", "con non chưa có giới tính.", "con đực.", "con đực hoặc con cái, tuỳ nhiệt độ."]
+answer = 0
+time = 30
+pinned = true
+hint = "Ở chim, ngược với người, giới nào có hai NST giới tính khác nhau?"
+guide = "Chim mái ZW, chim trống ZZ."
+example_image = "gioi-tinh.svg"
+example_alt = "Các kiểu xác định giới tính"
+
+[[questions]]
+id = "cb-10"
+type = "multiple_choice"
+prompt = "Ở người, gene SRY có vai trò gì?"
+options = ["Khởi động quá trình phát triển thành giới nam", "Giúp NST X phân li", "Quy định nhóm máu", "Quy định khả năng nhìn màu"]
+answer = 0
+time = 30
+pinned = true
+hint = "Gene này nằm trên NST Y."
+guide = "SRY làm tuyến sinh dục của phôi phát triển thành tinh hoàn. Không có SRY hoạt động, phôi phát triển theo hướng nữ."
+example_image = "sry.svg"
+example_alt = "Vai trò của gene SRY"
+
+[[questions]]
+id = "tn-1"
+type = "multiple_choice"
+prompt = "Nhiều người trước Mendel đã lai cây nhưng không tìm ra quy luật. Điểm nào trong cách làm của Mendel giúp ông phát hiện ra tỉ lệ 3 : 1?"
+options = ["Quan sát NST dưới kính hiển vi", "Gây đột biến để tạo tính trạng mới", "Theo dõi từng tính trạng và đếm số cây mỗi loại qua các thế hệ", "Chỉ dùng những cây có hoa trắng"]
+answer = 2
+time = 45
+hint = "Muốn có một tỉ lệ thì cần có số liệu gì?"
+guide = "Mendel tách riêng từng tính trạng, đếm số lượng lớn rồi phân tích bằng toán thống kê.\nThời đó chưa ai biết NST mang gene."
+example_image = "quy-trinh.svg"
+example_alt = "Các bước nghiên cứu của Mendel"
+
+[[questions]]
+id = "tn-2"
+type = "multiple_choice"
+prompt = "Một bạn có hai cây cà chua quả đỏ. Cây 1 tự thụ phấn cho toàn quả đỏ. Cây 2 tự thụ phấn cho 302 cây quả đỏ và 98 cây quả vàng. Lai cây 1 với cây 2 thì đời con có"
+options = ["75% quả đỏ, 25% quả vàng.", "100% quả vàng.", "50% quả đỏ, 50% quả vàng.", "100% quả đỏ."]
+answer = 3
+time = 75
+hint = "Suy ra kiểu gene từng cây từ kết quả tự thụ."
+guide = "Cây 1 không phân li: AA. Cây 2 cho xấp xỉ 3 : 1: Aa.\nAA × Aa cho AA và Aa, tất cả quả đỏ.\n3 : 1 chỉ có khi cả hai cây đều Aa."
+example_image = "ba-ti-le.svg"
+example_alt = "Bốn phép lai một gene"
+
+[[questions]]
+id = "tn-3"
+type = "multiple_choice"
+prompt = "Có một cây đậu thân cao chưa biết kiểu gene (A: cao, a: thấp, trội hoàn toàn). Cách nào **không** giúp biết cây này là AA hay Aa?"
+options = ["Cho nó tự thụ phấn", "Lai nó với cây thân cao dị hợp", "Lai nó với cây thân cao thuần chủng", "Lai nó với cây thân thấp"]
+answer = 2
+time = 60
+hint = "Tìm phép lai mà AA và Aa cho kết quả giống nhau."
+guide = "Lai với AA thì đời con luôn 100% cao, dù cây đang xét là AA hay Aa.\nBa cách còn lại: nếu là Aa thì đời con xuất hiện cây thấp, nếu là AA thì không."
+example_image = "phan-tich.svg"
+example_alt = "Kết quả lai phân tích với AA và Aa"
+
+[[questions]]
+id = "tn-4"
+type = "multiple_choice"
+prompt = "Điều kiện nào **không** cần thiết để F₂ của phép lai một tính trạng có tỉ lệ gần đúng 3 trội : 1 lặn?"
+options = ["Các kiểu gene có sức sống như nhau", "Allele trội là trội hoàn toàn", "Gene phải nằm trên NST giới tính", "Số cá thể F₂ đủ lớn"]
+answer = 2
+time = 60
+hint = "Ba điều kiện ảnh hưởng trực tiếp tới tỉ lệ. Điều còn lại thì không cần."
+guide = "Thí nghiệm của Mendel dùng gene trên NST thường.\nTrội không hoàn toàn cho 1 : 2 : 1, mẫu nhỏ dễ lệch, sức sống khác nhau làm mất bớt một nhóm."
+example_image = "mot-gene.svg"
+example_alt = "Bảng lai Aa x Aa"
+
+[[questions]]
+id = "tn-5"
+type = "multiple_choice"
+prompt = "Lai hai cây đậu đều có hạt vàng, trơn (hai tính trạng trội hoàn toàn, phân li độc lập), đời con có cây hạt xanh, nhăn. Theo lí thuyết, cây hạt vàng, trơn chiếm tỉ lệ"
+options = ["3/8.", "1/2.", "9/16.", "3/4."]
+answer = 2
+time = 60
+hint = "Cây hạt xanh, nhăn aabb cho biết gì về bố và mẹ?"
+guide = "Con aabb nhận ab từ cả hai phía. Bố mẹ đều trội nên đều là AaBb.\nA-B- = 3/4 × 3/4 = 9/16."
+example_image = "pun-9331.svg"
+example_alt = "Bảng 16 ô của AaBb x AaBb"
+
+[[questions]]
+id = "tn-6"
+type = "multiple_choice"
+prompt = "A: hạt vàng, a: hạt xanh; B: trơn, b: nhăn. Lai cây AaBb với cây X được 3 vàng, trơn : 3 vàng, nhăn : 1 xanh, trơn : 1 xanh, nhăn. Kiểu gene của cây X là"
+options = ["aaBb.", "AABb.", "AaBb.", "Aabb."]
+answer = 3
+time = 75
+hint = "Tính riêng tỉ lệ vàng : xanh và trơn : nhăn."
+guide = "Vàng : xanh = 6 : 2 = 3 : 1, vậy cặp này là Aa × Aa.\nTrơn : nhăn = 4 : 4 = 1 : 1, vậy cặp này là Bb × bb.\nX là Aabb. Nếu X là aaBb thì hai tỉ lệ đổi chỗ cho nhau."
+example_image = "tach-cap.svg"
+example_alt = "Quy tắc nhân, ví dụ AaBb x Aabb"
+
+[[questions]]
+id = "tn-7"
+type = "multiple_choice"
+prompt = "Vợ chồng đều mang allele gây một bệnh lặn trên NST thường (Aa). Họ dự định sinh hai con. Xác suất có một con khoẻ và một con bị bệnh, không kể thứ tự, là"
+options = ["1/2.", "3/8.", "1/4.", "3/16."]
+answer = 1
+time = 75
+hint = "Có mấy thứ tự sinh thoả mãn?"
+guide = "Một con khoẻ 3/4, một con bệnh 1/4.\nCó hai thứ tự: khoẻ rồi bệnh, hoặc bệnh rồi khoẻ. Vậy 2 × 3/4 × 1/4 = 3/8.\n3/16 là khi chỉ tính một thứ tự."
+example_image = "nhieu-con.svg"
+example_alt = "Cách tính xác suất cho hai con"
+
+[[questions]]
+id = "tn-8"
+type = "multiple_choice"
+prompt = "Cây AaBb tự thụ phấn, hai gene phân li độc lập. Tỉ lệ cây dị hợp về **đúng một** cặp gene ở đời con là"
+options = ["3/4.", "1/4.", "1/2.", "1/8."]
+answer = 2
+time = 75
+hint = "Có hai trường hợp: chỉ cặp A dị hợp, hoặc chỉ cặp B dị hợp."
+guide = "Mỗi cặp: dị hợp 1/2, đồng hợp 1/2.\nChỉ cặp A dị hợp: 1/2 × 1/2 = 1/4. Chỉ cặp B dị hợp: 1/4.\nTổng 1/2."
+example_image = "pun-9331.svg"
+example_alt = "Bảng 16 ô của AaBb x AaBb"
+
+[[questions]]
+id = "tn-9"
+type = "multiple_choice"
+prompt = "Hai bé sơ sinh bị nghi trao nhầm, một bé nhóm máu A, một bé nhóm máu O. Gia đình 1: bố AB, mẹ O. Gia đình 2: bố A, mẹ A. Kết luận nào đúng?"
+options = ["Bé nhóm O là con gia đình 2, bé nhóm A là con gia đình 1", "Cả hai bé đều chỉ có thể là con gia đình 2", "Bé nhóm O là con gia đình 1, bé nhóm A là con gia đình 2", "Không thể kết luận gì từ nhóm máu"]
+answer = 0
+time = 75
+hint = "Gia đình nào không thể sinh con nhóm O?"
+guide = "Gia đình 1: $\\mathrm{I^AI^B}$ × $\\mathrm{I^OI^O}$ chỉ sinh con A hoặc B, không sinh con O.\nVậy bé O thuộc gia đình 2 (cả hai là $\\mathrm{I^AI^O}$), bé A thuộc gia đình 1."
+example_image = "abo.svg"
+example_alt = "Bảng nhóm máu ABO"
+
+[[questions]]
+id = "tn-10"
+type = "multiple_choice"
+prompt = "Ở một loài cây, lai cây quả tròn thuần chủng với cây quả dài thuần chủng được toàn quả bầu dục. Bầu dục là dạng trung gian. Muốn vụ sau thu được **toàn** cây quả bầu dục, cần gieo hạt của phép lai"
+options = ["quả bầu dục × quả bầu dục.", "quả tròn × quả dài.", "quả bầu dục × quả dài.", "quả bầu dục × quả tròn."]
+answer = 1
+time = 60
+hint = "Cây bầu dục là đồng hợp hay dị hợp?"
+guide = "Bầu dục là thể dị hợp. Chỉ phép lai giữa hai thể đồng hợp khác nhau mới cho 100% dị hợp.\nBầu dục × bầu dục cho 1 tròn : 2 bầu dục : 1 dài."
+example_image = "troi-kht.svg"
+example_alt = "Ví dụ trội không hoàn toàn ở màu hoa"
+
+[[questions]]
+id = "tn-11"
+type = "multiple_choice"
+prompt = "Lai hai dòng hoa trắng thuần chủng với nhau được F₁ toàn hoa đỏ, F₂ có 9 đỏ : 7 trắng. Vì sao hai cây hoa trắng lại cho con hoa đỏ?"
+options = ["Đột biến mới xảy ra ở mọi cây F₁", "Allele quy định hoa trắng là trội", "Hai dòng hỏng cùng một gene", "Hai dòng hỏng hai gene khác nhau, F₁ nhận đủ allele trội của cả hai gene"]
+answer = 3
+time = 75
+hint = "Viết kiểu gene AAbb và aaBB rồi lai."
+guide = "Dòng 1 là AAbb, dòng 2 là aaBB. Mỗi dòng thiếu một enzyme nên hoa trắng.\nF₁ là AaBb, có đủ hai enzyme nên hoa đỏ.\nNếu cùng hỏng một gene, F₁ vẫn trắng."
+example_image = "bo-sung.svg"
+example_alt = "Con đường chuyển hoá cần cả hai enzyme"
+
+[[questions]]
+id = "tn-12"
+type = "multiple_choice"
+prompt = "Ở một giống bí, A-B- cho quả dẹt, A-bb và aaB- cho quả tròn, aabb cho quả dài, hai gene phân li độc lập. Cây AaBb tự thụ phấn. Trong số cây **quả tròn** ở đời con, cây thuần chủng chiếm"
+options = ["1/3.", "2/3.", "1/6.", "1/8."]
+answer = 0
+time = 75
+hint = "Quả tròn chiếm 6/16. Tìm các kiểu gene đồng hợp trong đó."
+guide = "Quả tròn: 1 AAbb, 2 Aabb, 1 aaBB, 2 aaBb, tổng 6 phần.\nThuần chủng: AAbb và aaBB, 2 phần. Tỉ lệ 2/6 = 1/3.\n1/8 là tỉ lệ trên toàn bộ đời con."
+example_image = "bien-doi.svg"
+example_alt = "Bảng các tỉ lệ biến đổi"
+
+[[questions]]
+id = "tn-13"
+type = "multiple_choice"
+prompt = "Một tính trạng do ba gene, mỗi gene hai allele, tương tác cộng gộp. Kiểu hình chỉ phụ thuộc số allele trội. Quần thể có tối đa bao nhiêu mức kiểu hình về tính trạng này?"
+options = ["8", "6", "27", "7"]
+answer = 3
+time = 60
+hint = "Số allele trội có thể nhận những giá trị nào?"
+guide = "Mỗi cơ thể có 6 vị trí allele, số allele trội từ 0 đến 6, tức 7 mức.\n27 là số kiểu gene, nhiều kiểu gene cho cùng một mức."
+example_image = "cong-gop-3.svg"
+example_alt = "Tỉ lệ cộng gộp ba gene"
+
+[[questions]]
+id = "tn-14"
+type = "multiple_choice"
+prompt = "Ngày xưa có người trách vợ vì \"không biết đẻ con trai\". Theo di truyền học, lời trách này sai vì"
+options = ["trứng mang X hay Y quyết định giới tính của con.", "giới tính do nhiệt độ cơ thể mẹ quyết định.", "tinh trùng mang X hay Y quyết định giới tính của con.", "giới tính chỉ hình thành sau khi sinh."]
+answer = 2
+time = 45
+hint = "Mẹ XX tạo được mấy loại trứng?"
+guide = "Mọi trứng đều mang X. Tinh trùng mang X cho con gái, mang Y cho con trai."
+example_image = "ti-le-11.svg"
+example_alt = "Bảng lai XX x XY"
+
+[[questions]]
+id = "tn-15"
+type = "multiple_choice"
+prompt = "Ở nhiều loài rùa biển, trứng ấp ở nhiệt độ cao hơn nở ra nhiều con cái hơn. Nếu bãi đẻ nóng lên liên tục nhiều năm, nguy cơ nào đáng lo nhất?"
+options = ["Mọi trứng đều nở ra con đực", "Rùa cái biến thành rùa đực khi trưởng thành", "Rùa chuyển sang có cặp NST XY", "Quần thể thiếu con đực, sinh sản giảm"]
+answer = 3
+time = 60
+hint = "Nhiệt cao làm tỉ lệ giới tính lệch về phía nào?"
+guide = "Nóng hơn thì nhiều con cái, ít con đực, về lâu dài khó duy trì quần thể.\nNhiệt độ tác động lúc phôi phát triển, không thay đổi NST."
+example_image = "nhiet-do.svg"
+example_alt = "Ví dụ giả định về nhiệt độ ấp và giới tính"
+
+[[questions]]
+id = "tn-16"
+type = "multiple_choice"
+prompt = "Bệnh mù màu do allele lặn trên vùng không tương đồng của X. Một cô gái bị mù màu. Không có đột biến. Nhận định nào chắc chắn đúng?"
+options = ["Mọi anh em trai của cô đều bị mù màu", "Bố cô bị mù màu và mẹ cô mang allele bệnh", "Mẹ cô bị mù màu", "Bố cô nhìn màu bình thường"]
+answer = 1
+time = 60
+hint = "Con gái nhận mỗi NST X từ một người."
+guide = "Cô là $\\mathrm{X^mX^m}$: một $\\mathrm{X^m}$ từ bố, nên bố $\\mathrm{X^mY}$ bị bệnh; một $\\mathrm{X^m}$ từ mẹ.\nMẹ có thể chỉ mang một allele m và vẫn bình thường, khi đó anh em trai có thể khoẻ."
+example_image = "di-cheo.svg"
+example_alt = "Đường truyền của gene trên X"
+
+[[questions]]
+id = "tn-17"
+type = "multiple_choice"
+prompt = "Bệnh do allele lặn trên vùng không tương đồng của X gặp ở nam nhiều hơn nữ, chủ yếu vì"
+options = ["nam nhận allele bệnh từ cả bố và mẹ.", "tinh trùng mang X dễ bị đột biến hơn.", "nam chỉ cần một allele lặn đã biểu hiện bệnh.", "NST Y mang thêm allele gây bệnh."]
+answer = 2
+time = 45
+hint = "So sánh số NST X của hai giới."
+guide = "Nam XY chỉ có một X nên allele lặn không bị che. Nữ XX cần cả hai allele lặn.\nNam nhận X duy nhất từ mẹ."
+example_image = "mang-gene.svg"
+example_alt = "Mẹ mang allele lặn lai với bố bình thường"
+
+[[questions]]
+id = "tn-18"
+type = "multiple_choice"
+prompt = "Ở ruồi giấm, W: mắt đỏ, w: mắt trắng, gene chỉ có trên X. Lai ruồi cái mắt đỏ với ruồi đực mắt trắng, F₁ có cả ruồi mắt đỏ và mắt trắng ở hai giới. Cho ruồi cái mắt đỏ F₁ lai với ruồi đực mắt đỏ F₁. Tỉ lệ ruồi mắt trắng ở F₂ là"
+options = ["1/2.", "3/8.", "1/4.", "1/8."]
+answer = 2
+time = 120
+hint = "Ruồi cái mắt đỏ F₁ nhận NST X nào từ bố mắt trắng?"
+guide = "F₁ có ruồi trắng nên mẹ P là $\\mathrm{X^WX^w}$, bố P là $\\mathrm{X^wY}$.\nRuồi cái đỏ F₁ nhận $\\mathrm{X^w}$ từ bố nên chắc chắn là $\\mathrm{X^WX^w}$. Ruồi đực đỏ là $\\mathrm{X^WY}$.\n$\\mathrm{X^WX^w}$ × $\\mathrm{X^WY}$ cho 1/4 $\\mathrm{X^wY}$ mắt trắng."
+example_image = "morgan-thuan.svg"
+example_alt = "Bảng lai F1 trong phép lai thuận của Morgan"
+
+[[questions]]
+id = "ds-1"
+type = "passage"
+title = "Cà chua quả đỏ, quả vàng"
+text = "Ở cà chua, A quy định quả đỏ trội hoàn toàn so với a quy định quả vàng. Lai hai cây quả đỏ với nhau, đời con F₁ có 75% cây quả đỏ và 25% cây quả vàng."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Cả hai cây P đều dị hợp."
+answer = true
+time = 45
+hint = "Cây quả vàng nhận allele a từ đâu?"
+guide = "Con aa nhận a từ cả hai phía, mà hai cây P đều đỏ, nên đều là Aa."
+example_image = "mot-gene.svg"
+example_alt = "Bảng lai Aa x Aa"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Lai hai cây quả vàng F₁ với nhau có thể thu được cây quả đỏ."
+answer = false
+time = 45
+hint = "Cây quả vàng có allele A không?"
+guide = "aa × aa chỉ cho aa. Cây lặn luôn thuần chủng."
+example_image = "ba-ti-le.svg"
+example_alt = "Bốn phép lai một gene"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Trong số cây quả đỏ F₁, cây thuần chủng chiếm 1/3."
+answer = true
+time = 50
+hint = "Bỏ nhóm aa ra khỏi 1 : 2 : 1."
+guide = "Nhóm đỏ gồm 1 AA : 2 Aa. AA chiếm 1/3."
+example_image = "f2-tim.svg"
+example_alt = "Cấu trúc nhóm trội ở F2"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Cho các cây quả đỏ F₁ giao phấn ngẫu nhiên với nhau, đời sau có 1/9 cây quả vàng."
+answer = true
+time = 75
+hint = "Tính tỉ lệ giao tử a của cả nhóm quả đỏ."
+guide = "Nhóm đỏ 1/3 AA : 2/3 Aa. Giao tử a = 2/3 × 1/2 = 1/3.\naa = 1/3 × 1/3 = 1/9."
+example_image = "giao-phoi.svg"
+example_alt = "Cách dùng tỉ lệ giao tử chung"
+
+[[questions]]
+id = "ds-2"
+type = "passage"
+title = "Màu hạt lúa mì"
+text = "Ở một giống lúa mì, màu đỏ của hạt do hai gene phân li độc lập, tương tác cộng gộp. Càng nhiều allele trội, hạt càng đỏ; aabb cho hạt trắng. Cho cây AaBb tự thụ phấn."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Đời con có 5 mức màu hạt."
+answer = true
+time = 50
+hint = "Số allele trội chạy từ mấy đến mấy?"
+guide = "Số allele trội có thể là 0, 1, 2, 3, 4, ứng với 5 mức màu."
+example_image = "cong-gop.svg"
+example_alt = "Tỉ lệ cộng gộp hai gene"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Hạt đỏ đậm nhất chiếm 1/16."
+answer = true
+time = 50
+hint = "Kiểu gene nào có 4 allele trội?"
+guide = "Chỉ AABB có 4 allele trội: 1/4 × 1/4 = 1/16."
+example_image = "cong-gop.svg"
+example_alt = "Tỉ lệ cộng gộp hai gene"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Hạt có kiểu gene AAbb và hạt có kiểu gene AaBb khác màu nhau."
+answer = false
+time = 45
+hint = "Đếm allele trội của từng kiểu gene."
+guide = "Cả hai đều có 2 allele trội nên cùng mức màu."
+example_image = "cong-gop.svg"
+example_alt = "Tỉ lệ cộng gộp hai gene"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Hạt trắng chiếm 7/16."
+answer = false
+time = 50
+hint = "Kiểu gene nào cho hạt trắng?"
+guide = "Chỉ aabb cho hạt trắng, chiếm 1/16.\n7/16 là nhóm không màu trong tương tác bổ sung 9 : 7, không phải cộng gộp."
+example_image = "bien-doi.svg"
+example_alt = "Bảng các tỉ lệ biến đổi"
+
+[[questions]]
+id = "ds-3"
+type = "passage"
+title = "Cặp NST giới tính ở người"
+text = "Ở người, nữ có cặp NST giới tính XX, nam có cặp XY. X và Y có vùng tương đồng và vùng không tương đồng."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "NST giới tính chỉ có trong tế bào của cơ quan sinh sản."
+answer = false
+time = 45
+hint = "Tế bào da của em có 46 NST. Trong đó có X không?"
+guide = "Mọi tế bào sinh dưỡng 2n đều chứa cặp NST giới tính. Vì vậy có thể xét nghiệm từ tế bào máu."
+example_image = "vung-xy.svg"
+example_alt = "Các vùng trên NST X và Y"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Một gene nằm ở vùng tương đồng thì tế bào lưỡng bội của người nam có hai bản của gene đó."
+answer = true
+time = 60
+hint = "Vùng này có mặt trên cả X và Y."
+guide = "Người nam có một bản trên X và một bản trên Y, nên có hai bản, giống gene trên NST thường."
+example_image = "vung-xy.svg"
+example_alt = "Các vùng trên NST X và Y"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Bố truyền NST X của mình cho con trai."
+answer = false
+time = 45
+hint = "Con trai nhận Y từ ai?"
+guide = "Con trai nhận Y từ bố và X từ mẹ. X của bố chỉ truyền cho con gái."
+example_image = "ti-le-11.svg"
+example_alt = "Bảng lai XX x XY"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Một người có hai NST X, trong đó một chiếc mang đoạn chứa gene SRY do chuyển đoạn từ Y, có thể phát triển thành nam."
+answer = true
+time = 60
+hint = "Điều quyết định hướng phát triển là NST Y hay gene SRY?"
+guide = "SRY khởi động sự phát triển tinh hoàn. Có SRY hoạt động thì phôi XX vẫn có thể phát triển theo hướng nam."
+example_image = "sry.svg"
+example_alt = "Vai trò của gene SRY"
+
+[[questions]]
+id = "ds-4"
+type = "passage"
+title = "Phân biệt gà con mới nở"
+text = "Ở gà, trống ZZ, mái ZW. Allele A: lông vằn, trội hoàn toàn so với a: lông không vằn, gene chỉ có trên Z. Lai gà trống không vằn với gà mái lông vằn được F₁."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Mọi gà mái F₁ đều có lông không vằn."
+answer = true
+time = 60
+hint = "Gà mái nhận NST Z từ bố hay mẹ?"
+guide = "Gà mái nhận W từ mẹ và Z từ bố $\\mathrm{Z^aZ^a}$, nên là $\\mathrm{Z^aW}$, không vằn."
+example_image = "ga-z.svg"
+example_alt = "Bảng lai gà trống không vằn x mái vằn"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Mọi gà trống F₁ đều dị hợp."
+answer = true
+time = 60
+hint = "Gà trống nhận một Z từ mỗi phía."
+guide = "Nhận $\\mathrm{Z^a}$ từ bố và $\\mathrm{Z^A}$ từ mẹ: $\\mathrm{Z^AZ^a}$, lông vằn."
+example_image = "ga-z.svg"
+example_alt = "Bảng lai gà trống không vằn x mái vằn"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Cho F₁ giao phối với nhau, F₂ có tỉ lệ 3 lông vằn : 1 không vằn."
+answer = false
+time = 75
+hint = "Viết $\\mathrm{Z^AZ^a}$ × $\\mathrm{Z^aW}$ rồi liệt kê bốn tổ hợp."
+guide = "Bốn tổ hợp: $\\mathrm{Z^AZ^a}$, $\\mathrm{Z^aZ^a}$, $\\mathrm{Z^AW}$, $\\mathrm{Z^aW}$.\nLông vằn 2/4, tức tỉ lệ 1 : 1."
+example_image = "ga-z.svg"
+example_alt = "Bảng lai gà trống không vằn x mái vằn"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Nếu lai gà trống vằn thuần chủng với gà mái không vằn thì cũng phân biệt được trống mái ở F₁ qua kiểu lông."
+answer = false
+time = 75
+hint = "Viết F₁ của $\\mathrm{Z^AZ^A}$ × $\\mathrm{Z^aW}$."
+guide = "F₁ là $\\mathrm{Z^AZ^a}$ và $\\mathrm{Z^AW}$, tất cả đều vằn nên không phân biệt được."
+example_image = "ga-z.svg"
+example_alt = "Bảng lai gà trống không vằn x mái vằn"
+
+[[questions]]
+id = "tl-1"
+type = "fill_blank"
+prompt = "Cây đậu dị hợp hai cặp gene (vàng, trơn trội hoàn toàn, phân li độc lập) tự thụ phấn, thu được 1600 hạt. Theo lí thuyết có bao nhiêu hạt vàng, nhăn?"
+answers = [["300"]]
+time = 75
+hint = "Tính tỉ lệ A-bb trước."
+guide = "A-bb = 3/4 × 1/4 = 3/16.\n1600 × 3/16 = 300."
+example_image = "pun-9331.svg"
+example_alt = "Bảng 16 ô của AaBb x AaBb"
+
+[[questions]]
+id = "tl-2"
+type = "fill_blank"
+prompt = "Gene quy định nhóm máu ABO có 3 allele $\\mathrm{I^A}$, $\\mathrm{I^B}$, $\\mathrm{I^O}$ trên NST thường. Trong quần thể người có tối đa bao nhiêu loại kiểu gene về nhóm máu này?"
+answers = [["6"]]
+time = 60
+hint = "Đếm cả kiểu gene đồng hợp và dị hợp."
+guide = "Đồng hợp: 3. Dị hợp: AB, AO, BO, tức 3. Tổng 6.\n4 là số nhóm máu, không phải số kiểu gene."
+example_image = "so-kg-x.svg"
+example_alt = "Công thức đếm kiểu gene"
+
+[[questions]]
+id = "tl-3"
+type = "fill_blank"
+prompt = "Ở một loài, có cả A và B thì hoa đỏ, các kiểu gene khác cho hoa trắng, hai gene phân li độc lập. Phép lai AaBb × Aabb cho đời con có bao nhiêu phần trăm cây hoa đỏ? (Chỉ ghi số, không ghi dấu %.)"
+answers = [["37,5", "37.5"]]
+time = 90
+hint = "Tính riêng A- và B- rồi nhân."
+guide = "A- = 3/4, B- = 1/2.\n3/4 × 1/2 = 3/8 = 37,5%."
+example_image = "tach-cap.svg"
+example_alt = "Quy tắc nhân khi tách từng cặp gene"
+
+[[questions]]
+id = "tl-4"
+type = "fill_blank"
+prompt = "Ba gene phân li độc lập, trội hoàn toàn. Phép lai AaBbDd × aabbdd cho đời con có bao nhiêu phần trăm cây mang **ít nhất một** tính trạng trội? (Chỉ ghi số, không ghi dấu %.)"
+answers = [["87,5", "87.5"]]
+time = 90
+hint = "Tính phần ngược lại dễ hơn."
+guide = "Không có tính trạng trội nào: aabbdd = 1/2 × 1/2 × 1/2 = 1/8.\nÍt nhất một: 1 − 1/8 = 7/8 = 87,5%."
+example_image = "pun-pt2.svg"
+example_alt = "Lai phân tích với hai cặp gene"
+
+[[questions]]
+id = "tl-5"
+type = "fill_blank"
+prompt = "Bệnh mù màu do allele lặn trên vùng không tương đồng của X. Người vợ nhìn màu bình thường có bố mù màu. Người chồng mù màu. Xác suất con đầu lòng của họ bị mù màu, không kể trai hay gái, là bao nhiêu phần trăm? (Chỉ ghi số, không ghi dấu %.)"
+answers = [["50"]]
+time = 90
+hint = "Lần này bố bị bệnh nên con gái cũng có thể bị."
+guide = "Vợ nhận $\\mathrm{X^m}$ từ bố nên là $\\mathrm{X^MX^m}$. Chồng $\\mathrm{X^mY}$.\nCon: $\\mathrm{X^MX^m}$, $\\mathrm{X^mX^m}$, $\\mathrm{X^MY}$, $\\mathrm{X^mY}$ bằng nhau. Bị bệnh 2/4 = 50%.\n25% là khi chồng bình thường."
+example_image = "di-cheo.svg"
+example_alt = "Đường truyền của gene trên X"
+
+[[questions]]
+id = "tl-6"
+type = "fill_blank"
+prompt = "Một bệnh ở người do allele lặn a trên NST thường. Người chồng bình thường có em gái bị bệnh. Người vợ bình thường có em trai bị bệnh. Bố mẹ của cả hai bên đều bình thường, không có đột biến.\nXác suất con đầu lòng của họ là **con gái và không bị bệnh** là bao nhiêu? (Viết số thập phân, làm tròn đến hai chữ số sau dấu phẩy.)"
+answers = [["0,44", "0.44"]]
+time = 180
+hint = "Vợ và chồng chưa chắc mang allele a. Mỗi người có xác suất bao nhiêu là Aa?"
+guide = "Bố mẹ hai bên đều Aa. Vợ và chồng bình thường nên mỗi người là Aa với xác suất 2/3.\nCon bệnh = 2/3 × 2/3 × 1/4 = 1/9, con khoẻ = 8/9.\nLà con gái: nhân 1/2. Kết quả 4/9 = 0,444..., làm tròn 0,44."
+example_image = "ph-2.svg"
+example_alt = "Phả hệ của gia đình trong câu hỏi"

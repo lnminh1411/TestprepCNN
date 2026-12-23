@@ -1,0 +1,517 @@
+title = "Đề số 1"
+
+subject = "Tiếng Anh 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "40 câu trắc nghiệm: quảng cáo, tờ rơi, sắp xếp câu, điền mệnh đề, đọc hiểu."
+
+[[questions]]
+id = "qc-1"
+type = "passage"
+title = "Rooftop gardens for everyone"
+text = "Is your roof just a slab of hot concrete? Our weekend workshop, (1) ______ by experienced gardeners, shows you how to turn it into a thriving vegetable patch.\n\n• Choose crops that are (2) ______ to heat, wind and poor soil.\n• Take home a (3) ______ to get you started.\n• Find out how to cut (4) ______ on water by collecting rain.\n\nPlaces are limited, so sign up well in (5) ______. (6) ______ you have never planted a seed before, our trainers will guide you through every step."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["led", "which led", "is led", "leading"]
+answer = 0
+time = 60
+hint = "Câu đã có động từ chính \"shows\". Workshop dẫn dắt hay được dẫn dắt?"
+guide = "Động từ chính là \"shows\", nên chỗ trống là mệnh đề quan hệ rút gọn.\nCó \"by experienced gardeners\": nghĩa bị động, dùng V3: **led** (= which is led).\n\"leading\", \"which led\" là chủ động. \"is led\" tạo hai động từ chính."
+example_image = "rutgon.svg"
+example_alt = "Bảng rút gọn mệnh đề quan hệ chủ động và bị động"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["resistantly", "resisting", "resistant", "resistance"]
+answer = 2
+time = 40
+hint = "Sau \"are\" và trước \"to\" cần từ loại nào?"
+guide = "\"are ___ to heat\" cần tính từ.\n**resistant to** = chịu được. \"resistance\" là danh từ, \"resistantly\" là trạng từ.\n\"are resisting\" không đi với \"to\" và diễn tả hành động đang xảy ra."
+example_image = "tuloai.svg"
+example_alt = "Bảng vị trí của danh từ, tính từ, trạng từ"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["handy plastic seed tray", "plastic handy seed tray", "handy seed plastic tray", "seed handy plastic tray"]
+answer = 0
+time = 50
+hint = "Ý kiến đứng trước, công dụng đứng sát danh từ chính."
+guide = "Danh từ chính: tray. \"seed\" chỉ công dụng nên đứng sát \"tray\".\nTrật tự: ý kiến (handy), chất liệu (plastic), công dụng (seed), danh từ."
+example_image = "trattu.svg"
+example_alt = "Bảng trật tự tính từ trước danh từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["down", "out", "over", "off"]
+answer = 0
+time = 40
+hint = "Cần cụm động từ nghĩa là \"giảm bớt\", đi với \"on\"."
+guide = "**cut down on** + danh từ = giảm bớt lượng dùng.\n\"cut off\" = cắt đứt, \"cut out\" = loại bỏ, đều không đi với \"on\" theo nghĩa này. \"cut over\" không hợp nghĩa."
+example_image = "meo.svg"
+example_alt = "Mẹo chọn cụm động từ bằng cách thay nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["progress", "advance", "front", "future"]
+answer = 1
+time = 40
+hint = "Chỗ có hạn thì nên đăng kí sớm. Cụm \"in ___\" nào nghĩa là \"trước\"?"
+guide = "**well in advance** = trước đó khá lâu.\n\"in front\" chỉ vị trí, \"in future\" = từ nay về sau, \"in progress\" = đang diễn ra."
+example_image = "ketho.svg"
+example_alt = "Bảng cụm từ cố định"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["In case", "As if", "Even if", "Only if"]
+answer = 2
+time = 50
+hint = "Chưa từng trồng cây có ngăn bạn tham gia không?"
+guide = "Hai vế trái với mong đợi: chưa có kinh nghiệm, vẫn được hướng dẫn. Cần **Even if** (ngay cả khi).\n\"Only if\" sai nghĩa và phải đảo ngữ ở vế sau. \"In case\" = phòng khi. \"As if\" = như thể."
+example_image = "dieukien.svg"
+example_alt = "Bảng liên từ điều kiện và nhượng bộ"
+
+[[questions]]
+id = "qc-2"
+type = "passage"
+title = "Think before you share"
+text = "False stories travel fast online, and many readers fall (1) ______ them because the headlines play on strong emotions. Before you pass a story on, take a moment to do the following.\n\n• Check the source. (2) ______ reputable outlets name their reporters, others hide behind anonymous accounts.\n• Read beyond the headline. A shocking title may be a deliberate (3) ______ of the facts.\n• Look for (4) ______ reports. If no one else is covering the story, be suspicious.\n• Avoid (5) ______ a post simply because a friend did.\n\nLet's all (6) ______ an effort to keep our feeds honest."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["for", "over", "behind", "through"]
+answer = 0
+time = 40
+hint = "Cần cụm nghĩa là \"bị lừa bởi\"."
+guide = "**fall for** something = tin nhầm, bị lừa.\n\"fall over\" = vấp ngã, \"fall behind\" = tụt lại, \"fall through\" = đổ bể."
+example_image = "pv2.svg"
+example_alt = "Bảng cụm động từ với bring, put, carry, fall"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["Therefore", "Unless", "Despite", "While"]
+answer = 3
+time = 50
+hint = "Hai loại trang tin trong câu giống nhau hay trái ngược nhau?"
+guide = "\"reputable outlets name...\" đối lập với \"others hide...\". Cần liên từ tương phản + mệnh đề: **While**.\n\"Despite\" đi với danh từ. \"Unless\" là điều kiện. \"Therefore\" không nối được hai mệnh đề kiểu này."
+example_image = "tuongphan.svg"
+example_alt = "Thẻ ví dụ đối lập hai nhóm trong một câu"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["distorted", "distortion", "distortedly", "distort"]
+answer = 1
+time = 40
+hint = "\"a deliberate ___ of\" cần từ loại nào?"
+guide = "Sau mạo từ và tính từ, trước \"of\": danh từ **distortion** (sự bóp méo).\n\"distort\" là động từ, \"distorted\" là tính từ, \"distortedly\" là trạng từ."
+example_image = "ho1.svg"
+example_alt = "Bảng đuôi từ theo từ loại"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["another", "others", "the others", "other"]
+answer = 3
+time = 40
+hint = "Danh từ theo sau là \"reports\", số nhiều."
+guide = "**other** + danh từ số nhiều.\n\"another\" + danh từ số ít. \"others\", \"the others\" không đứng trước danh từ."
+example_image = "other.svg"
+example_alt = "Bảng phân biệt other, another, others"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["sharing", "share", "shared", "to share"]
+answer = 0
+time = 40
+hint = "Động từ \"avoid\" đi với dạng nào?"
+guide = "avoid + V-ing: **avoid sharing**.\n\"avoid to share\" và \"avoid share\" đều sai ngữ pháp."
+example_image = "tgdt.svg"
+example_alt = "Thẻ động từ theo sau bởi V-ing hoặc to V"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["make", "do", "take", "pay"]
+answer = 0
+time = 40
+hint = "\"an effort\" kết hợp với động từ nào?"
+guide = "**make an effort** = nỗ lực.\n\"do\", \"take\", \"pay\" không đi với \"effort\" (\"take\" đi với \"trouble\", \"pay\" với \"attention\")."
+example_image = "mado.svg"
+example_alt = "Bảng kết hợp từ với make và do"
+
+[[questions]]
+id = "sx-1"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Linh: That sounds demanding. How do you manage to keep up with your schoolwork?\nb. Linh: I haven't seen you at the club lately. What have you been up to?\nc. Nam: I've been doing voluntary work at a home for the elderly three evenings a week."
+options = ["a – c – b", "c – b – a", "b – c – a", "c – a – b"]
+answer = 2
+time = 60
+hint = "\"That\" trong \"That sounds demanding\" chỉ việc gì?"
+guide = "b mở lời bằng câu hỏi \"What have you been up to?\".\nc trả lời câu hỏi đó. a nhận xét về c (\"That\" = voluntary work)."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-2"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Mark: Really? What made you change your mind?\nb. Hoa: I've decided to turn down the job at the bank.\nc. Mark: So what are you going to do instead?\nd. Hoa: I realised I'd be staring at spreadsheets all day, and that would drive me mad.\ne. Hoa: I've been offered a place on a journalism course, so I'm going back to studying."
+options = ["b – c – d – a – e", "d – a – b – c – e", "b – a – d – c – e", "b – a – e – c – d"]
+answer = 2
+time = 90
+hint = "Ghép mỗi câu hỏi của Mark với câu trả lời đúng: hỏi lí do và hỏi kế hoạch."
+guide = "b báo tin. a hỏi lí do (\"What made you change your mind?\"), d nêu lí do.\nc hỏi kế hoạch (\"instead\"), e trả lời: đi học báo chí.\nCác phương án khác ghép câu hỏi lí do với kế hoạch hoặc ngược lại."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-3"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một bức thư hợp lí.\nDear Ms Parker,\na. I would particularly like to know whether previous experience is required, as this would be my first job.\nb. I am writing to enquire about the summer internship advertised on your website.\nc. If it is not, could you tell me what kind of training is provided?\nd. I look forward to hearing from you.\ne. I am a final-year student who is keen to gain some insight into how a newsroom works."
+options = ["b – e – a – c – d", "b – e – c – a – d", "e – b – c – a – d", "b – a – e – c – d"]
+answer = 0
+time = 90
+hint = "\"If it is not\" là viết tắt của \"If it is not required\". Cái gì required?"
+guide = "b nêu lí do viết thư, e giới thiệu bản thân.\na hỏi \"whether previous experience is required\". c nối ngay sau: \"If it is not (required)\".\nd là câu kết. Phương án nào tách a khỏi c hoặc đặt c trước a đều hỏng."
+example_image = "sxthu.svg"
+example_alt = "Các bước sắp xếp thư"
+
+[[questions]]
+id = "sx-4"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. As a result, many of them end up in overcrowded housing on the outskirts.\nb. Every year, large numbers of young people leave the countryside for the city in search of better-paid work.\nc. Unless affordable homes are built near the new jobs, this pattern is likely to continue.\nd. However, the wages they earn there are rarely high enough to cover the rent of a decent flat in the centre.\ne. From there, they may face a daily journey of two hours or more just to reach their workplace."
+options = ["d – b – a – c – e", "b – d – e – a – c", "b – a – d – e – c", "b – d – a – e – c"]
+answer = 3
+time = 100
+hint = "\"As a result\" cần một nguyên nhân, \"From there\" cần một địa điểm."
+guide = "b mở đầu. d (However) nêu vấn đề tiền thuê, \"there\" = the city.\na (As a result) là hậu quả: ở \"the outskirts\". e: \"From there\" = từ vùng ven.\nc kết luận về \"this pattern\"."
+example_image = "sxdoan.svg"
+example_alt = "Các bước sắp xếp đoạn văn"
+
+[[questions]]
+id = "sx-5"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. My grandmother left school at the age of eleven to help her parents in the rice fields.\nb. By the time I was born, she could read the newspaper from cover to cover.\nc. Even so, she never gave up her dream of learning to read.\nd. That is why, whenever I feel like giving up on something, I think of her.\ne. At forty, she finally joined an evening class, where she was the oldest student by twenty years."
+options = ["a – c – e – b – d", "a – b – c – e – d", "a – c – b – e – d", "a – e – c – b – d"]
+answer = 0
+time = 90
+hint = "Xếp theo thời gian, và xem \"Even so\" tương phản với điều gì."
+guide = "a: bỏ học sớm. c: \"Even so\" vẫn giữ ước mơ biết đọc.\ne: \"finally\" vào lớp học, rồi b mới đọc được báo.\nd rút ra bài học."
+example_image = "quychieu.svg"
+example_alt = "Ví dụ từ quy chiếu giúp xếp câu"
+
+[[questions]]
+id = "dk"
+type = "passage"
+title = "Working alongside machines"
+text = "For most of the last century, machines replaced muscle rather than minds. Artificial intelligence, (1) ______, has begun to change that. Programs can now draft reports, translate documents and examine medical scans, tasks that once demanded years of training.\n\nThis does not mean that human workers are about to disappear. Most jobs consist of many different tasks, (2) ______. A nurse, for instance, may let software organise her notes, but no program can hold a frightened patient's hand. Freed from routine paperwork, (3) ______.\n\nThe change is not painless, however. Workers whose skills become outdated may find it hard to move into new roles, (4) ______. (5) ______, the benefits of the technology are likely to go to a small group of people who already have every advantage."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["is trained on vast amounts of data", "that is trained on vast amounts of data", "which is trained on vast amounts of data", "it is trained on vast amounts of data"]
+answer = 2
+time = 90
+hint = "Câu đã có động từ chính \"has begun\". Chỗ trống nằm giữa hai dấu phẩy."
+guide = "Cần mệnh đề quan hệ không xác định bổ nghĩa cho \"Artificial intelligence\": **which is trained...**\n\"that\" không dùng sau dấu phẩy. Hai phương án còn lại tạo thêm động từ chính."
+example_image = "khongxd.svg"
+example_alt = "Thẻ mệnh đề quan hệ không xác định"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["which only some of can be handed over to a computer", "only some of that can be handed over to a computer", "only some of them can be handed over to a computer", "only some of which can be handed over to a computer"]
+answer = 3
+time = 60
+hint = "Hai mệnh đề độc lập có nối bằng một dấu phẩy được không?"
+guide = "\"tasks, only some **of which** can be...\": số lượng + of which, thay cho \"tasks\".\n\"of them\", \"of that\" tạo hai câu độc lập nối bằng dấu phẩy. \"which only some of can\" sai trật tự."
+example_image = "splice.svg"
+example_alt = "Thẻ lỗi nối hai câu bằng dấu phẩy"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["there is more time for those who need her care most", "those who need her care most receive more of her time", "she can devote more time to those who need her care most", "more time can be devoted to those who need her care most"]
+answer = 2
+time = 60
+hint = "Ai được \"freed from routine paperwork\"?"
+guide = "Chủ ngữ sau dấu phẩy phải là người được giải phóng khỏi giấy tờ: cô y tá, **she**.\n\"more time\", \"there\", \"those who need her care\" không phải đối tượng được \"freed\"."
+example_image = "phantu.svg"
+example_alt = "Thẻ chủ ngữ của mệnh đề phân từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["so that retraining is expensive or unavailable", "despite retraining is expensive or unavailable", "especially if retraining is expensive or unavailable", "because of retraining is expensive or unavailable"]
+answer = 2
+time = 60
+hint = "Vế này làm việc chuyển nghề khó hơn. Từ nối nào hợp cả nghĩa lẫn ngữ pháp?"
+guide = "**especially if** + mệnh đề: nhất là khi đào tạo lại đắt hoặc không có.\n\"despite\" và \"because of\" không đi với mệnh đề. \"so that\" chỉ mục đích nên vô lí."
+example_image = "noi1.svg"
+example_alt = "Bảng từ nối đi với mệnh đề hay danh từ"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["Now that governments and employers have invested in training", "Unless governments and employers invest in training", "Provided that governments and employers invest in training", "If governments and employers invest in training"]
+answer = 1
+time = 60
+hint = "Lợi ích chỉ vào tay một nhóm nhỏ. Điều đó xảy ra khi có hay không có đầu tư?"
+guide = "Kết quả xấu xảy ra khi **không** đầu tư: **Unless** = if... not.\nBa phương án còn lại nói có đầu tư nên trái với kết quả xấu phía sau."
+example_image = "dieukien.svg"
+example_alt = "Bảng liên từ điều kiện và nhượng bộ"
+
+[[questions]]
+id = "doc-1"
+type = "passage"
+title = "The meaning of a pause"
+text = "In some parts of the world, a pause in conversation is something to be filled as quickly as possible. People who grow up there may feel that silence signals boredom, disagreement or even hostility, so they rush to say something, however <u>trivial</u>. In other places, a pause is perfectly comfortable. It shows that the listener is thinking carefully about what has just been said before offering a reply.\n\nNeither habit is right or wrong, yet trouble can arise when the two meet. Imagine a business meeting at which one side makes an offer and the other says nothing for ten seconds. The first side, <u>unnerved</u> by the silence, may improve the offer at once, believing that it has been rejected. The second side, meanwhile, was simply considering it. Each group leaves the room with a false impression: one thinks its partners are cold, while the other finds them impatient.\n\nSuch misunderstandings are hard to spot because the rules of conversation are rarely taught. Most of us absorb them as children, and by adulthood we follow <u>them</u> without noticing. When someone breaks a rule we did not know we had, we tend to blame that person's character rather than their culture.\n\nThe remedy is not to memorise a list of national habits. People vary enormously within any country, and such lists easily harden into stereotypes. **A wiser course is to treat discomfort as a signal to slow down.** Before deciding that a colleague is rude, we might ask ourselves what the same behaviour would mean where he or she grew up."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "According to paragraph 1, which of the following is NOT mentioned as something silence may signal?"
+options = ["boredom", "disagreement", "hostility", "sadness"]
+answer = 3
+time = 180
+hint = "Tìm danh sách ba danh từ ngay sau \"silence signals\"."
+guide = "Bài: \"silence signals **boredom, disagreement or even hostility**\".\n\"sadness\" không có trong đoạn 1."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "The word \"trivial\" in paragraph 1 is CLOSEST in meaning to ______."
+options = ["amusing", "honest", "offensive", "unimportant"]
+answer = 3
+time = 45
+hint = "Người ta vội nói bất cứ điều gì để lấp khoảng lặng. Điều đó thường quan trọng đến mức nào?"
+guide = "\"rush to say something, however trivial\": nói gì cũng được, dù **không quan trọng**.\nNgữ cảnh không gợi ý hài hước, thành thật hay xúc phạm."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"them\" in paragraph 3 refers to ______."
+options = ["the rules of conversation", "misunderstandings", "children", "most of us"]
+answer = 0
+time = 45
+hint = "Ta \"follow\" cái gì mà không nhận ra?"
+guide = "\"Most of us absorb them as children, and... we follow them\": tuân theo **the rules of conversation** ở câu trước.\nKhông thể \"follow\" children hay misunderstandings theo nghĩa này."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The word \"unnerved\" in paragraph 2 is OPPOSITE in meaning to ______."
+options = ["surprised", "reassured", "worried", "offended"]
+answer = 1
+time = 45
+hint = "Tìm nghĩa trước: bên kia im lặng làm họ cảm thấy thế nào? Rồi đảo lại."
+guide = "Họ tưởng lời đề nghị bị từ chối nên \"unnerved\" = lo, mất tự tin.\nTrái nghĩa: **reassured** (yên tâm). \"worried\" là từ đồng nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "In the business example, why does the first side improve its offer?"
+options = ["It wants the meeting to end early.", "It mistakes silence for refusal.", "It realises that its first offer was unfair.", "It is asked to do so by the other side."]
+answer = 1
+time = 60
+hint = "Đọc phần sau \"believing that...\"."
+guide = "Bài: \"believing that it has been **rejected**\". Thực ra bên kia \"was simply considering it\".\nCác ý còn lại không có trong bài."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 4?"
+options = ["It is wiser to keep away from situations that make us uneasy.", "When we feel uneasy, we had better pause and think before we judge.", "People who feel uneasy ought to speak more slowly.", "Slowing a conversation down tends to make other people uneasy."]
+answer = 1
+time = 75
+hint = "\"slow down\" ở đây là nói chậm hay là đừng vội kết luận? Đọc câu ngay sau."
+guide = "\"treat discomfort as a signal to slow down\": thấy khó chịu thì **dừng lại suy nghĩ**. Câu sau giải thích: \"Before deciding that a colleague is rude...\".\nBài không khuyên tránh né hay nói chậm lại."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which paragraph explains how people acquire the rules of conversation?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 2
+time = 60
+hint = "Tìm từ gần nghĩa với \"learn\": taught, absorb..."
+guide = "Đoạn 3: \"rarely **taught**. Most of us **absorb** them as children\"."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "With which statement would the author most probably agree?"
+options = ["Knowing a country's customs does not tell us how one individual from it will behave.", "Silence is the most effective tool in business talks.", "The habit of filling pauses is worse than the habit of leaving them.", "Those who break the rules of conversation usually have a difficult character."]
+answer = 0
+time = 75
+hint = "Xem đoạn 4 nói gì về \"a list of national habits\"."
+guide = "\"People vary enormously within any country\": biết tập quán chung chưa đủ để đoán **một cá nhân**.\n\"Neither habit is right or wrong\" loại câu so sánh tốt xấu. Đoạn 3 phê phán việc đổ lỗi cho tính cách."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions]]
+id = "doc-2"
+type = "passage"
+title = "When the local paper closes"
+text = "For generations, the local newspaper was as much a part of a small town as its market or its school. It reported births and deaths, exam results and football scores. It also did something less <u>glamorous</u> but more important: it sent a reporter to sit through council meetings that almost nobody else attended. [I]\n\nOver the past few decades, many such papers have shrunk or closed. Their income depended heavily on advertising, and when advertisers moved online, the money went with <u>them</u>. Readers, too, became used to getting news free of charge. [II] Some papers cut their staff until a handful of journalists were covering an entire region; others vanished altogether.\n\nWhat takes their place? Social media groups can spread word of a lost dog or a blocked road within minutes. Yet few of the people who post there have the time, the training or the legal support to question officials or read through a budget. [III] When nobody is watching, poor decisions may go <u>unchallenged</u>, and rumours fill the gap that reporting used to occupy. **It is not that people stop talking about local affairs; it is that they no longer share the same set of facts.**\n\nThere are signs of hope. Some communities have set up non-profit newsrooms supported by donations, and a few publishers have found that residents will pay for news they cannot get elsewhere. [IV] Such projects remain fragile, and none offers a solution that would suit every town. Still, they suggest that the question is not whether local journalism is needed, but who will pay for it."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Where in the passage does the following sentence best fit?\n\"After all, why buy a paper when the headlines were only a click away?\""
+options = ["[I]", "[II]", "[III]", "[IV]"]
+answer = 1
+time = 210
+hint = "Câu này giải thích hành vi của ai: phóng viên, độc giả hay quan chức?"
+guide = "Câu cần chèn nói về việc **không mua báo** vì có tin miễn phí.\nCâu trước [II]: \"Readers... became used to getting news **free of charge**.\" Khớp ý.\n[I] nói về họp hội đồng, [III] về ngân sách, [IV] về người chịu trả tiền."
+example_image = "rins.svg"
+example_alt = "Thẻ chèn câu vào đoạn"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "The word \"glamorous\" in paragraph 1 is OPPOSITE in meaning to ______."
+options = ["modern", "dull", "attractive", "costly"]
+answer = 1
+time = 45
+hint = "Ngồi hết những cuộc họp chẳng ai dự có hào nhoáng không?"
+guide = "\"glamorous\" = hào nhoáng, hấp dẫn. Trái nghĩa: **dull** (tẻ nhạt).\n\"attractive\" là từ gần nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"them\" in paragraph 2 refers to ______."
+options = ["papers", "decades", "readers", "advertisers"]
+answer = 3
+time = 45
+hint = "Tiền đi theo ai lên mạng?"
+guide = "\"when **advertisers** moved online, the money went with them\": tiền đi cùng nhà quảng cáo.\n\"papers\" là bên mất tiền."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "According to paragraph 2, why did many local papers lose income?"
+options = ["Printing became too expensive.", "Town councils stopped supporting them.", "Reporters demanded higher pay.", "Businesses began to advertise elsewhere."]
+answer = 3
+time = 60
+hint = "Tìm câu có \"Their income depended heavily on...\"."
+guide = "\"Their income depended heavily on **advertising**, and when advertisers moved online, the money went with them.\"\nLương, hội đồng, chi phí in đều không được nêu."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "The word \"unchallenged\" in paragraph 3 is CLOSEST in meaning to ______."
+options = ["unfinished", "unpaid", "unrewarded", "unquestioned"]
+answer = 3
+time = 45
+hint = "\"challenge\" một quyết định nghĩa là gì?"
+guide = "\"When nobody is watching, poor decisions may go unchallenged\": không ai **chất vấn**.\nGốc \"to question officials\" ở câu trước là manh mối."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 3?"
+options = ["People now exchange more facts about local matters than they used to.", "People have lost interest in local matters because facts are hard to find.", "People discuss local matters only with those who hold the same opinions.", "People still discuss local matters, but without agreed information to rely on."]
+answer = 3
+time = 80
+hint = "Câu gốc có hai vế: điều gì vẫn còn, điều gì đã mất?"
+guide = "Vế 1: \"not that people stop talking\": vẫn bàn luận. Vế 2: \"no longer share the same set of **facts**\": thiếu thông tin chung.\n\"lost interest\" trái vế 1. \"opinions\" khác với \"facts\"."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned as something that people posting in social media groups often lack?"
+options = ["time", "legal support", "knowledge of the area", "training"]
+answer = 2
+time = 60
+hint = "Tìm danh sách ba danh từ sau \"few of the people who post there have...\"."
+guide = "Bài: \"the **time**, the **training** or the **legal support**\".\nHiểu biết về địa phương không được nhắc."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "Which paragraph mentions new ways of paying for local news?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 3
+time = 60
+hint = "Tìm các từ về tiền: donations, pay, supported."
+guide = "Đoạn 4: \"non-profit newsrooms supported by **donations**\", \"residents will **pay** for news\".\nĐoạn 2 chỉ nói nguồn thu cũ bị mất."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "9"
+type = "multiple_choice"
+prompt = "What can be inferred from the passage?"
+options = ["Social media groups cannot easily take over a local paper's role of checking on officials.", "Council meetings used to attract large audiences.", "Non-profit newsrooms will soon exist in every town.", "Local journalism is no longer needed in small towns."]
+answer = 0
+time = 80
+hint = "Loại những câu trái với bài hoặc dùng \"every\", \"soon\", \"no longer\" quá mạnh."
+guide = "Đoạn 3: người đăng bài thiếu thời gian, đào tạo, hỗ trợ pháp lí \"to **question officials**\".\n\"every town\" trái với \"none... would suit every town\". Họp hội đồng \"almost nobody else attended\"."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions.questions]]
+id = "10"
+type = "multiple_choice"
+prompt = "Which of the following best summarises the passage?"
+options = ["Donations have saved local newspapers from the effects of online advertising.", "Local papers failed because they reported on matters that readers found boring.", "Social media has proved a faster and better source of local news than newspapers.", "Financial pressure has weakened local papers, leaving a gap that new models are only starting to fill."]
+answer = 3
+time = 80
+hint = "Đáp án phải bao được cả bốn đoạn: vai trò, suy giảm, khoảng trống, hi vọng."
+guide = "Đoạn 2: mất tiền quảng cáo. Đoạn 3: khoảng trống. Đoạn 4: \"signs of hope\" nhưng \"fragile\".\nCác câu khác sai nguyên nhân hoặc khẳng định quá mạnh (\"better\", \"have saved\")."
+example_image = "rmain.svg"
+example_alt = "Thẻ câu hỏi ý chính"

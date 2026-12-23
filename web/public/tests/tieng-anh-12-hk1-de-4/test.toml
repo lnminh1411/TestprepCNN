@@ -1,0 +1,517 @@
+title = "Đề số 4"
+
+subject = "Tiếng Anh 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "40 câu trắc nghiệm: tuyển phóng viên, thông báo, sắp xếp câu, điền mệnh đề, đọc hiểu."
+
+[[questions]]
+id = "qc-1"
+type = "passage"
+title = "Young reporters wanted!"
+text = "Do you have a nose for a good story? (1) ______ in 2015, the student radio station *Campus Voice* is looking for new members.\n\nNo experience is necessary, as full (2) ______ will be provided. You will learn how to carry (3) ______ interviews, edit sound and meet tight (4) ______.\n\nWe welcome students from all backgrounds, (5) ______ of the subject they study. (6) ______ interested should send a one-minute recording to our office by Friday."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["To found", "Founding", "Founded", "Having founded"]
+answer = 2
+time = 50
+hint = "Đài phát thanh tự thành lập hay được thành lập?"
+guide = "Chủ ngữ là \"the student radio station\", nghĩa bị động: **Founded in 2015** = được thành lập.\n\"Founding\", \"Having founded\" là chủ động, \"To found\" chỉ mục đích."
+example_image = "phantu.svg"
+example_alt = "Thẻ chủ ngữ của mệnh đề phân từ"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["trainee", "training", "trained", "trainer"]
+answer = 1
+time = 40
+hint = "Cái gì được cung cấp để người chưa có kinh nghiệm học việc?"
+guide = "\"full ___ will be provided\": danh từ chỉ hoạt động **training** (đào tạo).\n\"trainer\" = người dạy, \"trainee\" = người học, đều đếm được nên cần mạo từ. \"trained\" là tính từ."
+example_image = "nguoiviec.svg"
+example_alt = "Bảng danh từ chỉ người và chỉ việc"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["out", "over", "away", "off"]
+answer = 0
+time = 40
+hint = "Cần cụm nghĩa là \"tiến hành\" phỏng vấn."
+guide = "**carry out** interviews = tiến hành phỏng vấn.\n\"carry off\" = giành được, \"carry over\" = chuyển sang lần sau, \"carry away\" = cuốn đi."
+example_image = "meo.svg"
+example_alt = "Mẹo chọn cụm động từ bằng cách thay nghĩa"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["calendars", "timetables", "deadlines", "appointments"]
+answer = 2
+time = 40
+hint = "Từ nào đi với cả \"meet\" và \"tight\"?"
+guide = "**meet tight deadlines** = kịp hạn chót gấp.\n\"timetable\", \"appointment\" đi với \"keep to\", \"keep\", không đi với \"meet tight\"."
+example_image = "ketho.svg"
+example_alt = "Bảng cụm từ cố định"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["instead", "despite", "regardless", "because"]
+answer = 2
+time = 40
+hint = "Ngành học có ảnh hưởng đến việc được nhận không?"
+guide = "**regardless of** = bất kể ngành học nào.\n\"despite\" không đi với \"of\". \"instead of\", \"because of\" sai nghĩa vì đài nhận mọi sinh viên."
+example_image = "noi1.svg"
+example_alt = "Bảng từ nối đi với mệnh đề hay danh từ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["Who", "Them", "They", "Those"]
+answer = 3
+time = 50
+hint = "\"___ interested\" = những người quan tâm."
+guide = "**Those interested** = những người quan tâm (= those who are interested).\n\"They\", \"Them\" không có tính từ bổ nghĩa theo sau kiểu này. \"Who\" thiếu động từ."
+example_image = "those.svg"
+example_alt = "Thẻ those nghĩa là những người"
+
+[[questions]]
+id = "qc-2"
+type = "passage"
+title = "Car-free Sundays are here"
+text = "From next month, the city centre (1) ______ to private vehicles every Sunday from 6 a.m. to 6 p.m. The scheme is intended to improve air quality and encourage residents (2) ______ more.\n\n• Buses will run more (3) ______ than usual throughout the day.\n• Shops will stay open, and street artists will (4) ______ a show at noon.\n• (5) ______ of the streets in the zone will be open to cars, so please plan your journey in advance.\n\nWe apologise for any (6) ______ this may cause."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["will be closed", "was closed", "closing", "has been closed"]
+answer = 0
+time = 50
+hint = "\"From next month\" chỉ thời gian nào?"
+guide = "Tương lai, bị động: **will be closed**.\n\"has been closed\" và \"was closed\" chỉ hiện tại hoàn thành, quá khứ. \"closing\" không làm động từ chính."
+example_image = "bidong.svg"
+example_alt = "Bảng công thức câu bị động"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["walk", "to walk", "walking", "walked"]
+answer = 1
+time = 40
+hint = "Cấu trúc \"encourage + ai + ...\"."
+guide = "encourage + O + to V: **encourage residents to walk**.\nCác dạng khác không đi sau \"encourage + O\"."
+example_image = "tgdt.svg"
+example_alt = "Thẻ động từ theo sau bởi V-ing hoặc to V"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["frequency", "frequented", "frequent", "frequently"]
+answer = 3
+time = 40
+hint = "Từ này bổ nghĩa cho động từ \"run\"."
+guide = "Bổ nghĩa cho động từ cần trạng từ: **run more frequently**.\n\"frequent\" là tính từ, \"frequency\" là danh từ, \"frequented\" = được lui tới nhiều."
+example_image = "tuloai.svg"
+example_alt = "Bảng vị trí của danh từ, tính từ, trạng từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["put off", "put on", "put out", "put away"]
+answer = 1
+time = 40
+hint = "Nghệ sĩ làm gì với một buổi diễn?"
+guide = "**put on a show** = biểu diễn, dàn dựng.\n\"put off\" = hoãn, \"put out\" = dập tắt, \"put away\" = cất đi."
+example_image = "meo.svg"
+example_alt = "Mẹo chọn cụm động từ bằng cách thay nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["None", "Neither", "Nobody", "No"]
+answer = 0
+time = 50
+hint = "Theo sau là \"of the streets\" (nhiều đường)."
+guide = "**None of the** + danh từ số nhiều = không đường nào.\n\"No\" không đi với \"of\". \"Nobody\" chỉ người. \"Neither of\" chỉ dùng cho hai đối tượng."
+example_image = "luong.svg"
+example_alt = "Bảng từ chỉ lượng"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["inconvenient", "inconveniently", "inconvenience", "convenience"]
+answer = 2
+time = 40
+hint = "\"any ___\" cần danh từ. Người ta xin lỗi vì điều tốt hay điều phiền?"
+guide = "Danh từ, nghĩa tiêu cực: **inconvenience** (sự bất tiện).\n\"convenience\" cũng là danh từ nhưng ngược nghĩa. Hai từ còn lại sai từ loại."
+example_image = "ho1.svg"
+example_alt = "Bảng đuôi từ theo từ loại"
+
+[[questions]]
+id = "sx-1"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Grandpa: Oh, we wrote letters and waited. Sometimes it took weeks.\nb. Duy: Weeks? I get annoyed if someone doesn't reply within an hour!\nc. Duy: Grandpa, how did you keep in touch with friends before the Internet?"
+options = ["a – b – c", "c – b – a", "c – a – b", "b – a – c"]
+answer = 2
+time = 60
+hint = "\"Weeks?\" lặp lại từ trong câu nào?"
+guide = "c hỏi. a trả lời \"we wrote letters... it took weeks\".\nb nhắc lại \"Weeks?\" để tỏ ý ngạc nhiên."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-2"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Kate: Really? What's wrong with a clock?\nb. Kate: I gave my host family a clock, and they looked rather shocked.\nc. Huy: In Chinese, the phrase for giving a clock sounds like the one for attending a funeral.\nd. Huy: Oh dear. A clock isn't considered a good present in some cultures.\ne. Kate: How embarrassing! I'd better take them something else."
+options = ["d – a – b – c – e", "b – d – e – a – c", "b – c – a – d – e", "b – d – a – c – e"]
+answer = 3
+time = 90
+hint = "Câu hỏi \"What's wrong with a clock?\" cần lời giải thích ngay sau."
+guide = "b kể chuyện. d nhận xét đồng hồ không phải quà tốt. a hỏi vì sao.\nc giải thích lí do. e xấu hổ và nêu cách sửa."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-3"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một bức thư hợp lí.\nDear Mr Lewis,\na. Your advice about speaking slowly and pausing was particularly useful.\nb. I am writing to thank you for helping me prepare for my interview last week.\nc. Thanks to it, I managed to stay calm even when the questions became difficult.\nd. I have just heard that I have got the job and will start in September.\ne. Once I have settled in, I would love to take you out for lunch."
+options = ["b – c – a – d – e", "d – b – e – a – c", "b – a – c – d – e", "b – d – c – a – e"]
+answer = 2
+time = 90
+hint = "\"Thanks to it\": it là danh từ số ít nào?"
+guide = "b nêu lí do viết thư. a nhắc \"Your advice\". c: \"it\" = your advice.\nd báo tin được nhận. e: \"settled in\" = đã quen việc, lời mời kết thư."
+example_image = "sxthu.svg"
+example_alt = "Các bước sắp xếp thư"
+
+[[questions]]
+id = "sx-4"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. They can make a street several degrees cooler, soak up rain and muffle the noise of traffic.\nb. Trees are among the hardest-working residents of any city.\nc. Despite all this, they are often the first thing to go when a road is widened.\nd. A newly planted one, moreover, needs decades before it can do the same job.\ne. Protecting the mature trees we already have is therefore far wiser than promising to replace them."
+options = ["c – b – a – d – e", "b – a – e – c – d", "b – c – a – d – e", "b – a – c – d – e"]
+answer = 3
+time = 90
+hint = "\"all this\" gom những ý nào? \"therefore\" cần lí do đứng trước."
+guide = "b câu chủ đề. a kể lợi ích. c: \"Despite all this\" = dù có các lợi ích đó.\nd: cây mới trồng cần hàng chục năm. e kết luận \"therefore\"."
+example_image = "sxdoan.svg"
+example_alt = "Các bước sắp xếp đoạn văn"
+
+[[questions]]
+id = "sx-5"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. Convenient as this is, it has a hidden cost.\nb. Music apps seem to know our taste better than we do.\nc. We may never come across a song that nobody like us has already enjoyed.\nd. The more closely our choices match somebody else's, the more of that person's favourites we are offered.\ne. They achieve this by comparing our habits with those of millions of other listeners."
+options = ["b – d – e – a – c", "e – b – d – c – a", "b – e – d – a – c", "b – a – e – d – c"]
+answer = 2
+time = 100
+hint = "\"They\" chỉ gì? \"a hidden cost\" được giải thích ở câu nào?"
+guide = "b câu chủ đề. e: \"They\" = music apps, cách làm: so sánh thói quen.\nd nói rõ cách so sánh đó. a chuyển sang mặt trái. c nêu \"hidden cost\"."
+example_image = "quychieu.svg"
+example_alt = "Ví dụ từ quy chiếu giúp xếp câu"
+
+[[questions]]
+id = "dk"
+type = "passage"
+title = "More than a good degree"
+text = "A generation ago, many people expected to stay with one employer until they retired. Today, (1) ______, that expectation looks increasingly unrealistic. Young people entering the job market are likely to change not only employers but whole occupations, (2) ______.\n\nWhat, then, should they learn? Technical knowledge still matters, but it dates quickly. (3) ______ is the ability to pick up new skills without being told to. Employers also value people who listen well and can explain a complicated idea simply, qualities (4) ______.\n\nNone of this makes a degree worthless. (5) ______, it should be seen as the beginning of an education, not the end of one."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["whole industries which rise and fall within a decade", "with whole industries rise and fall within a decade", "with whole industries rising and falling within a decade", "whole industries rise and fall within a decade"]
+answer = 2
+time = 100
+hint = "Câu đã có mệnh đề chính \"that expectation looks...\". Cần một cụm bổ sung, không cần thêm câu."
+guide = "**with + O + V-ing** nêu hoàn cảnh đi kèm.\n\"whole industries rise\" là câu độc lập. \"with... rise\" sai dạng động từ. Phương án cuối là cụm danh từ đứng trơ."
+example_image = "whatcl.svg"
+example_alt = "Thẻ with + O + V-ing và mệnh đề danh ngữ"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["some of which do not even exist yet", "some of what do not even exist yet", "some of them do not even exist yet", "which some do not even exist yet"]
+answer = 0
+time = 60
+hint = "Thay cho \"occupations\" và phải nối được với mệnh đề trước."
+guide = "số lượng + **of which** + động từ: \"some of which do not exist\".\n\"some of them\" tạo hai câu nối bằng dấu phẩy. \"which some\", \"some of what\" sai cấu trúc."
+example_image = "splice.svg"
+example_alt = "Thẻ lỗi nối hai câu bằng dấu phẩy"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["It lasts far longer", "What lasts far longer", "That lasts far longer", "Which lasts far longer"]
+answer = 1
+time = 60
+hint = "Trước \"is\" cần một mệnh đề làm chủ ngữ, nghĩa là \"điều mà...\"."
+guide = "**What lasts far longer** = điều bền lâu hơn nhiều, làm chủ ngữ của \"is\".\n\"It lasts...\" tạo hai động từ chính. \"That lasts\", \"Which lasts\" không làm chủ ngữ được ở đây vì thiếu chủ ngữ hoặc từ được thay thế."
+example_image = "whatcl.svg"
+example_alt = "Thẻ mệnh đề danh ngữ với what"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["that no machine can easily imitate them", "that no machine can easily imitate", "which can no machine easily imitate", "no machine can easily imitate them"]
+answer = 1
+time = 60
+hint = "Bổ nghĩa cho \"qualities\". Có cần nhắc lại tân ngữ không?"
+guide = "qualities **that** no machine can imitate: \"that\" đã là tân ngữ của \"imitate\".\nThêm \"them\" là thừa. \"which can no machine\" sai trật tự từ."
+example_image = "khongxd.svg"
+example_alt = "Thẻ mệnh đề quan hệ, lỗi lặp đại từ"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["However it is valuable", "Valuable though it is", "Valuable despite it is", "Though is it valuable"]
+answer = 1
+time = 60
+hint = "Nhấn mạnh sự nhượng bộ bằng cách đưa tính từ lên đầu."
+guide = "**Adj + though + S + be**: Valuable though it is = dù nó có giá trị.\n\"Though is it\" sai trật tự. \"despite\" không đi với mệnh đề. \"However\" phải liền với tính từ: However valuable it is."
+example_image = "whatcl.svg"
+example_alt = "Thẻ đảo nhấn mạnh với though"
+
+[[questions]]
+id = "doc-1"
+type = "passage"
+title = "The trouble with green labels"
+text = "Walk down any supermarket aisle and you will meet the colour green. Bottles carry pictures of leaves; packets promise to be \"natural\", \"eco-friendly\" or \"kind to the planet\". Shoppers who care about the environment are willing to pay a little more for such products, and companies know it. The trouble is that many of these words have no fixed legal meaning, so almost anyone can use <u>them</u>.\n\nThe practice of making a product look more environmentally friendly than it really is has become known as \"greenwashing\". It seldom involves an outright lie. More often, the maker draws attention to one small improvement while staying silent about everything else. A plastic bottle may be made with slightly less plastic than before, for instance, and still end up in the sea. **Nothing on the label is false, yet the overall impression is.**\n\nThe damage goes beyond a few wasted coins. When shoppers discover that they have been misled, they grow <u>cynical</u> and stop believing any claim at all, including the honest ones. Firms that have spent heavily on cleaner methods then gain nothing from their efforts, while their less <u>scrupulous</u> rivals carry on as before.\n\nHow can buyers protect themselves? Precise statements deserve more trust than vague ones: \"made from 80% recycled paper\" can be checked, whereas \"green\" cannot. Labels awarded by independent bodies are also more reliable than symbols a company has designed for itself. And sometimes the greenest choice is the one that no advertisement will ever recommend, which is to buy nothing at all."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "According to paragraph 1, why do companies use words such as \"eco-friendly\"?"
+options = ["Green packets are cheaper to print than others.", "Some customers will pay extra for products that seem good for the environment.", "The law requires them to describe their products in this way.", "They want customers to use less of their products."]
+answer = 1
+time = 180
+hint = "Tìm câu có \"and companies know it\"."
+guide = "\"Shoppers who care about the environment are **willing to pay a little more**... and companies know it.\"\nLuật không bắt buộc: các từ này \"have no fixed legal meaning\"."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "The word \"them\" in paragraph 1 refers to ______."
+options = ["these words", "companies", "shoppers", "such products"]
+answer = 0
+time = 45
+hint = "\"almost anyone can use\" cái gì, khi nó không có nghĩa pháp lí cố định?"
+guide = "\"many of **these words** have no fixed legal meaning, so almost anyone can use them\".\nKhông thể \"use\" shoppers hay companies theo nghĩa này."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 2?"
+options = ["Buyers have the right idea about a product even if its label is false.", "The label tells no lies, but it leaves buyers with the wrong idea.", "The label contains false information that few buyers notice.", "Neither the label nor the general impression is untrue."]
+answer = 1
+time = 75
+hint = "\"yet the overall impression is\": is gì? Điền từ bị lược vào."
+guide = "Đầy đủ: \"the overall impression is **(false)**\". Từng chữ thì đúng, ấn tượng chung thì sai.\nCác câu khác đổi vế đúng thành sai hoặc bỏ sự đối lập."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The word \"cynical\" in paragraph 3 is OPPOSITE in meaning to ______."
+options = ["angry", "careless", "trusting", "doubtful"]
+answer = 2
+time = 45
+hint = "Người \"cynical\" thì \"stop believing any claim at all\"."
+guide = "\"cynical\" = không còn tin ai. Trái nghĩa: **trusting** (dễ tin).\n\"doubtful\" gần nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "The word \"scrupulous\" in paragraph 3 is CLOSEST in meaning to ______."
+options = ["honest", "famous", "successful", "wealthy"]
+answer = 0
+time = 50
+hint = "\"less scrupulous rivals\" được so với những công ty nào?"
+guide = "Đối lập với công ty đầu tư thật vào phương pháp sạch: đối thủ kém **trung thực** hơn.\nBài không nói về giàu có hay danh tiếng."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned in paragraph 3 as an effect of greenwashing?"
+options = ["Buyers lose faith in all claims.", "Firms with cleaner methods go unrewarded.", "Prices of honest products fall.", "Dishonest firms continue as before."]
+answer = 2
+time = 60
+hint = "Dò ba hậu quả với người mua, công ty tốt và công ty xấu."
+guide = "\"stop believing any claim at all\", \"gain nothing from their efforts\", \"carry on as before\" đều có.\nGiá giảm không được nhắc."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which of the following claims would the author probably trust most?"
+options = ["\"Our greenest bottle ever\"", "\"Contains 60% recycled glass, certified by an independent body\"", "\"Now with our own Planet Promise symbol\"", "\"Loved by nature lovers everywhere\""]
+answer = 1
+time = 70
+hint = "Tác giả nêu hai tiêu chí: câu cụ thể và nhãn của bên nào?"
+guide = "\"**Precise statements** deserve more trust\" và \"Labels awarded by **independent bodies** are also more reliable\".\nHai câu mơ hồ, và một biểu tượng do công ty tự thiết kế, đều không đạt."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "What does the last sentence of the passage imply?"
+options = ["Buying green products is always a waste of money.", "Advertising harms the environment more than plastic does.", "Advertisers have no interest in telling people to consume less.", "Shoppers should buy only products that are not advertised."]
+answer = 2
+time = 75
+hint = "Vì sao \"no advertisement will ever recommend\" việc không mua gì?"
+guide = "Quảng cáo tồn tại để bán hàng, nên không bao giờ khuyên \"buy nothing at all\".\nCâu gốc nói không mua gì, không phải mua hàng không quảng cáo. \"always\" quá mạnh."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions]]
+id = "doc-2"
+type = "passage"
+title = "The price of a free app"
+text = "Most of the apps on our phones cost nothing to download, yet the companies behind some of them are among the richest in the world. The explanation is simple: the user is not really the customer. Advertisers are. What is being sold to <u>them</u> is our attention, measured in minutes and seconds, and every feature of the screen is designed to capture a little more of it. [I]\n\nConsider the endless page. A newspaper has a last page, and a television programme has closing titles; both offer a natural moment to get up and do something else. [II] Many apps have <u>done away with</u> such moments. New items slide into view before the old ones are finished, and the decision to stop, once made for us, must now be made by us, again and again. Notifications work in a similar way. Because we cannot tell whether the next one will be dull or delightful, we keep checking, much as a gambler keeps playing.\n\nIt would be unfair to paint a wholly dark picture. The same tools help people keep up friendships across continents, learn languages and find support they could not find at home. Nor is worry about new media itself new: novels, radio and comic books were all once accused of ruining the young. [III] **What sets the present apart is not that we are distracted, but that distraction has become so profitable.**\n\nBlaming individuals for weak willpower therefore misses the point. A person with a phone is not facing a fair contest; on the other side of the glass are teams of skilled designers and a great deal of data. [IV] Small steps, such as switching off notifications or leaving the phone in another room, do help. But lasting improvement may depend on whether the rules of the game are changed, so that success is judged by how well a service serves its users rather than by how long it can <u>detain</u> them."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Where in the passage does the following sentence best fit?\n\"Against such opponents, it is hardly surprising that so many of us lose.\""
+options = ["[I]", "[II]", "[III]", "[IV]"]
+answer = 3
+time = 210
+hint = "\"such opponents\" cần những đối thủ được nhắc ngay trước đó."
+guide = "Câu trước [IV]: \"not facing a fair **contest**; on the other side... are teams of skilled designers\". Đó là \"such opponents\".\nTrước [I], [II], [III] không có đối thủ nào trong một cuộc đấu."
+example_image = "rins.svg"
+example_alt = "Thẻ chèn câu vào đoạn"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "According to paragraph 1, how do free apps make money?"
+options = ["by asking users to pay for each minute they spend", "by selling advertisers access to users' attention", "by selling phones on which they are installed", "by charging users after a trial period"]
+answer = 1
+time = 60
+hint = "\"the user is not really the customer\". Vậy ai trả tiền, để mua gì?"
+guide = "\"**Advertisers** are. What is being sold to them is our **attention**\".\n\"minutes and seconds\" chỉ là đơn vị đo sự chú ý, người dùng không trả tiền theo phút."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"them\" in paragraph 1 refers to ______."
+options = ["companies behind the apps", "advertisers", "apps", "users"]
+answer = 1
+time = 45
+hint = "Ai là khách hàng, theo câu rất ngắn đứng ngay trước?"
+guide = "\"**Advertisers** are (the customer). What is being sold to them is our attention.\"\nCác công ty làm app là bên bán."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The phrase \"done away with\" in paragraph 2 is CLOSEST in meaning to ______."
+options = ["copied", "improved", "removed", "shortened"]
+answer = 2
+time = 45
+hint = "Trang \"endless\" còn điểm dừng tự nhiên không?"
+guide = "\"endless page\" không có trang cuối: các điểm dừng đã bị **bỏ hẳn**.\n\"shortened\" chỉ là rút ngắn, chưa phải loại bỏ."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Why does the author mention a gambler in paragraph 2?"
+options = ["to show that not knowing what comes next keeps people checking", "to suggest that phone users often lose money", "to show that gamblers are fond of new technology", "to warn that many apps contain gambling games"]
+answer = 0
+time = 70
+hint = "Đọc mệnh đề bắt đầu bằng \"Because we cannot tell...\"."
+guide = "\"Because we **cannot tell** whether the next one will be dull or delightful, we **keep checking**, much as a gambler keeps playing.\"\nSo sánh nằm ở sự hồi hộp, không ở tiền bạc."
+example_image = "rvidu.svg"
+example_alt = "Thẻ vì sao tác giả đưa ví dụ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned as a benefit of apps?"
+options = ["staying close to distant friends", "finding support", "earning extra income", "learning languages"]
+answer = 2
+time = 60
+hint = "Danh sách nằm ở đầu đoạn 3."
+guide = "\"keep up **friendships** across continents, learn **languages** and find **support**\".\nKiếm thêm tiền không được nhắc. \"profitable\" là nói về công ty."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 3?"
+options = ["Distraction is nothing special to our time; the profit made from it is.", "People today are more easily distracted because they earn more.", "Distraction has become less of a problem than it was in the past.", "What makes our time different is that people know they are distracted."]
+answer = 0
+time = 80
+hint = "\"not that A, but that B\": điều gì mới là khác biệt thật sự?"
+guide = "Khác biệt **không** phải việc xao nhãng, **mà** là xao nhãng nay sinh lời lớn.\nCâu \"they know they are distracted\" biến vế A thành đáp án, sai ý."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "The word \"detain\" in paragraph 4 is OPPOSITE in meaning to ______."
+options = ["hold", "entertain", "release", "satisfy"]
+answer = 2
+time = 45
+hint = "Thước đo hiện nay là giữ chân người dùng được bao lâu."
+guide = "\"how long it can detain them\" = giữ chân. Trái nghĩa: **release** (thả ra).\n\"hold\" là đồng nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "9"
+type = "multiple_choice"
+prompt = "Which paragraph points out that older forms of media also caused concern?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 2
+time = 60
+hint = "Tìm tên các loại hình cũ bị lo ngại, không phải chỉ được so sánh."
+guide = "Đoạn 3: \"**novels, radio and comic books** were all once accused of ruining the young\".\nĐoạn 2 nhắc báo và truyền hình nhưng để so sánh điểm dừng."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "10"
+type = "multiple_choice"
+prompt = "Which of the following best expresses the main idea of the passage?"
+options = ["Apps are designed to hold our attention, so users alone should not be blamed for overusing them.", "People could easily control their phone use if they had stronger willpower.", "Free apps are popular because they help people learn and make friends.", "New media have always been harmful, and today's apps are no exception."]
+answer = 0
+time = 80
+hint = "Đáp án phải khớp đoạn 1 (cách kiếm tiền), đoạn 2 (thiết kế) và đoạn 4 (trách nhiệm)."
+guide = "Đoạn 1: \"every feature... designed to capture\". Đoạn 4: \"Blaming individuals... **misses the point**\".\nÝ về \"willpower\" trái với đoạn 4. Lợi ích chỉ là một phần đoạn 3."
+example_image = "rmain.svg"
+example_alt = "Thẻ câu hỏi ý chính"

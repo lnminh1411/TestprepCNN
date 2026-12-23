@@ -1,0 +1,517 @@
+title = "Đề số 2"
+
+subject = "Tiếng Anh 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "40 câu trắc nghiệm: thông báo, tờ rơi, sắp xếp câu, điền mệnh đề, đọc hiểu."
+
+[[questions]]
+id = "qc-1"
+type = "passage"
+title = "Career taster week"
+text = "Not sure what you want to do after school? Spend a week (1) ______ professionals in fields from nursing to game design.\n\n• Each placement will be in keeping (2) ______ your interests.\n• You will (3) ______ real tasks instead of just watching.\n• At the end of the week, your mentor will give you (4) ______ feedback.\n\n(5) ______ the high number of applications last year, we have doubled the places available. Please note that applications (6) ______ by 15 March will not be considered."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["shadowed", "to shadow", "shadow", "shadowing"]
+answer = 3
+time = 50
+hint = "Cấu trúc \"spend + thời gian + ...\"."
+guide = "spend + thời gian + V-ing: **spend a week shadowing** (đi theo quan sát người làm nghề).\n\"to shadow\", \"shadow\", \"shadowed\" không theo cấu trúc này."
+example_image = "tgdt.svg"
+example_alt = "Thẻ động từ theo sau bởi V-ing hoặc to V"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["to", "for", "with", "on"]
+answer = 2
+time = 40
+hint = "\"in keeping ___\" nghĩa là \"phù hợp với\"."
+guide = "Cụm cố định: **in keeping with** = phù hợp với.\n\"to\" đi với \"suited\", không đi với \"in keeping\"."
+example_image = "ketho.svg"
+example_alt = "Bảng cụm từ cố định"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["take off", "take down", "take after", "take on"]
+answer = 3
+time = 40
+hint = "Cần nghĩa \"đảm nhận\" công việc."
+guide = "**take on** tasks = nhận làm.\n\"take after\" = giống ai, \"take off\" = cất cánh, cởi ra, \"take down\" = ghi lại, tháo xuống."
+example_image = "meo.svg"
+example_alt = "Mẹo chọn cụm động từ bằng cách thay nghĩa"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["construct", "constructive", "construction", "constructively"]
+answer = 1
+time = 40
+hint = "Từ đứng ngay trước danh từ \"feedback\"."
+guide = "Cần tính từ: **constructive feedback** = góp ý mang tính xây dựng.\n\"construction\" là danh từ (việc xây), \"constructively\" là trạng từ, \"construct\" là động từ."
+example_image = "ho1.svg"
+example_alt = "Bảng đuôi từ theo từ loại"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["In spite of", "Because", "Although", "Due to"]
+answer = 3
+time = 50
+hint = "Sau chỗ trống là cụm danh từ. Nhiều đơn là nguyên nhân hay trở ngại của việc tăng chỗ?"
+guide = "\"the high number of applications\" là cụm danh từ và là **nguyên nhân** tăng chỗ: **Due to**.\n\"Because\", \"Although\" cần mệnh đề. \"In spite of\" sai quan hệ nghĩa."
+example_image = "noi1.svg"
+example_alt = "Bảng từ nối đi với mệnh đề hay danh từ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["do not receive", "not receiving", "which not received", "not received"]
+answer = 3
+time = 60
+hint = "Đơn tự nhận hay được nhận? Câu đã có động từ chính \"will not be considered\"."
+guide = "Rút gọn mệnh đề quan hệ bị động: applications (which are) **not received** by 15 March.\n\"not receiving\" là chủ động. \"do not receive\" tạo hai động từ chính. \"which not received\" thiếu \"are\"."
+example_image = "rutgon.svg"
+example_alt = "Bảng rút gọn mệnh đề quan hệ chủ động và bị động"
+
+[[questions]]
+id = "qc-2"
+type = "passage"
+title = "Less waste, more savings"
+text = "Many households throw away a surprising (1) ______ of food that could still be eaten. A few small changes can (2) ______ a real difference.\n\n✓ Plan your meals (3) ______ you only buy what you need.\n✓ Keep older items at the front of the fridge and new (4) ______ at the back.\n✓ Leftovers need not be boring: last night's rice can (5) ______ into a tasty breakfast.\n✓ Scraps that cannot be eaten are (6) ______ for making compost."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["amount", "number", "majority", "deal"]
+answer = 0
+time = 40
+hint = "\"food\" ở đây đếm được hay không đếm được?"
+guide = "\"food\" không đếm được: **a surprising amount of food**.\n\"number\" đi với danh từ số nhiều. \"deal\" chỉ dùng trong \"a great/good deal of\". \"majority\" không hợp nghĩa."
+example_image = "luong.svg"
+example_alt = "Bảng từ chỉ lượng"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["do", "take", "give", "make"]
+answer = 3
+time = 40
+hint = "\"a difference\" đi với động từ nào?"
+guide = "**make a difference** = tạo ra thay đổi.\n\"do\", \"give\", \"take\" không kết hợp với \"a difference\"."
+example_image = "mado.svg"
+example_alt = "Bảng kết hợp từ với make và do"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["so as to", "in order to", "for fear that", "so that"]
+answer = 3
+time = 50
+hint = "Sau chỗ trống là một mệnh đề có chủ ngữ \"you\"."
+guide = "Chỉ mục đích + mệnh đề: **so that**.\n\"in order to\", \"so as to\" + động từ nguyên thể. \"for fear that\" = vì sợ rằng, trái nghĩa."
+example_image = "noi1.svg"
+example_alt = "Bảng từ nối đi với mệnh đề hay danh từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["another", "others", "one", "ones"]
+answer = 3
+time = 40
+hint = "Từ này thay cho \"items\", số nhiều, đứng sau tính từ \"new\"."
+guide = "tính từ + **ones** thay danh từ số nhiều: new ones = new items.\n\"one\" là số ít. \"others\", \"another\" không đứng sau tính từ \"new\"."
+example_image = "other.svg"
+example_alt = "Bảng phân biệt other, another, others, ones"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["have made", "be making", "make", "be made"]
+answer = 3
+time = 50
+hint = "Cơm tự làm hay được làm thành bữa sáng?"
+guide = "Bị động với can: **can be made into** = có thể được làm thành.\nCác phương án khác là chủ động, cơm không tự làm được."
+example_image = "bidong.svg"
+example_alt = "Bảng công thức câu bị động"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["idealism", "idealise", "ideally", "ideal"]
+answer = 3
+time = 40
+hint = "Sau \"are\" và trước \"for\" cần từ loại nào?"
+guide = "be + tính từ: **ideal for** = rất hợp để.\n\"ideally\" là trạng từ, \"idealise\" là động từ, \"idealism\" là danh từ."
+example_image = "tuloai.svg"
+example_alt = "Bảng vị trí của danh từ, tính từ, trạng từ"
+
+[[questions]]
+id = "sx-1"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Tom: Not at all. What do you want to know?\nb. Tom: Hi, Mai. You look deep in thought.\nc. Mai: I'm writing an article on how teenagers get their news. Do you mind if I ask you a few questions?"
+options = ["a – c – b", "b – a – c", "c – b – a", "b – c – a"]
+answer = 3
+time = 60
+hint = "\"Not at all\" trả lời kiểu câu hỏi nào?"
+guide = "b chào hỏi. c giải thích và hỏi \"Do you mind if...?\".\na \"Not at all\" (không phiền) trả lời đúng câu hỏi đó."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-2"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Lan: Well, how about cycling together? There's a new lane along the river.\nb. Ben: Tell me about it! It took me an hour to get here this morning.\nc. Lan: The traffic in this city is getting worse by the day.\nd. Ben: I'd love to, but I haven't ridden a bike since I was twelve.\ne. Lan: Don't worry. It's not something you forget."
+options = ["b – c – a – d – e", "c – b – e – d – a", "c – b – a – d – e", "c – d – a – b – e"]
+answer = 2
+time = 90
+hint = "\"Tell me about it!\" là lời đồng tình, nên không thể mở đầu."
+guide = "c than phiền về giao thông. b đồng tình (\"Tell me about it!\" = đúng thế).\na rủ đạp xe, d nhận lời kèm lo ngại, e trấn an: đi xe đạp \"not something you forget\"."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-3"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một bức thư hợp lí.\nDear Jack,\na. What surprised me most was how quickly strangers became friends there.\nb. Thanks for your email and the wonderful photos of your trip.\nc. Since you asked about my summer, let me tell you about the cultural camp I attended in Hue.\nd. On the very first evening, for example, we were already cooking for each other and swapping songs.\ne. Write back soon and tell me whether you would like to join me next year."
+options = ["b – c – d – a – e", "c – a – d – b – e", "b – a – c – d – e", "b – c – a – d – e"]
+answer = 3
+time = 90
+hint = "\"there\" chỉ nơi nào? \"for example\" minh hoạ cho ý nào?"
+guide = "b cảm ơn mở đầu thư. c giới thiệu trại hè.\na: \"there\" = trại hè, nêu ý \"quickly strangers became friends\". d là ví dụ cho a.\ne là lời kết thư."
+example_image = "sxthu.svg"
+example_alt = "Các bước sắp xếp thư"
+
+[[questions]]
+id = "sx-4"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. The first is that a system can only be as fair as the examples it learns from.\nb. People often assume that a computer's decision must be objective, but there are two reasons to be cautious.\nc. The second is that many systems cannot explain how they reached a conclusion.\nd. If those examples reflect old prejudices, the system will quietly repeat them.\ne. For both reasons, important decisions should always be checked by a human being."
+options = ["b – d – a – c – e", "b – a – d – c – e", "b – a – c – d – e", "b – c – a – d – e"]
+answer = 1
+time = 90
+hint = "\"those examples\" phải đứng ngay sau câu nhắc đến \"examples\"."
+guide = "b nêu \"two reasons\". a: lí do thứ nhất, có \"the examples\".\nd phát triển a (\"those examples\"). c: lí do thứ hai. e: \"For both reasons\" kết luận."
+example_image = "sxdoan.svg"
+example_alt = "Các bước sắp xếp đoạn văn"
+
+[[questions]]
+id = "sx-5"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. Today, the same person is more likely to check a phone before even getting out of bed.\nb. Fifty years ago, a typical reader met the news twice a day: in the morning paper and on the evening broadcast.\nc. This constant supply has obvious advantages, especially in an emergency.\nd. Yet it can also leave us anxious and overloaded, with little time to reflect on what we have read.\ne. From that moment on, updates arrive without a break until the lights go out at night."
+options = ["b – a – c – e – d", "b – e – a – c – d", "a – b – e – d – c", "b – a – e – c – d"]
+answer = 3
+time = 100
+hint = "\"that moment\" và \"This constant supply\" chỉ điều gì ở câu trước?"
+guide = "b (xưa), a (nay, \"the same person\").\ne: \"that moment\" = lúc xem điện thoại, tin đến \"without a break\". c: \"This constant supply\" chỉ ý đó.\nd \"Yet\" nêu mặt trái."
+example_image = "quychieu.svg"
+example_alt = "Ví dụ từ quy chiếu giúp xếp câu"
+
+[[questions]]
+id = "dk"
+type = "passage"
+title = "Why throw it away?"
+text = "When a toaster stops working, the usual response is to buy a new one. Repair cafés, (1) ______, offer an alternative. At these regular meetings, volunteers with technical skills help visitors mend anything from lamps to winter coats, usually free of charge.\n\nThe idea appeals to people for different reasons. Some want to save money; others are troubled by the mountains of electronic waste (2) ______. For many older volunteers, the greatest reward is social: having spent a lifetime acquiring practical skills, (3) ______.\n\nRepair cafés cannot solve the problem on their own. Many modern products are glued together (4) ______, and spare parts may be impossible to find. (5) ______, campaigners argue, manufacturers must be required to design goods that can be opened, mended and used again."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["have sprung up in many cities", "that have sprung up in many cities", "which have sprung up in many cities", "they have sprung up in many cities"]
+answer = 2
+time = 90
+hint = "Động từ chính của câu là \"offer\". Phần giữa hai dấu phẩy là thông tin thêm."
+guide = "Mệnh đề quan hệ không xác định: **which have sprung up** (mọc lên).\n\"that\" không đứng sau dấu phẩy. Hai phương án còn lại tạo thêm mệnh đề chính."
+example_image = "khongxd.svg"
+example_alt = "Thẻ mệnh đề quan hệ không xác định"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["wealthy societies produce them", "which produced by wealthy societies", "that wealthy societies produce", "producing by wealthy societies"]
+answer = 2
+time = 60
+hint = "Cần phần bổ nghĩa cho \"waste\". Có bị lặp tân ngữ không?"
+guide = "\"waste **that** wealthy societies produce\": \"that\" làm tân ngữ của \"produce\".\n\"produce them\" lặp tân ngữ. \"which produced by\" thiếu \"is\". \"producing by\" phải là \"produced by\"."
+example_image = "khongxd.svg"
+example_alt = "Thẻ mệnh đề quan hệ, lỗi lặp đại từ"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["they enjoy passing them on to a younger generation", "it is enjoyable to pass them on to a younger generation", "passing them on to a younger generation is enjoyable", "a younger generation enjoys learning from them"]
+answer = 0
+time = 70
+hint = "Ai đã \"spent a lifetime acquiring practical skills\"?"
+guide = "Chủ ngữ phải là người đã tích luỹ kĩ năng: các tình nguyện viên lớn tuổi, **they**.\n\"passing them on\", \"a younger generation\", \"it\" đều không phải người đã làm việc đó."
+example_image = "phantu.svg"
+example_alt = "Thẻ chủ ngữ của mệnh đề phân từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["in such a way that they cannot be opened without being broken", "such a way that they cannot be opened without being broken", "in a way which they cannot be opened without being broken", "in such a way they cannot be opened without to break"]
+answer = 0
+time = 60
+hint = "Cụm chỉ cách thức đầy đủ: \"in such a way that...\". Sau \"without\" là dạng nào?"
+guide = "**in such a way that** + mệnh đề = theo cách khiến cho.\nThiếu \"in\" là sai. \"without to break\" sai vì without + V-ing. \"a way which they cannot\" thừa chủ ngữ sai cấu trúc."
+example_image = "dkm.svg"
+example_alt = "Các bước điền mệnh đề vào chỗ trống"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["For lasting change happens", "Lasting change is to happen", "If lasting change is to happen", "Unless lasting change is to happen"]
+answer = 2
+time = 60
+hint = "Vế sau nói \"must be required\". Việc bắt buộc đó nhằm đạt điều gì?"
+guide = "\"**If** + S + be to V\": nếu muốn điều đó xảy ra, thì nhà sản xuất phải bị bắt buộc.\n\"Unless\" ngược nghĩa. \"Lasting change is...\" là câu độc lập nối bằng dấu phẩy. \"For ... happens\" ở đầu câu không chỉ mục đích."
+example_image = "dieukien.svg"
+example_alt = "Bảng liên từ điều kiện và nhượng bộ"
+
+[[questions]]
+id = "doc-1"
+type = "passage"
+title = "The office ten steps away"
+text = "Not long ago, working from home was a privilege granted to a few. Then, within a matter of weeks during the COVID-19 pandemic, millions of office workers found themselves typing at kitchen tables. What began as an emergency measure has since become a lasting feature of working life, although employers and employees do not always agree on how far <u>it</u> should go.\n\nThe attractions are easy to list. Without a daily commute, people gain time and save money. Parents can be at home when children return from school, and someone who dislikes city life may live far from the office. Many also report that they can <u>concentrate on</u> demanding tasks better in a quiet room than in a crowded office.\n\nThe drawbacks are <u>subtler</u>. A new recruit learns a great deal simply by overhearing how experienced colleagues handle a difficult client, and such accidental lessons are hard to reproduce on a screen. The line between work and rest can also blur: when the office is always ten steps away, some people never truly leave it. **Those who are rarely seen may fear that their efforts will be overlooked when promotions are decided.**\n\nMany firms have therefore settled on a compromise in which staff come in on certain days and stay at home on others. This arrangement works best when the days in the office have a clear purpose. Asking people to travel for an hour only to sit in silence with headphones on is likely to breed resentment. The issue, in the end, is less about where people work than about what each place is good for."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "The word \"it\" in paragraph 1 refers to ______."
+options = ["working life", "working from home", "a matter of weeks", "the pandemic"]
+answer = 1
+time = 180
+hint = "Chủ và nhân viên chưa thống nhất về mức độ của việc gì?"
+guide = "Chủ đề của đoạn: \"working from home\" bắt đầu như biện pháp khẩn cấp rồi thành lâu dài. \"how far it should go\" = làm ở nhà đến mức nào.\nĐại dịch hay \"working life\" không phải thứ để thoả thuận \"how far\"."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned in paragraph 2 as an advantage of working from home?"
+options = ["earning a higher salary", "being there for one's children", "avoiding the journey to work", "having more freedom to choose where to live"]
+answer = 0
+time = 60
+hint = "Dò từng ý: commute, children, city life. Ý nào vắng mặt?"
+guide = "\"Without a daily commute\", \"Parents can be at home\", \"may live far from the office\" đều có.\nBài chỉ nói \"save money\" (bớt tiền đi lại), không nói lương cao hơn."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The phrase \"concentrate on\" in paragraph 2 is CLOSEST in meaning to ______."
+options = ["give up", "put off", "carry out", "focus on"]
+answer = 3
+time = 45
+hint = "Ở phòng yên tĩnh, người ta làm gì với việc khó tốt hơn?"
+guide = "\"concentrate on\" = **focus on** (tập trung vào).\n\"carry out\" = tiến hành, hợp câu nhưng không đồng nghĩa. \"put off\" = trì hoãn. \"give up\" = từ bỏ."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The word \"subtler\" in paragraph 3 is OPPOSITE in meaning to ______."
+options = ["more obvious", "harder to detect", "more serious", "less harmful"]
+answer = 0
+time = 50
+hint = "So với câu \"The attractions are easy to list\" ở đoạn trước."
+guide = "Ưu điểm \"easy to list\", còn nhược điểm \"subtler\" = khó nhận ra hơn. Trái nghĩa: **more obvious**.\n\"harder to detect\" là đồng nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Why does the author mention a new recruit in paragraph 3?"
+options = ["to show that some learning at work happens without being planned", "to argue that crowded offices are too noisy for beginners", "to show that new recruits deal badly with difficult clients", "to suggest that experienced staff dislike training others"]
+answer = 0
+time = 70
+hint = "Chú ý cụm \"accidental lessons\"."
+guide = "Người mới học được nhiều nhờ nghe lỏm: \"such **accidental lessons**\", tức học không theo kế hoạch.\nCác ý khác không có trong bài."
+example_image = "rvidu.svg"
+example_alt = "Thẻ vì sao tác giả đưa ví dụ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 3?"
+options = ["Staff who spend little time in the office may worry that they will be passed over for promotion.", "Staff who are afraid of promotion prefer not to be seen in the office.", "Managers admit that they promote only the people they see every day.", "Staff who work from home put in less effort and are therefore seldom promoted."]
+answer = 0
+time = 75
+hint = "\"may fear\" là nỗi lo hay là sự thật?"
+guide = "\"Those who are rarely seen\" = ít có mặt. \"may fear... overlooked when promotions are decided\" = **lo** bị bỏ qua.\nBài không nói họ làm ít hơn, cũng không nói quản lí thừa nhận."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which paragraph describes a way of combining home and office work?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 3
+time = 60
+hint = "Tìm từ \"compromise\"."
+guide = "Đoạn 4: \"a **compromise** in which staff come in on certain days and stay at home on others\"."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "With which statement would the author most probably agree?"
+options = ["Working in an office is better for everyone in the long run.", "Staff should be free to decide never to come to the office.", "Office days should offer something that home cannot provide as well.", "Wearing headphones at work should not be allowed."]
+answer = 2
+time = 75
+hint = "Đọc câu cuối bài: \"what each place is good for\"."
+guide = "\"works best when the days in the office have a **clear purpose**\" và \"what each place is good for\".\n\"never\", \"everyone\" quá mạnh. Tai nghe chỉ là ví dụ cho việc đến văn phòng vô ích."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions]]
+id = "doc-2"
+type = "passage"
+title = "Making room for rain"
+text = "When heavy rain falls on a forest, most of it sinks into the ground. When the same rain falls on a city, it has nowhere to go. Roads, car parks and rooftops form a hard shell that water cannot <u>penetrate</u>, so it races into drains that were often built for a smaller town and a gentler climate. The result is familiar to residents of many fast-growing cities: streets that turn into rivers within an hour. [I]\n\nFor most of the twentieth century, engineers responded by building bigger pipes and higher walls. [II] Such structures are still needed, but they are expensive, and they tend to move the problem rather than solve <u>it</u>: water hurried out of one district may flood another downstream. They also waste a resource, since many of the cities that flood in the wet season run short of water in the dry one.\n\nA different approach, often called the \"sponge city\", tries to imitate nature. Instead of getting rid of rain as fast as possible, planners slow it down and store it. Parks are shaped to hold water for a day or two after a storm; pavements are made of materials that let rain through; wetlands that were once filled in are restored. [III] In dry weather, the parks serve as playgrounds, cooling the surrounding streets and giving residents somewhere to <u>unwind</u>.\n\nThe idea has its limits. **However cleverly it is designed, no park can absorb the most extreme storms on its own.** Green spaces need regular care, and land in a crowded city is costly, so officials may be tempted to sell it to developers instead. [IV] Most experts therefore see sponges and pipes as partners, not rivals. What has changed is the starting point: rain, long treated as an enemy to be driven out, is beginning to be seen as a guest worth keeping."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Where in the passage does the following sentence best fit?\n\"Some districts have even replaced car parks with ponds lined with reeds.\""
+options = ["[I]", "[II]", "[III]", "[IV]"]
+answer = 2
+time = 210
+hint = "Câu này là một biện pháp giữ nước. Đoạn nào đang liệt kê biện pháp?"
+guide = "\"even\" nối thêm một ví dụ vào danh sách: parks, pavements, wetlands ở đoạn 3.\n[I] nói hậu quả, [II] nói ống và tường, [IV] nói khó khăn về đất đai."
+example_image = "rins.svg"
+example_alt = "Thẻ chèn câu vào đoạn"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "The word \"penetrate\" in paragraph 1 is CLOSEST in meaning to ______."
+options = ["pollute", "pass through", "flow over", "wash away"]
+answer = 1
+time = 45
+hint = "Lớp vỏ cứng ngăn nước làm gì, khác với đất rừng?"
+guide = "Nước trong rừng \"sinks into the ground\"; ở thành phố nước không **thấm qua** được \"hard shell\".\nNước vẫn chảy trên bề mặt, nên \"flow over\" sai."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"it\" in paragraph 2 refers to ______."
+options = ["one district", "the problem", "water", "the twentieth century"]
+answer = 1
+time = 45
+hint = "\"move ___ rather than solve ___\": hai động từ có cùng tân ngữ."
+guide = "\"move **the problem** rather than solve it\": cùng một tân ngữ.\n\"water\" xuất hiện sau dấu hai chấm, và không ai \"solve water\"."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "According to paragraph 1, why do cities flood so easily?"
+options = ["They receive more rain than forests do.", "Hard surfaces keep rain from soaking into the ground.", "Their drains are used for other purposes.", "Their rivers have been filled with rubbish."]
+answer = 1
+time = 60
+hint = "Bài so sánh cùng một trận mưa rơi ở hai nơi."
+guide = "\"Roads, car parks and rooftops form a **hard shell** that water cannot penetrate\".\n\"the same rain\" loại ý mưa nhiều hơn. Rác và công dụng khác của cống không được nêu."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned as a disadvantage of pipes and walls?"
+options = ["They spoil the appearance of a city.", "They may shift floods to other areas.", "They cost a great deal.", "They let useful water go to waste."]
+answer = 0
+time = 60
+hint = "Tìm ba nhược điểm trong đoạn 2."
+guide = "Có: \"expensive\", \"may flood another downstream\", \"waste a resource\".\nKhông câu nào nói về vẻ ngoài của thành phố."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "The word \"unwind\" in paragraph 3 is OPPOSITE in meaning to ______."
+options = ["tense up", "gather", "wander", "calm down"]
+answer = 0
+time = 45
+hint = "Người ta ra công viên để làm gì? Rồi đảo nghĩa."
+guide = "\"unwind\" = thư giãn. Trái nghĩa: **tense up** (căng lên).\n\"calm down\" gần nghĩa với \"unwind\", là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 4?"
+options = ["Even an excellently designed park needs other measures to cope with the heaviest storms.", "The most extreme storms usually destroy even well-designed parks.", "No park has yet been designed well enough to absorb rain.", "A cleverly designed park can deal with extreme storms unaided."]
+answer = 0
+time = 75
+hint = "\"However cleverly\" = dù khéo đến đâu. \"on its own\" = một mình."
+guide = "Vế 1: dù thiết kế khéo đến mấy. Vế 2: không thể **một mình** hút hết trận bão lớn nhất, tức cần biện pháp khác.\nBài không nói công viên không hút được nước hay bị phá huỷ."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "Which paragraph mentions a conflict between public benefit and profit?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 3
+time = 60
+hint = "Tìm từ liên quan đến bán đất."
+guide = "Đoạn 4: \"officials may be tempted to **sell** it to **developers** instead\".\nĐoạn 2 nói về chi phí, không nói về lợi nhuận đối lập với lợi ích chung."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "9"
+type = "multiple_choice"
+prompt = "What can be inferred from the passage?"
+options = ["Pipes and walls will no longer be needed in the future.", "Forests are the best places to build new cities.", "Sponge cities are cheaper to build than traditional ones.", "Storing rainwater could help some cities in both the wet and the dry season."]
+answer = 3
+time = 80
+hint = "Nối ý cuối đoạn 2 (thiếu nước mùa khô) với ý \"store it\" ở đoạn 3."
+guide = "Nhiều thành phố ngập mùa mưa lại \"run short of water in the dry one\"; \"planners slow it down and **store** it\". Suy ra có lợi cả hai mùa.\n\"Such structures are still needed\" loại ý bỏ ống. Bài không so sánh tổng chi phí."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions.questions]]
+id = "10"
+type = "multiple_choice"
+prompt = "Which of the following would be the best alternative title for the passage?"
+options = ["From Enemy to Guest: Rethinking Rain in the City", "Why Forests Never Flood", "The End of the Drainpipe", "Better Parks for Busy People"]
+answer = 0
+time = 70
+hint = "Câu cuối bài tóm lại sự thay đổi lớn nhất."
+guide = "Câu cuối: rain \"long treated as an **enemy**\" nay là \"a **guest** worth keeping\". Bao cả bài.\n\"The End of the Drainpipe\" trái với \"partners, not rivals\". Hai tiêu đề còn lại chỉ là chi tiết."
+example_image = "rmain.svg"
+example_alt = "Thẻ câu hỏi ý chính"

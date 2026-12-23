@@ -1,0 +1,619 @@
+title = "Đề số 1"
+
+subject = "Hóa học 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "Amine, amino acid, polymer và pin điện. 10 câu nền tảng, 40 câu theo cấu trúc đề CNN."
+
+[[questions]]
+id = "cb-1"
+type = "multiple_choice"
+prompt = "Amine là hợp chất tạo thành khi thay thế nguyên tử hydrogen trong phân tử nào bằng gốc hydrocarbon?"
+options = ["Ammonia", "Methane", "Nước", "Hydrogen chloride"]
+answer = 0
+time = 30
+pinned = true
+hint = "Amine luôn chứa nguyên tố nitrogen."
+guide = "Thay một, hai hoặc ba H của $\\mathrm{NH_3}$ bằng gốc hydrocarbon thì được amine.\nThay H của nước sẽ được alcohol hoặc phenol, không phải amine."
+example_image = "am-bac.svg"
+example_alt = "Công thức cấu tạo các amine bậc một, hai và ba"
+
+[[questions]]
+id = "cb-2"
+type = "multiple_choice"
+prompt = "Bậc của amine được tính bằng"
+options = ["số nguyên tử nitrogen trong phân tử", "số gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen", "bậc của nguyên tử carbon liên kết với nitrogen", "số nguyên tử carbon trong phân tử"]
+answer = 1
+time = 30
+pinned = true
+hint = "Hãy nhìn vào nguyên tử N, đừng nhìn vào mạch carbon."
+guide = "Đếm số gốc hydrocarbon nối với N: 1 là bậc một, 2 là bậc hai, 3 là bậc ba.\nTính theo bậc của carbon là cách dùng cho alcohol, dễ nhầm sang amine."
+example_image = "am-bac.svg"
+example_alt = "Các amine bậc một, hai và ba"
+
+[[questions]]
+id = "cb-3"
+type = "multiple_choice"
+prompt = "Phân tử amino acid chứa đồng thời hai loại nhóm chức nào?"
+options = ["Amino và carboxyl", "Carboxyl và aldehyde", "Hydroxyl và aldehyde", "Amino và hydroxyl"]
+answer = 0
+time = 30
+pinned = true
+hint = "Tên gọi \"amino acid\" đã chứa cả hai nhóm."
+guide = "\"Amino\" chỉ nhóm $\\mathrm{{-}NH_2}$, \"acid\" chỉ nhóm $\\mathrm{{-}COOH}$.\nVì có hai loại nhóm chức nên amino acid là hợp chất tạp chức."
+example_image = "aa-alpha.svg"
+example_alt = "Công thức amino acid có nhóm NH2 và COOH"
+
+[[questions]]
+id = "cb-4"
+type = "multiple_choice"
+prompt = "Liên kết peptide là liên kết nào giữa hai đơn vị α-amino acid?"
+options = ["$\\mathrm{{-}CO{-}NH{-}}$", "$\\mathrm{{-}CO{-}O{-}}$", "$\\mathrm{{-}S{-}S{-}}$", "$\\mathrm{{-}O{-}O{-}}$"]
+answer = 0
+time = 30
+pinned = true
+hint = "Nhóm COOH của phân tử này kết hợp với nhóm NH₂ của phân tử kia."
+guide = "$\\mathrm{{-}COOH}$ mất OH, $\\mathrm{{-}NH_2}$ mất H, tách ra nước và tạo $\\mathrm{{-}CO{-}NH{-}}$.\n$\\mathrm{{-}CO{-}O{-}}$ là liên kết ester, $\\mathrm{{-}S{-}S{-}}$ là cầu disulfide."
+example_image = "pep-ct.svg"
+example_alt = "Dipeptide Gly-Ala với liên kết CO–NH ở giữa"
+
+[[questions]]
+id = "cb-5"
+type = "multiple_choice"
+prompt = "Protein phản ứng với $Cu(OH)_2$ trong môi trường kiềm tạo sản phẩm có màu gì?"
+options = ["Đỏ gạch", "Vàng", "Nâu đỏ", "Tím"]
+answer = 3
+time = 30
+pinned = true
+hint = "Đây là phản ứng màu biuret."
+guide = "Phức của $\\mathrm{Cu^{2+}}$ với các liên kết peptide có màu tím đặc trưng.\nMàu vàng là phản ứng với $\\mathrm{HNO_3}$ đặc. Đỏ gạch là $\\mathrm{Cu_2O}$ khi thử aldehyde."
+example_image = "pro-mau.svg"
+example_alt = "Hai phản ứng màu của protein"
+
+[[questions]]
+id = "cb-6"
+type = "multiple_choice"
+prompt = "Các phân tử nhỏ phản ứng với nhau để tạo nên polymer được gọi là"
+options = ["oligopeptide", "hệ số polymer hoá", "mắt xích", "monomer"]
+answer = 3
+time = 30
+pinned = true
+hint = "Tiền tố \"mono\" nghĩa là một."
+guide = "Monomer là chất đầu, mắt xích là phần lặp lại nằm trong mạch polymer.\nVí dụ: ethylene là monomer, $\\mathrm{{-}CH_2{-}CH_2{-}}$ là mắt xích của PE."
+example_image = "po-khainiem.svg"
+example_alt = "Monomer, mắt xích và hệ số polymer hoá"
+
+[[questions]]
+id = "cb-7"
+type = "multiple_choice"
+prompt = "Điểm phân biệt phản ứng trùng ngưng với phản ứng trùng hợp là trùng ngưng"
+options = ["chỉ dùng một loại monomer", "chỉ xảy ra với monomer có liên kết đôi", "giải phóng các phân tử nhỏ như nước", "không tạo ra polymer"]
+answer = 2
+time = 30
+pinned = true
+hint = "Hãy nghĩ tới sản phẩm phụ khi tạo nylon-6,6."
+guide = "Trùng ngưng tạo polymer và tách ra phân tử nhỏ, thường là $\\mathrm{H_2O}$.\nTrùng hợp chỉ cộng các monomer lại, không tách gì."
+example_image = "po-phanung.svg"
+example_alt = "So sánh trùng hợp và trùng ngưng"
+
+[[questions]]
+id = "cb-8"
+type = "multiple_choice"
+prompt = "PVC là kí hiệu của polymer nào?"
+options = ["Poly(vinyl chloride)", "Poly(vinyl acetate)", "Polypropylene", "Polystyrene"]
+answer = 0
+time = 30
+pinned = true
+hint = "Chữ C cuối là tên một nhóm chứa halogen."
+guide = "P: poly, V: vinyl, C: chloride. Monomer là $\\mathrm{CH_2{=}CHCl}$.\nPoly(vinyl acetate) viết tắt là PVA hoặc PVAc."
+example_image = "po-nhua.svg"
+example_alt = "Bảng kí hiệu và monomer của các chất dẻo"
+
+[[questions]]
+id = "cb-9"
+type = "multiple_choice"
+prompt = "Trong pin Galvani, quá trình nào xảy ra ở anode?"
+options = ["Thuỷ phân", "Khử", "Trung hoà", "Oxi hoá"]
+answer = 3
+time = 30
+pinned = true
+hint = "Anode là nơi electron đi ra mạch ngoài."
+guide = "Kim loại ở anode nhường electron, tức là bị oxi hoá.\nQuá trình khử xảy ra ở cathode."
+example_image = "ec-cuc.svg"
+example_alt = "So sánh anode và cathode"
+
+[[questions]]
+id = "cb-10"
+type = "multiple_choice"
+prompt = "Cặp oxi hoá – khử của kim loại được viết theo thứ tự nào?"
+options = ["Anode / cathode", "Dạng oxi hoá / dạng khử", "Dạng khử / dạng oxi hoá", "Kim loại / ion kim loại"]
+answer = 1
+time = 30
+pinned = true
+hint = "Nhớ lại cách viết quen thuộc: $\\mathrm{Cu^{2+}/Cu}$."
+guide = "Ion kim loại là dạng oxi hoá, viết trước. Kim loại là dạng khử, viết sau."
+example_image = "ec-cap.svg"
+example_alt = "Cách viết cặp oxi hoá – khử"
+
+[[questions]]
+id = "tn-1"
+type = "multiple_choice"
+prompt = "Chất nào sau đây là amine bậc hai?"
+options = ["$\\mathrm{CH_3{-}NH{-}C_2H_5}$", "$\\mathrm{(CH_3)_3N}$", "$\\mathrm{(CH_3)_2CH{-}NH_2}$", "$\\mathrm{C_6H_5{-}NH_2}$"]
+answer = 0
+time = 40
+hint = "Tìm chất có đúng hai gốc hydrocarbon nối với N."
+guide = "N nối với $\\mathrm{CH_3}$ và $\\mathrm{C_2H_5}$ nên là bậc hai.\n$\\mathrm{(CH_3)_2CHNH_2}$ có nhánh ở carbon nhưng N chỉ nối một gốc, nên là bậc một."
+example_image = "am-bac.svg"
+example_alt = "Bậc của amine"
+
+[[questions]]
+id = "tn-2"
+type = "multiple_choice"
+prompt = "Ứng với công thức phân tử $\\mathrm{C_4H_{11}N}$ có bao nhiêu amine bậc một là đồng phân cấu tạo của nhau?"
+options = ["3", "4", "2", "8"]
+answer = 1
+time = 75
+hint = "Đếm số cách gắn một nhóm $\\mathrm{NH_2}$ vào các gốc butyl."
+guide = "Mạch thẳng: $\\mathrm{NH_2}$ ở C1 hoặc C2, được 2 chất.\nMạch nhánh: $\\mathrm{NH_2}$ ở $\\mathrm{CH_2}$ đầu mạch hoặc ở carbon giữa, được 2 chất. Tổng là 4.\n8 là số đồng phân amine của cả ba bậc."
+example_image = "am-dongphan.svg"
+example_alt = "Ví dụ đếm đồng phân amine của C3H9N"
+
+[[questions]]
+id = "tn-3"
+type = "multiple_choice"
+prompt = "Nhỏ từ từ dung dịch methylamine đến dư vào dung dịch $\\mathrm{CuSO_4}$. Hiện tượng quan sát được là"
+options = ["không có kết tủa, dung dịch mất màu", "có kết tủa nâu đỏ", "có kết tủa xanh nhạt, sau đó kết tủa tan tạo dung dịch xanh lam", "có kết tủa xanh nhạt và kết tủa không tan"]
+answer = 2
+time = 50
+hint = "Methylamine vừa có tính base, vừa tạo phức được như ammonia."
+guide = "Lúc đầu amine tạo môi trường base nên có kết tủa $\\mathrm{Cu(OH)_2}$ xanh nhạt.\nKhi dư, methylamine tạo phức tan với $\\mathrm{Cu^{2+}}$ nên kết tủa tan.\nKết tủa nâu đỏ là $\\mathrm{Fe(OH)_3}$, gặp khi dùng muối $\\mathrm{Fe^{3+}}$."
+example_image = "am-muoi.svg"
+example_alt = "Alkylamine tác dụng với dung dịch muối"
+
+[[questions]]
+id = "tn-4"
+type = "multiple_choice"
+prompt = "Đặt dung dịch chứa glycine, glutamic acid và lysine ở pH = 6 vào một điện trường. Phát biểu nào đúng?"
+options = ["Cả ba chất đều di chuyển về cực dương", "Glutamic acid di chuyển về cực dương, lysine di chuyển về cực âm", "Cả ba chất hầu như không di chuyển", "Glutamic acid di chuyển về cực âm, lysine di chuyển về cực dương"]
+answer = 1
+time = 75
+hint = "Xét điện tích tổng của mỗi chất ở pH = 6."
+guide = "Glu dư nhóm COOH nên ở pH 6 mang điện âm, đi về cực dương.\nLys dư nhóm $\\mathrm{NH_2}$ nên mang điện dương, đi về cực âm.\nGly ở dạng ion lưỡng cực nên hầu như đứng yên."
+example_image = "aa-dien.svg"
+example_alt = "Chiều di chuyển của amino acid trong điện trường"
+
+[[questions]]
+id = "tn-5"
+type = "multiple_choice"
+prompt = "Thuỷ phân hoàn toàn 1 mol tetrapeptide X thu được 2 mol Gly, 1 mol Ala và 1 mol Val. Thuỷ phân không hoàn toàn X thu được các dipeptide Gly-Ala, Ala-Val và Val-Gly. Trình tự của X là"
+options = ["Ala-Val-Gly-Gly", "Gly-Gly-Ala-Val", "Val-Gly-Ala-Gly", "Gly-Ala-Val-Gly"]
+answer = 3
+time = 90
+hint = "Chồng các đầu giống nhau của các dipeptide lên nhau."
+guide = "Gly-Ala và Ala-Val chung Ala: Gly-Ala-Val.\nGhép Val-Gly vào đuôi: Gly-Ala-Val-Gly, đủ 2 Gly, 1 Ala, 1 Val.\nMỗi đáp án còn lại đều thiếu ít nhất một trong ba dipeptide."
+example_image = "pep-ghep.svg"
+example_alt = "Cách ghép các mảnh peptide"
+
+[[questions]]
+id = "tn-6"
+type = "multiple_choice"
+prompt = "Số nguyên tử oxygen trong một phân tử tripeptide mạch hở Gly-Ala-Val là"
+options = ["6", "5", "3", "4"]
+answer = 3
+time = 60
+hint = "Mỗi lần tạo liên kết peptide mất một phân tử nước."
+guide = "Ba amino acid có 3 × 2 = 6 nguyên tử O.\nTạo 2 liên kết peptide mất 2 $\\mathrm{H_2O}$, còn 6 − 2 = 4."
+example_image = "pep-dem.svg"
+example_alt = "Bảng đếm nguyên tử và liên kết trong peptide"
+
+[[questions]]
+id = "tn-7"
+type = "multiple_choice"
+prompt = "Phát biểu nào sau đây về protein là **sai**?"
+options = ["Lòng trắng trứng tác dụng với $\\mathrm{HNO_3}$ đặc tạo sản phẩm màu vàng", "Fibroin trong tơ tằm là protein hình sợi, không tan trong nước", "Protein chỉ bị đông tụ khi đun nóng, không bị đông tụ bởi acid", "Thuỷ phân hoàn toàn protein đơn giản thu được các α-amino acid"]
+answer = 2
+time = 50
+hint = "Nghĩ tới việc vắt chanh vào sữa."
+guide = "Acid, base, alcohol và ion kim loại nặng cũng làm protein đông tụ.\nBa phát biểu còn lại đều đúng."
+example_image = "pro-dongtu.svg"
+example_alt = "Các nguyên nhân làm protein đông tụ"
+
+[[questions]]
+id = "tn-8"
+type = "multiple_choice"
+prompt = "Tên thay thế của valine, $\\mathrm{(CH_3)_2CH{-}CH(NH_2){-}COOH}$, là"
+options = ["2-amino-3-methylbutanoic acid", "2-amino-2-methylbutanoic acid", "2-aminopentanoic acid", "3-amino-2-methylbutanoic acid"]
+answer = 0
+time = 50
+hint = "Đánh số mạch chính từ carbon của nhóm COOH."
+guide = "C1 là COOH, C2 mang $\\mathrm{NH_2}$, C3 mang nhánh $\\mathrm{CH_3}$, mạch chính có 4 carbon.\nTên: 2-amino-3-methylbutanoic acid."
+example_image = "aa-bang.svg"
+example_alt = "Bảng năm amino acid hay gặp"
+
+[[questions]]
+id = "tn-9"
+type = "multiple_choice"
+prompt = "Polymer nào sau đây là polymer bán tổng hợp?"
+options = ["Nylon-6,6", "Fibroin của tơ tằm", "Cellulose acetate", "Polyethylene"]
+answer = 2
+time = 30
+hint = "Bán tổng hợp là lấy polymer có sẵn trong tự nhiên rồi biến đổi hoá học."
+guide = "Cellulose acetate được điều chế từ cellulose thiên nhiên.\nTơ tằm là thiên nhiên. Nylon-6,6 và PE là tổng hợp."
+example_image = "po-nguon.svg"
+example_alt = "Phân loại polymer theo nguồn gốc"
+
+[[questions]]
+id = "tn-10"
+type = "multiple_choice"
+prompt = "Cho các polymer: poly(methyl methacrylate), nylon-6,6, polyacrylonitrile, poly(ethylene terephthalate), polystyrene, poly(vinyl chloride). Số polymer được điều chế bằng phản ứng trùng hợp là"
+options = ["4", "5", "3", "2"]
+answer = 0
+time = 60
+hint = "Loại ra những polymer có nhóm amide hoặc ester nằm trong mạch chính."
+guide = "Trùng hợp: PMMA, polyacrylonitrile, PS, PVC. Monomer đều có C=C.\nNylon-6,6 và PET tạo thành bằng trùng ngưng, có tách nước.\nPMMA có nhóm ester nhưng ở mạch nhánh, nên vẫn là trùng hợp."
+example_image = "po-phanung.svg"
+example_alt = "So sánh trùng hợp và trùng ngưng"
+
+[[questions]]
+id = "tn-11"
+type = "multiple_choice"
+prompt = "Phản ứng nào sau đây làm **giảm** độ dài mạch polymer?"
+options = ["Cao su thiên nhiên cộng HCl", "Thuỷ phân nylon-6 trong dung dịch acid đun nóng", "Poly(vinyl acetate) tác dụng với dung dịch NaOH", "Lưu hoá cao su thiên nhiên"]
+answer = 1
+time = 45
+hint = "Tìm phản ứng làm đứt liên kết ở mạch chính."
+guide = "Nước làm đứt các liên kết $\\mathrm{{-}CO{-}NH{-}}$ trong mạch nylon-6.\nLưu hoá là tăng mạch. Hai phản ứng còn lại chỉ biến đổi nhóm bên hoặc liên kết đôi, giữ nguyên mạch."
+example_image = "po-mach.svg"
+example_alt = "Ba kiểu phản ứng của polymer"
+
+[[questions]]
+id = "tn-12"
+type = "multiple_choice"
+prompt = "Cao su buna-S được điều chế bằng phản ứng đồng trùng hợp buta-1,3-diene với"
+options = ["acrylonitrile", "styrene", "sulfur", "isoprene"]
+answer = 1
+time = 40
+hint = "Chữ S ở đây không phải kí hiệu nguyên tố."
+guide = "S trong buna-S là styrene, $\\mathrm{CH_2{=}CH{-}C_6H_5}$.\nSulfur dùng để lưu hoá cao su. Acrylonitrile tạo buna-N."
+example_image = "po-caosu.svg"
+example_alt = "Bảng các loại cao su"
+
+[[questions]]
+id = "tn-13"
+type = "multiple_choice"
+prompt = "Tấm \"kính\" trong suốt, nhẹ, khó vỡ dùng làm biển quảng cáo thường là poly(methyl methacrylate). Monomer của polymer này là"
+options = ["$\\mathrm{CH_3COO{-}CH{=}CH_2}$", "$\\mathrm{CH_2{=}CH{-}C_6H_5}$", "$\\mathrm{CH_2{=}C(CH_3){-}COOCH_3}$", "$\\mathrm{CH_2{=}CH{-}COOCH_3}$"]
+answer = 2
+time = 40
+hint = "\"Methacrylate\" khác \"acrylate\" ở một nhóm methyl gắn vào C=C."
+guide = "Methacrylic acid là $\\mathrm{CH_2{=}C(CH_3)COOH}$, ester methyl của nó là methyl methacrylate.\nĐáp án không có nhóm $\\mathrm{CH_3}$ ở C=C là methyl acrylate. $\\mathrm{CH_3COOCH{=}CH_2}$ là vinyl acetate."
+example_image = "po-nhua.svg"
+example_alt = "Bảng monomer của các chất dẻo"
+
+[[questions]]
+id = "tn-14"
+type = "multiple_choice"
+prompt = "Cho phản ứng tự xảy ra: $\\mathrm{Cu + 2Fe^{3+} \\rightarrow Cu^{2+} + 2Fe^{2+}}$. Kết luận nào đúng?"
+options = ["Ion $\\mathrm{Fe^{2+}}$ có tính khử mạnh hơn kim loại Cu", "Ion $\\mathrm{Cu^{2+}}$ có tính oxi hoá mạnh hơn ion $\\mathrm{Fe^{3+}}$", "Ion $\\mathrm{Fe^{3+}}$ có tính oxi hoá mạnh hơn ion $\\mathrm{Cu^{2+}}$", "Kim loại Cu khử được ion $\\mathrm{Fe^{2+}}$ thành Fe"]
+answer = 2
+time = 60
+hint = "Chất oxi hoá ban đầu mạnh hơn chất oxi hoá sinh ra."
+guide = "Chất oxi hoá ban đầu là $\\mathrm{Fe^{3+}}$, chất oxi hoá sinh ra là $\\mathrm{Cu^{2+}}$. Vậy $\\mathrm{Fe^{3+}}$ mạnh hơn.\nTương tự, Cu khử mạnh hơn $\\mathrm{Fe^{2+}}$. Phản ứng dừng ở $\\mathrm{Fe^{2+}}$, không tạo Fe."
+example_image = "ec-quytac.svg"
+example_alt = "Quy tắc chiều phản ứng oxi hoá – khử"
+
+[[questions]]
+id = "tn-15"
+type = "multiple_choice"
+prompt = "Cho thế điện cực chuẩn: $\\mathrm{Zn^{2+}/Zn}$ −0,762 V; $\\mathrm{Fe^{2+}/Fe}$ −0,44 V; $\\mathrm{Sn^{2+}/Sn}$ −0,137 V; $\\mathrm{Cu^{2+}/Cu}$ +0,340 V; $\\mathrm{Ag^+/Ag}$ +0,799 V. Ở điều kiện chuẩn, kim loại nào khử được $\\mathrm{Cu^{2+}}$ nhưng không khử được $\\mathrm{Fe^{2+}}$?"
+options = ["Zn", "Cu", "Sn", "Ag"]
+answer = 2
+time = 60
+hint = "Thế điện cực của kim loại cần tìm nằm giữa hai cặp đang xét."
+guide = "Khử được $\\mathrm{Cu^{2+}}$: E° nhỏ hơn +0,340 V. Không khử được $\\mathrm{Fe^{2+}}$: E° lớn hơn −0,44 V.\nChỉ Sn (−0,137 V) thoả mãn. Zn khử được cả $\\mathrm{Fe^{2+}}$, còn Ag không khử được $\\mathrm{Cu^{2+}}$.\nCu không khử được chính ion $\\mathrm{Cu^{2+}}$ của nó."
+example_image = "ec-thang.svg"
+example_alt = "Thang thế điện cực chuẩn"
+
+[[questions]]
+id = "tn-16"
+type = "multiple_choice"
+prompt = "Cho thế điện cực chuẩn: $\\mathrm{Zn^{2+}/Zn}$ −0,762 V; $\\mathrm{Fe^{2+}/Fe}$ −0,44 V; $\\mathrm{Cu^{2+}/Cu}$ +0,340 V; $\\mathrm{Ag^+/Ag}$ +0,799 V. Pin Galvani có suất điện động chuẩn 1,239 V được tạo từ hai cặp nào?"
+options = ["$\\mathrm{Fe^{2+}/Fe}$ và $\\mathrm{Ag^+/Ag}$", "$\\mathrm{Fe^{2+}/Fe}$ và $\\mathrm{Cu^{2+}/Cu}$", "$\\mathrm{Zn^{2+}/Zn}$ và $\\mathrm{Ag^+/Ag}$", "$\\mathrm{Zn^{2+}/Zn}$ và $\\mathrm{Cu^{2+}/Cu}$"]
+answer = 0
+time = 60
+hint = "Lấy thế lớn trừ thế nhỏ cho từng phương án."
+guide = "Fe–Ag: 0,799 − (−0,44) = 1,239 V.\nZn–Ag: 1,561 V; Zn–Cu: 1,102 V; Fe–Cu: 0,780 V."
+example_image = "ec-emf.svg"
+example_alt = "Cách tính suất điện động chuẩn"
+
+[[questions]]
+id = "tn-17"
+type = "multiple_choice"
+prompt = "Pin Galvani tạo từ hai cặp $\\mathrm{Sn^{2+}/Sn}$ (E° = −0,137 V) và $\\mathrm{Cu^{2+}/Cu}$ (E° = +0,340 V) đang hoạt động. Phát biểu nào đúng?"
+options = ["Electron chuyển từ thanh Cu sang thanh Sn qua cầu muối", "Nồng độ $\\mathrm{Sn^{2+}}$ giảm dần", "Thanh Cu là cực âm", "Electron chuyển từ thanh Sn sang thanh Cu qua dây dẫn"]
+answer = 3
+time = 50
+hint = "Kim loại có thế điện cực nhỏ hơn làm anode."
+guide = "Sn có E° nhỏ hơn nên là anode, cực âm, nhường electron ra dây dẫn.\nCầu muối chỉ cho ion đi qua. Sn tan ra nên nồng độ $\\mathrm{Sn^{2+}}$ tăng."
+example_image = "ec-pin.svg"
+example_alt = "Sơ đồ pin Zn–Cu"
+
+[[questions]]
+id = "tn-18"
+type = "multiple_choice"
+prompt = "Phát biểu nào về các nguồn điện là **sai**?"
+options = ["Pin lithium-ion sạc lại được nhiều lần", "Acquy chì chỉ dùng được một lần, không sạc lại được", "Pin nhiên liệu hydrogen – oxygen tạo ra sản phẩm là nước", "Pin mặt trời biến đổi năng lượng ánh sáng thành điện năng"]
+answer = 1
+time = 40
+hint = "Nghĩ tới bình điện của xe máy."
+guide = "Phản ứng trong acquy chì đảo chiều được khi nạp điện, nên sạc lại nhiều lần."
+example_image = "ec-nguon.svg"
+example_alt = "Bảng các nguồn điện"
+
+[[questions]]
+id = "ds-1"
+type = "passage"
+title = "Thí nghiệm với aniline"
+text = "Cho aniline vào ba ống nghiệm chứa nước rồi tiến hành:\n- Ống 1: nhúng mẩu giấy quỳ tím.\n- Ống 2: thêm dung dịch HCl đến dư, lắc đều.\n- Ống 3: thêm nước bromine."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Ở ống 1, quỳ tím chuyển sang màu xanh."
+answer = false
+time = 45
+hint = "So sánh tính base của aniline với ammonia."
+guide = "Vòng benzene hút electron của N nên aniline có tính base rất yếu, không đổi màu quỳ tím."
+example_image = "am-base.svg"
+example_alt = "So sánh tính base của các amine"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Ở ống 2, aniline tan dần do tạo thành phenylammonium chloride."
+answer = true
+time = 45
+hint = "Aniline yếu nhưng vẫn là một base."
+guide = "$\\mathrm{C_6H_5NH_2 + HCl \\rightarrow C_6H_5NH_3Cl}$, muối này tan tốt trong nước."
+example_image = "am-rua.svg"
+example_alt = "Aniline tan trong HCl và tách lại bởi NaOH"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Ở ống 3, kết tủa trắng là 2,4,6-tribromoaniline."
+answer = true
+time = 45
+hint = "Nhóm $\\mathrm{NH_2}$ làm vòng benzene dễ bị thế ở vị trí ortho và para."
+guide = "Ba nguyên tử Br thế vào vị trí 2, 4, 6, tạo $\\mathrm{C_6H_2Br_3NH_2}$ kết tủa trắng."
+example_image = "am-anilin.svg"
+example_alt = "Phản ứng của aniline"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Nếu ống 3 chứa 0,93 gam aniline và lượng bromine dư thì thu được tối đa 3,30 gam kết tủa. (Cho H = 1, C = 12, N = 14, Br = 80)"
+answer = true
+time = 60
+hint = "1 mol aniline tạo 1 mol kết tủa có M = 330."
+guide = "0,93 : 93 = 0,01 mol aniline. Khối lượng kết tủa: 0,01 × 330 = 3,30 gam."
+example_image = "am-anilin.svg"
+example_alt = "Phản ứng của aniline với bromine"
+
+[[questions]]
+id = "ds-2"
+type = "passage"
+title = "Tripeptide Glu-Ala-Gly"
+text = "Peptide X mạch hở có trình tự Glu-Ala-Gly. Glutamic acid có công thức $\\mathrm{HOOC{-}[CH_2]_2{-}CH(NH_2){-}COOH}$; trong X, nhóm COOH ở mạch nhánh của Glu còn tự do."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Phân tử X có 3 liên kết peptide."
+answer = false
+time = 45
+hint = "Nối 3 toa tàu cần mấy khớp nối?"
+guide = "n đơn vị amino acid có n − 1 liên kết peptide. X có 3 đơn vị nên có 2 liên kết."
+example_image = "pep-dem.svg"
+example_alt = "Bảng đếm liên kết peptide"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Đơn vị Glu nằm ở đầu N của mạch peptide."
+answer = true
+time = 45
+hint = "Quy ước viết đầu N ở phía bên nào?"
+guide = "Tên viết từ đầu N (còn $\\mathrm{NH_2}$ tự do) sang đầu C (còn COOH tự do), nên Glu là đầu N."
+example_image = "pep-ct.svg"
+example_alt = "Đầu N và đầu C của peptide"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "X tạo hợp chất màu tím với $\\mathrm{Cu(OH)_2}$ trong môi trường kiềm."
+answer = true
+time = 45
+hint = "Phản ứng này cần ít nhất hai liên kết peptide."
+guide = "X là tripeptide, có 2 liên kết peptide nên có phản ứng màu biuret."
+example_image = "pep-biuret.svg"
+example_alt = "Chất nào có phản ứng biuret"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "1 mol X phản ứng được tối đa với 3 mol NaOH khi đun nóng."
+answer = false
+time = 60
+hint = "Đừng quên nhóm COOH ở mạch nhánh của Glu."
+guide = "2 liên kết peptide cần 2 mol, 2 nhóm COOH tự do (của Glu và ở đầu C) cần 2 mol.\nTổng là 4 mol NaOH."
+example_image = "pep-naoh.svg"
+example_alt = "Cách đếm NaOH phản ứng với peptide"
+
+[[questions]]
+id = "ds-3"
+type = "passage"
+title = "Nylon-6,6 và PET"
+text = "Polymer X là nylon-6,6, điều chế từ hexamethylenediamine và adipic acid. Polymer Y là poly(ethylene terephthalate), điều chế từ terephthalic acid và ethylene glycol."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "X và Y đều được tạo thành bằng phản ứng trùng ngưng."
+answer = true
+time = 45
+hint = "Mỗi monomer có mấy nhóm chức?"
+guide = "Các monomer đều có hai nhóm chức và phản ứng tách nước, nên là trùng ngưng."
+example_image = "po-phanung.svg"
+example_alt = "So sánh trùng hợp và trùng ngưng"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "X thuộc loại polyamide, Y thuộc loại polyester."
+answer = true
+time = 45
+hint = "Xét nhóm nối các mắt xích với nhau."
+guide = "X có nhóm $\\mathrm{{-}CO{-}NH{-}}$ (amide), Y có nhóm $\\mathrm{{-}COO{-}}$ (ester) trong mạch chính."
+example_image = "po-to.svg"
+example_alt = "Bảng các loại tơ"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Sợi làm từ X và Y đều rất bền trong dung dịch kiềm đặc, nóng."
+answer = false
+time = 45
+hint = "Nhóm amide và ester có phản ứng với nước khi có kiềm không?"
+guide = "Cả hai nhóm đều bị thuỷ phân trong kiềm nóng nên mạch bị cắt, sợi nhanh hỏng."
+example_image = "po-amide.svg"
+example_alt = "Vì sao polyamide kém bền trong kiềm"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Mỗi mắt xích của X, $\\mathrm{{-}NH{-}[CH_2]_6{-}NH{-}CO{-}[CH_2]_4{-}CO{-}}$, có phân tử khối bằng 226. (Cho H = 1, C = 12, N = 14, O = 16)"
+answer = true
+time = 60
+hint = "Đếm số nguyên tử của từng nguyên tố trước."
+guide = "Mắt xích là $\\mathrm{C_{12}H_{22}N_2O_2}$: 144 + 22 + 28 + 32 = 226."
+example_image = "po-n.svg"
+example_alt = "Ví dụ tính theo mắt xích"
+
+[[questions]]
+id = "ds-4"
+type = "passage"
+title = "Pin Zn–Ag"
+text = "Một pin Galvani chuẩn gồm điện cực Zn nhúng trong dung dịch $\\mathrm{Zn(NO_3)_2}$ 1 M và điện cực Ag nhúng trong dung dịch $\\mathrm{AgNO_3}$ 1 M, nối bằng cầu muối chứa $\\mathrm{KNO_3}$. Biết E° của $\\mathrm{Zn^{2+}/Zn}$ là −0,762 V, của $\\mathrm{Ag^+/Ag}$ là +0,799 V."
+
+[[questions.questions]]
+id = "a"
+type = "true_false"
+prompt = "Khi pin hoạt động, điện cực Zn là cực âm và bị oxi hoá."
+answer = true
+time = 45
+hint = "Kim loại nào có thế điện cực nhỏ hơn?"
+guide = "Zn có E° nhỏ hơn nên là anode, cực âm: $\\mathrm{Zn \\rightarrow Zn^{2+} + 2e}$."
+example_image = "ec-cuc.svg"
+example_alt = "So sánh anode và cathode"
+
+[[questions.questions]]
+id = "b"
+type = "true_false"
+prompt = "Suất điện động chuẩn của pin là 0,037 V."
+answer = false
+time = 45
+hint = "Lấy thế cathode trừ thế anode, cẩn thận dấu âm."
+guide = "0,799 − (−0,762) = 1,561 V.\n0,037 V là kết quả sai do cộng 0,799 với −0,762."
+example_image = "ec-emf.svg"
+example_alt = "Cách tính suất điện động chuẩn"
+
+[[questions.questions]]
+id = "c"
+type = "true_false"
+prompt = "Khi điện cực Zn giảm 0,65 gam thì điện cực Ag tăng 1,08 gam. (Cho Zn = 65, Ag = 108)"
+answer = false
+time = 60
+hint = "Mỗi Zn nhường 2 electron, mỗi $\\mathrm{Ag^+}$ nhận 1 electron."
+guide = "0,65 : 65 = 0,01 mol Zn, nhường 0,02 mol electron.\nTạo 0,02 mol Ag, tức 2,16 gam."
+example_image = "ec-khoiluong.svg"
+example_alt = "Tính khối lượng điện cực theo số mol electron"
+
+[[questions.questions]]
+id = "d"
+type = "true_false"
+prompt = "Trong cầu muối, ion $\\mathrm{NO_3^-}$ di chuyển về phía cốc chứa điện cực Zn."
+answer = true
+time = 60
+hint = "Cốc nào đang dư điện tích dương?"
+guide = "Zn tan ra tạo thêm $\\mathrm{Zn^{2+}}$, nên anion $\\mathrm{NO_3^-}$ đi tới để trung hoà điện.\nCation $\\mathrm{K^+}$ đi về phía cốc chứa Ag."
+example_image = "ec-cuc.svg"
+example_alt = "Ion từ cầu muối đi về hai điện cực"
+
+[[questions]]
+id = "tl-1"
+type = "fill_blank"
+prompt = "Amine X có thành phần khối lượng: %C = 61,02%; %H = 15,25%; %N = 23,73%. Phổ khối lượng cho biết phân tử khối của X là 59. Có bao nhiêu công thức cấu tạo amine phù hợp với X? (Cho H = 1, C = 12, N = 14. Chỉ điền số.)"
+answers = [["4"]]
+time = 120
+hint = "Tìm công thức phân tử trước, rồi đếm theo từng bậc amine."
+guide = "Số C = 59 × 61,02% : 12 = 3; số H = 9; số N = 1. X là $\\mathrm{C_3H_9N}$.\nBậc một: 2 chất. Bậc hai: 1 chất. Bậc ba: 1 chất. Tổng là 4."
+example_image = "ct-lap.svg"
+example_alt = "Lập công thức từ % khối lượng và phổ MS"
+
+[[questions]]
+id = "tl-2"
+type = "fill_blank"
+prompt = "α-Amino acid Y có %C = 40,45%; %H = 7,87%; %N = 15,73% về khối lượng, còn lại là oxygen. Phổ khối lượng cho biết phân tử khối của Y là 89. Một phân tử Y có bao nhiêu nguyên tử hydrogen? (Cho H = 1, C = 12, N = 14, O = 16. Chỉ điền số.)"
+answers = [["7"]]
+time = 90
+hint = "Khối lượng hydrogen trong 1 mol Y bằng 89 nhân %H."
+guide = "89 × 7,87% : 1 = 7 nguyên tử H.\nKiểm tra: Y là $\\mathrm{C_3H_7NO_2}$, M = 36 + 7 + 14 + 32 = 89. Đó là alanine."
+example_image = "ct-lap.svg"
+example_alt = "Lập công thức từ % khối lượng và phổ MS"
+
+[[questions]]
+id = "tl-3"
+type = "fill_blank"
+prompt = "Biết E° của $\\mathrm{Pb^{2+}/Pb}$ là −0,126 V và của $\\mathrm{Ag^+/Ag}$ là +0,799 V. Suất điện động chuẩn của pin Pb–Ag bằng bao nhiêu vôn? (Viết đủ ba chữ số sau dấu phẩy.)"
+answers = [["0,925", "0.925"]]
+time = 60
+hint = "Cặp nào có thế lớn hơn thì làm cathode."
+guide = "Cathode: Ag. Anode: Pb.\nE° = 0,799 − (−0,126) = 0,925 V."
+example_image = "ec-emf.svg"
+example_alt = "Cách tính suất điện động chuẩn"
+
+[[questions]]
+id = "tl-4"
+type = "fill_blank"
+prompt = "Cho các loại tơ: nylon-6,6; tơ capron; tơ visco; tơ tằm; tơ nitron; tơ cellulose acetate. Có bao nhiêu tơ tổng hợp? (Chỉ điền số.)"
+answers = [["3"]]
+time = 60
+hint = "Loại tơ thiên nhiên và tơ chế biến từ cellulose."
+guide = "Tổng hợp: nylon-6,6, capron, nitron.\nVisco và cellulose acetate là bán tổng hợp, tơ tằm là thiên nhiên."
+example_image = "po-nguon.svg"
+example_alt = "Phân loại polymer theo nguồn gốc"
+
+[[questions]]
+id = "tl-5"
+type = "fill_blank"
+prompt = "PVC được sản xuất từ ethylene theo sơ đồ $\\mathrm{C_2H_4 \\rightarrow C_2H_3Cl \\rightarrow PVC}$ với hiệu suất chung của cả quá trình là 60%. Từ 2,8 tấn ethylene thu được bao nhiêu tấn PVC? (Cho H = 1, C = 12, Cl = 35,5. Viết đủ hai chữ số sau dấu phẩy.)"
+answers = [["3,75", "3.75"]]
+time = 120
+hint = "28 tấn ethylene theo lí thuyết tạo 62,5 tấn PVC."
+guide = "Lí thuyết: 2,8 × 62,5 : 28 = 6,25 tấn.\nThực tế: 6,25 × 0,6 = 3,75 tấn."
+example_image = "po-hieusuat.svg"
+example_alt = "Bài toán hiệu suất"
+
+[[questions]]
+id = "tl-6"
+type = "fill_blank"
+prompt = "Cho các phát biểu:\n(1) Ở điều kiện thường, methylamine là chất khí có mùi khai, tan nhiều trong nước.\n(2) Dung dịch lysine làm quỳ tím chuyển màu xanh.\n(3) Gly-Ala có phản ứng màu biuret.\n(4) Aniline có tính base mạnh hơn ammonia.\n(5) Ở điều kiện thường, amino acid là chất rắn kết tinh.\nViết liền số thứ tự các phát biểu đúng theo chiều tăng dần (ví dụ: 134)."
+answers = [["125"]]
+time = 90
+hint = "Kiểm tra số liên kết peptide ở (3) và ảnh hưởng của vòng benzene ở (4)."
+guide = "(1), (2), (5) đúng. Lysine có 2 nhóm $\\mathrm{NH_2}$, 1 nhóm COOH nên có tính base.\n(3) sai vì dipeptide chỉ có 1 liên kết peptide. (4) sai vì vòng benzene làm giảm tính base."
+example_image = "aa-bang.svg"
+example_alt = "Bảng amino acid và màu quỳ tím"

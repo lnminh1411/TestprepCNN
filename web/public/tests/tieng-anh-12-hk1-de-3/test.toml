@@ -1,0 +1,517 @@
+title = "Đề số 3"
+
+subject = "Tiếng Anh 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "40 câu trắc nghiệm: quảng cáo triển lãm, hướng dẫn, sắp xếp câu, điền mệnh đề, đọc hiểu."
+
+[[questions]]
+id = "qc-1"
+type = "passage"
+title = "Voices of our city: a new exhibition"
+text = "Step into the lives of the people (1) ______ built this city. The exhibition brings (2) ______ letters, photographs and recordings donated by over a hundred families.\n\n• Listen to street sellers, many of (3) ______ have worked on the same corner for decades.\n• (4) ______ your own story in our recording booth.\n• Enjoy a (5) ______ of dishes from every region at the café.\n\nAdmission is free, but visitors are advised (6) ______ online."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["whom", "who", "whose", "which"]
+answer = 1
+time = 40
+hint = "Từ cần điền thay cho \"people\" và đứng trước động từ \"built\"."
+guide = "Thay cho người, làm chủ ngữ của \"built\": **who**.\n\"whom\" làm tân ngữ, \"which\" chỉ vật, \"whose\" cần danh từ theo sau."
+example_image = "daiquanhe.svg"
+example_alt = "Bảng đại từ quan hệ"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["forward", "up", "together", "about"]
+answer = 2
+time = 50
+hint = "Thư, ảnh, băng ghi âm của hơn một trăm gia đình được làm gì trong một triển lãm?"
+guide = "**bring together** = tập hợp lại.\n\"bring about\" = gây ra, \"bring up\" = nuôi dạy, nêu ra, \"bring forward\" = dời lên sớm hơn."
+example_image = "pv2.svg"
+example_alt = "Bảng cụm động từ với bring, put, carry, fall"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["which", "who", "them", "whom"]
+answer = 3
+time = 50
+hint = "\"many of ___\" thay cho \"street sellers\" và phải nối hai mệnh đề."
+guide = "Sau giới từ \"of\", thay cho người: **many of whom**.\n\"many of them\" tạo hai câu nối bằng dấu phẩy. \"who\" không đứng sau giới từ. \"which\" chỉ vật."
+example_image = "splice.svg"
+example_alt = "Thẻ lỗi nối hai câu bằng dấu phẩy"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["To record", "Record", "Recorded", "Recording"]
+answer = 1
+time = 40
+hint = "So với các gạch đầu dòng khác: \"Listen...\", \"Enjoy...\"."
+guide = "Câu mệnh lệnh mở đầu bằng động từ nguyên thể: **Record**, song song với \"Listen\", \"Enjoy\".\nCác dạng khác không tạo thành câu hoàn chỉnh."
+example_image = "menhlenh.svg"
+example_alt = "Thẻ câu mệnh lệnh trong quảng cáo"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["vary", "variety", "variously", "various"]
+answer = 1
+time = 40
+hint = "\"a ___ of dishes\" cần từ loại nào?"
+guide = "Giữa \"a\" và \"of\" là danh từ: **a variety of** = nhiều loại.\n\"various\" là tính từ, \"vary\" là động từ, \"variously\" là trạng từ."
+example_image = "tuloai.svg"
+example_alt = "Bảng vị trí của danh từ, tính từ, trạng từ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["to book", "booking", "booked", "book"]
+answer = 0
+time = 40
+hint = "\"advise somebody ...\" ở dạng bị động."
+guide = "advise + O + to V, bị động: **are advised to book**.\n\"advise booking\" chỉ dùng khi không có tân ngữ chỉ người."
+example_image = "tgdt.svg"
+example_alt = "Thẻ động từ theo sau bởi V-ing hoặc to V"
+
+[[questions]]
+id = "qc-2"
+type = "passage"
+title = "Using AI tools wisely"
+text = "AI assistants can be a great help with homework, (1) ______ they are used with care.\n\n➤ Never copy an answer word for word. (2) ______, use it as a starting point for your own ideas.\n➤ Check every fact. A chatbot may sound (3) ______ even when it is wrong.\n➤ Do not give (4) ______ personal details such as your address.\n➤ Be open with your teacher about (5) ______ you used the tool.\n\nRemember: the aim is to sharpen your mind, not to let it go to (6) ______."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["provided that", "unless", "as though", "in case"]
+answer = 0
+time = 50
+hint = "AI chỉ có ích khi nào?"
+guide = "**provided that** = miễn là được dùng cẩn thận.\n\"unless\" ngược nghĩa. \"in case\" = phòng khi. \"as though\" = như thể."
+example_image = "dieukien.svg"
+example_alt = "Bảng liên từ điều kiện và nhượng bộ"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["Otherwise", "Moreover", "Instead", "Similarly"]
+answer = 2
+time = 50
+hint = "Câu trước nói đừng làm gì, câu sau nói nên làm gì."
+guide = "Không chép, **thay vào đó** dùng làm điểm khởi đầu: **Instead**.\n\"Moreover\" thêm ý cùng chiều, \"Similarly\" so sánh giống nhau, \"Otherwise\" = nếu không thì."
+example_image = "trangtunoi.svg"
+example_alt = "Bảng trạng từ nối hai câu"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["persuasive", "persuasively", "persuasion", "persuaded"]
+answer = 0
+time = 40
+hint = "Sau động từ \"sound\" (nghe có vẻ) dùng từ loại nào?"
+guide = "sound + tính từ: **sound persuasive** = nghe thuyết phục.\n\"persuasively\" là trạng từ, \"persuasion\" là danh từ. \"persuaded\" = đã bị thuyết phục, sai nghĩa."
+example_image = "ho1.svg"
+example_alt = "Bảng đuôi từ theo từ loại"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["over", "away", "in", "off"]
+answer = 1
+time = 40
+hint = "Cần nghĩa \"tiết lộ\"."
+guide = "**give away** details = để lộ thông tin.\n\"give in\" = nhượng bộ, \"give off\" = toả ra, \"give over\" không hợp nghĩa."
+example_image = "pv1.svg"
+example_alt = "Bảng cụm động từ với give, take, cut"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["how", "which", "what", "that"]
+answer = 0
+time = 50
+hint = "\"you used the tool\" đã đủ chủ ngữ và tân ngữ. Còn thiếu ý gì?"
+guide = "Mệnh đề đã đủ nên cần từ chỉ cách thức: **how you used the tool**.\n\"what\" và \"which\" cần giữ vai trò chủ ngữ hoặc tân ngữ. \"that\" không đứng sau giới từ \"about\"."
+example_image = "wh.svg"
+example_alt = "Thẻ từ để hỏi sau giới từ"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Gap (6)"
+options = ["rubbish", "waste", "litter", "loss"]
+answer = 1
+time = 40
+hint = "Thành ngữ \"go to ___\" = bị lãng phí."
+guide = "**go to waste** = bị bỏ phí.\n\"rubbish\", \"litter\" là rác, \"loss\" là mất mát, đều không đi với \"go to\" theo nghĩa này."
+example_image = "ketho.svg"
+example_alt = "Bảng cụm từ cố định"
+
+[[questions]]
+id = "sx-1"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Anna: Congratulations! When do you start?\nb. Minh: I've just been offered a position at a software company.\nc. Minh: Not until June. They want me to graduate first."
+options = ["b – a – c", "a – c – b", "b – c – a", "c – a – b"]
+answer = 0
+time = 60
+hint = "Lời chúc mừng phải đứng sau tin vui."
+guide = "b báo tin. a chúc mừng và hỏi \"When do you start?\".\nc trả lời thời gian: \"Not until June\"."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-2"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn hội thoại hợp lí.\na. Sam: I'd rather not. I still haven't got over the last one.\nb. Vy: Do you fancy watching a documentary tonight?\nc. Vy: You mean the one about plastic in the ocean?\nd. Sam: Yes, that one. I couldn't sleep for thinking about it.\ne. Vy: Then let's watch a comedy instead."
+options = ["c – a – b – d – e", "b – a – e – c – d", "b – d – c – a – e", "b – a – c – d – e"]
+answer = 3
+time = 90
+hint = "\"the one\" trong c thay cho \"the last one\" trong a."
+guide = "b mời. a từ chối vì \"the last one\". c hỏi lại bộ phim nào (\"the one about...\").\nd xác nhận \"Yes, that one\". e đề nghị xem phim khác."
+example_image = "sxht.svg"
+example_alt = "Các bước sắp xếp hội thoại"
+
+[[questions]]
+id = "sx-3"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một bức thư hợp lí.\nDear Editor,\na. In it, your reporter claims that young people no longer care about traditional festivals.\nb. I am writing in response to the article about local customs in last Sunday's edition.\nc. At my school alone, more than fifty students have joined a club that performs folk songs.\nd. My own experience suggests quite the opposite.\ne. I hope your paper will visit us and tell the other side of the story."
+options = ["b – c – a – d – e", "b – d – a – c – e", "d – b – a – c – e", "b – a – d – c – e"]
+answer = 3
+time = 100
+hint = "\"In it\": it là gì? \"quite the opposite\": trái với điều gì?"
+guide = "b nhắc đến bài báo. a: \"In it\" = trong bài báo đó, nêu nhận định.\nd phản đối nhận định, c là bằng chứng (câu lạc bộ 50 học sinh).\ne mời báo đến, kết thư."
+example_image = "sxthu.svg"
+example_alt = "Các bước sắp xếp thư"
+
+[[questions]]
+id = "sx-4"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. A single cotton shirt, for instance, takes a great deal of water to produce.\nb. The clothes we wear have a larger impact on the environment than many of us realise.\nc. Multiply that by the number of shirts sold each year, and the scale of the problem becomes clear.\nd. One simple response is to wear what we already own for longer.\ne. Doing so costs nothing and, unlike recycling, requires no factory at all."
+options = ["a – b – c – e – d", "b – c – a – d – e", "b – a – d – c – e", "b – a – c – d – e"]
+answer = 3
+time = 90
+hint = "\"Multiply that\": nhân lượng gì? \"Doing so\": làm việc gì?"
+guide = "b câu chủ đề. a ví dụ chiếc áo. c: \"that\" = lượng nước của một chiếc áo.\nd nêu giải pháp. e: \"Doing so\" = mặc đồ cũ lâu hơn."
+example_image = "quychieu.svg"
+example_alt = "Ví dụ từ quy chiếu giúp xếp câu"
+
+[[questions]]
+id = "sx-5"
+type = "multiple_choice"
+prompt = "Sắp xếp các câu thành một đoạn văn hợp lí.\na. When he was twelve, a doctor told him that he would never play sport again.\nb. He did not argue; he simply asked which exercises might help.\nc. My uncle was born with a weak heart and spent much of his childhood in hospital.\nd. For the next ten years, he did them every single morning, whatever the weather.\ne. Last spring, at the age of fifty, he completed his first marathon."
+options = ["c – a – d – b – e", "c – a – b – d – e", "a – c – b – e – d", "c – b – a – d – e"]
+answer = 1
+time = 90
+hint = "\"them\" trong d chỉ cái gì? Câu đó phải đứng ngay trước."
+guide = "c giới thiệu người chú. a: lời bác sĩ. b: phản ứng, có \"exercises\".\nd: \"them\" = exercises. e: kết quả nhiều năm sau."
+example_image = "sxdoan.svg"
+example_alt = "Các bước sắp xếp đoạn văn"
+
+[[questions]]
+id = "dk"
+type = "passage"
+title = "Carrying a culture abroad"
+text = "When people settle in a new country, they rarely leave their traditions behind. Festivals, (1) ______, are often the customs that survive the longest. Far from home, families may go to great lengths to find the right ingredients for a holiday meal, even (2) ______.\n\nOver time, however, these celebrations begin to change. (3) ______, children may mix the two languages in their songs or add a local dessert to the table. Some grandparents regret such changes, fearing (4) ______. Others take a more relaxed view. A tradition that cannot bend, they point out, is likely to break, (5) ______."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Gap (1)"
+options = ["that bring together food, music and memory", "they bring together food, music and memory", "bring together food, music and memory", "which bring together food, music and memory"]
+answer = 3
+time = 90
+hint = "Động từ chính là \"are\". Phần giữa hai dấu phẩy bổ nghĩa cho \"Festivals\"."
+guide = "Mệnh đề quan hệ không xác định: **which bring together...**\n\"that\" không đứng sau dấu phẩy. \"bring\", \"they bring\" tạo thêm động từ chính."
+example_image = "khongxd.svg"
+example_alt = "Thẻ mệnh đề quan hệ không xác định"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "Gap (2)"
+options = ["that it means driving for hours to a specialist shop", "if meaning to drive for hours to a specialist shop", "it means driving for hours to a specialist shop", "if it means driving for hours to a specialist shop"]
+answer = 3
+time = 60
+hint = "\"even\" ghép với từ nào để có nghĩa \"ngay cả khi\"?"
+guide = "**even if** + mệnh đề: ngay cả khi phải lái xe hàng giờ. mean + V-ing = có nghĩa là phải.\n\"even that\", \"even it means\" sai cấu trúc. \"meaning to drive\" = có ý định, thiếu chủ ngữ và sai nghĩa."
+example_image = "dkm.svg"
+example_alt = "Các bước điền mệnh đề vào chỗ trống"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "Gap (3)"
+options = ["To grow up between two cultures", "Grown up between two cultures", "Growing up between two cultures", "They grow up between two cultures"]
+answer = 2
+time = 60
+hint = "Chủ ngữ sau dấu phẩy là \"children\". Họ lớn lên hay được lớn lên?"
+guide = "Chủ động, cùng chủ ngữ \"children\": **Growing up...**\n\"grow up\" không có bị động nên \"Grown up\" sai. \"To grow up\" chỉ mục đích. \"They grow up\" tạo lỗi nối câu bằng dấu phẩy."
+example_image = "phantu.svg"
+example_alt = "Thẻ chủ ngữ của mệnh đề phân từ"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "Gap (4)"
+options = ["to something precious being lost", "what something precious is being lost", "that something precious is being lost", "of something precious is being lost"]
+answer = 2
+time = 60
+hint = "\"fear\" có thể đi với một mệnh đề đầy đủ. Từ nối nào dùng khi mệnh đề đã đủ thành phần?"
+guide = "fear **that** + mệnh đề đủ: \"something precious is being lost\".\n\"what\" cần đóng vai trò trong mệnh đề. \"of\", \"to\" không đi sau động từ \"fear\"."
+example_image = "whatcl.svg"
+example_alt = "Thẻ mệnh đề danh ngữ"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Gap (5)"
+options = ["whereas one that adapts may last for centuries", "whereas adapting may last for centuries", "one that adapts may last for centuries", "despite one that adapts may last for centuries"]
+answer = 0
+time = 70
+hint = "So sánh \"A tradition that cannot bend\" với loại truyền thống nào?"
+guide = "**whereas** + mệnh đề đối lập; \"one\" = a tradition, song song với \"A tradition that cannot bend\".\n\"adapting\" không thể \"last\". \"despite\" không đi với mệnh đề. Bỏ từ nối thì sai ngữ pháp."
+example_image = "tuongphan.svg"
+example_alt = "Thẻ ví dụ đối lập hai nhóm trong một câu"
+
+[[questions]]
+id = "doc-1"
+type = "passage"
+title = "Why we read other people's lives"
+text = "Walk into any bookshop and you will find a long shelf of biographies. Readers who would never open a history textbook will happily spend a week with the life of a singer, a scientist or a footballer. Part of the <u>appeal</u> is plain curiosity: we like to know what famous people eat for breakfast. But there is more to it than that.\n\nA good life story shows success from the inside. Seen from a distance, a great career looks like a straight road. Close up, <u>it</u> turns out to be full of wrong turnings, rejected letters and lucky meetings. For a reader who has just failed an exam, this can be more <u>consoling</u> than any amount of advice.\n\nYet biographies should be read with care. Writers choose what to include, and a neat story is easier to sell than a messy one. A quarrel may be left out to protect the family; a chance remark may be turned into a turning point. **The further back the childhood scene, the less likely it is that anyone really remembers it.** Autobiographies are no safer, for memory is a generous editor that tends to cut our worst moments.\n\nThere is also the danger of drawing the wrong lesson. We read about those who dropped out of college and became rich, not about the far larger number who dropped out and did not. What we can take from such books, then, is not a recipe but company: the sense that other people, too, have been lost, and have gone on walking."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "What does paragraph 1 suggest about readers of biographies?"
+options = ["They read biographies only to learn about famous people's daily habits.", "Most of them are mainly interested in scientists.", "They usually finish a biography in a single day.", "Some of them would not normally choose to read history textbooks."]
+answer = 3
+time = 180
+hint = "Tìm câu có \"history textbook\"."
+guide = "\"Readers who would **never open a history textbook** will happily spend a week with the life of...\".\n\"a week\" loại \"a single day\". \"there is more to it than that\" loại \"only\"."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "The word \"appeal\" in paragraph 1 is CLOSEST in meaning to ______."
+options = ["difficulty", "price", "attraction", "request"]
+answer = 2
+time = 45
+hint = "Đoạn văn đang giải thích vì sao người ta thích đọc tiểu sử."
+guide = "\"Part of the appeal is plain curiosity\": **sức hút** của sách.\n\"request\" là một nghĩa khác của \"appeal\" (lời kêu gọi), không hợp ngữ cảnh."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"it\" in paragraph 2 refers to ______."
+options = ["a straight road", "a good life story", "a great career", "a distance"]
+answer = 2
+time = 45
+hint = "Nhìn từ xa và nhìn gần: đang nhìn cùng một thứ gì?"
+guide = "\"Seen from a distance, **a great career** looks like a straight road. Close up, it turns out...\": cùng một sự nghiệp.\n\"a straight road\" chỉ là hình ảnh so sánh."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The word \"consoling\" in paragraph 2 is OPPOSITE in meaning to ______."
+options = ["informative", "comforting", "surprising", "upsetting"]
+answer = 3
+time = 45
+hint = "Người vừa trượt kì thi thấy thế nào khi biết người nổi tiếng cũng từng thất bại?"
+guide = "\"consoling\" = an ủi. Trái nghĩa: **upsetting** (làm buồn lòng).\n\"comforting\" là đồng nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned in paragraph 3 as a reason to read biographies with care?"
+options = ["People tend to forget their own worst moments.", "Small remarks may be made to seem important.", "Writers may leave out family arguments.", "Publishers may add false photographs."]
+answer = 3
+time = 60
+hint = "Dò các ý: quarrel, chance remark, memory."
+guide = "\"A quarrel may be left out\", \"a chance remark may be turned into a turning point\", \"memory... tends to cut our worst moments\" đều có.\nẢnh giả không được nhắc đến."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 3?"
+options = ["Nobody can remember anything that happened in childhood.", "The older people get, the less they enjoy describing their childhood.", "Scenes from early childhood are the ones least likely to rest on genuine memory.", "Childhood scenes are usually the most carefully researched parts of a biography."]
+answer = 2
+time = 75
+hint = "Cấu trúc \"The more..., the less...\": hai đại lượng nào thay đổi cùng nhau?"
+guide = "Cảnh càng xa về trước, càng ít khả năng có người **thật sự nhớ**.\n\"Nobody... anything\" quá mạnh. Hai câu còn lại đổi sang ý khác."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "Why does the author mention people who dropped out of college?"
+options = ["to prove that education has little effect on income", "to explain how most rich people began their careers", "to encourage readers to leave college early", "to show that success stories give an incomplete picture"]
+answer = 3
+time = 75
+hint = "Câu đứng trước nói về \"the wrong lesson\". Nhóm nào đông hơn mà ta không được đọc?"
+guide = "\"not about the **far larger number** who dropped out and did not\": sách chỉ kể người thành công nên thiếu một nửa sự thật.\nTác giả cảnh báo, không khuyến khích bỏ học."
+example_image = "rvidu.svg"
+example_alt = "Thẻ vì sao tác giả đưa ví dụ"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "According to the author, what can readers best gain from biographies?"
+options = ["the feeling that they are not alone in their difficulties", "an accurate record of past events", "a reliable method for becoming successful", "practical advice on passing exams"]
+answer = 0
+time = 75
+hint = "Câu cuối: \"not a recipe but company\"."
+guide = "\"**company**: the sense that other people, too, have been lost, and have gone on walking\".\n\"not a recipe\" loại phương pháp thành công. Đoạn 3 nghi ngờ độ chính xác."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
+
+[[questions]]
+id = "doc-2"
+type = "passage"
+title = "A fluent stranger"
+text = "Machine translation used to be a source of jokes. Early systems replaced words one by one and produced sentences that were grammatical in no known language. [I] Modern programs work differently. Having been trained on enormous collections of translated texts, they predict which sequence of words is most likely to match the original, and the results are often <u>impressive</u>. A tourist can now point a phone at a menu and read it in seconds.\n\nFor everyday purposes, this is a remarkable gain. It lets a small shop answer customers abroad and helps a newly arrived family fill in a form. [II] Few people would wish to give it up. Yet the very smoothness of the output creates a new risk. A clumsy translation warns the reader to be careful; a fluent one does not. When the program misreads a sentence, <u>it</u> does so with complete confidence, and a reader who does not know the original language has no way of telling.\n\nSome kinds of writing are especially hard to handle. Jokes, poems and advertisements depend on sound, rhythm and shared memories as much as on meaning. [III] Politeness is another trap: in Vietnamese, for example, the words for \"I\" and \"you\" change with the age and relationship of the speakers, information that an English sentence simply does not contain. The machine has to guess, and a wrong guess may <u>offend</u>.\n\nWhat does this mean for translators? Routine work is certainly shrinking, and many professionals now spend their days correcting drafts produced by software. [IV] Some find this dull; others say that it frees them for projects that call for real judgement. **Rarely has the gap between adequate and excellent translation mattered so much.** Where a mistake could cost a life, a court case or a reputation, somebody must still take responsibility for every word, and that somebody cannot be a machine."
+
+[[questions.questions]]
+id = "1"
+type = "multiple_choice"
+prompt = "Where in the passage does the following sentence best fit?\n\"A pun that delights readers in one language may mean nothing at all in another.\""
+options = ["[I]", "[II]", "[III]", "[IV]"]
+answer = 2
+time = 210
+hint = "\"pun\" = trò chơi chữ. Đoạn nào nói về chuyện cười và âm thanh?"
+guide = "Câu trước [III]: \"**Jokes**, poems and advertisements depend on **sound**...\". Chơi chữ là ví dụ trực tiếp.\nCâu sau mở ý khác: \"Politeness is **another** trap\". Các vị trí khác không nói về chơi chữ."
+example_image = "rins.svg"
+example_alt = "Thẻ chèn câu vào đoạn"
+
+[[questions.questions]]
+id = "2"
+type = "multiple_choice"
+prompt = "According to paragraph 1, how do modern translation programs differ from early ones?"
+options = ["They ask users to check every sentence.", "They rely on patterns learnt from large quantities of text.", "They replace each word separately.", "They have memorised the grammar rules of every language."]
+answer = 1
+time = 60
+hint = "Đọc phần sau \"Having been trained on...\"."
+guide = "\"trained on **enormous collections of translated texts**, they predict which sequence of words is most likely\".\nThay từng từ là cách của hệ thống cũ. Hai ý còn lại không có trong bài."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "3"
+type = "multiple_choice"
+prompt = "The word \"impressive\" in paragraph 1 is OPPOSITE in meaning to ______."
+options = ["expensive", "remarkable", "disappointing", "predictable"]
+answer = 2
+time = 45
+hint = "So với \"a source of jokes\" thời trước, kết quả nay tốt hay tệ?"
+guide = "\"impressive\" = ấn tượng, rất tốt. Trái nghĩa: **disappointing**.\n\"remarkable\" là đồng nghĩa, là bẫy."
+example_image = "rant.svg"
+example_alt = "Thẻ câu hỏi trái nghĩa"
+
+[[questions.questions]]
+id = "4"
+type = "multiple_choice"
+prompt = "The word \"it\" in paragraph 2 refers to ______."
+options = ["the reader", "the original language", "the sentence", "the program"]
+answer = 3
+time = 45
+hint = "Ai hoặc cái gì \"misreads a sentence\"?"
+guide = "\"When **the program** misreads a sentence, it does so with complete confidence\": cùng chủ ngữ.\n\"does so\" = misreads a sentence, nên không thể là câu văn hay người đọc."
+example_image = "rref.svg"
+example_alt = "Thẻ câu hỏi quy chiếu"
+
+[[questions.questions]]
+id = "5"
+type = "multiple_choice"
+prompt = "Why can a fluent translation be risky, according to paragraph 2?"
+options = ["It takes readers longer to understand.", "It gives readers no sign that something may be wrong.", "It always contains more mistakes than a clumsy one.", "It discourages people from travelling abroad."]
+answer = 1
+time = 75
+hint = "So sánh hai loại bản dịch: loại nào cảnh báo người đọc?"
+guide = "\"A clumsy translation **warns** the reader to be careful; a fluent one **does not**.\"\nBài không nói bản trôi chảy có nhiều lỗi hơn."
+example_image = "rdet.svg"
+example_alt = "Thẻ câu hỏi chi tiết"
+
+[[questions.questions]]
+id = "6"
+type = "multiple_choice"
+prompt = "Which of the following is NOT mentioned as a benefit of machine translation?"
+options = ["It helps travellers read menus.", "It makes foreign poetry easier to enjoy.", "It allows small businesses to reply to foreign customers.", "It helps newcomers complete paperwork."]
+answer = 1
+time = 60
+hint = "Dò: menu, shop, form. Thơ được nhắc ở đoạn nào, theo hướng nào?"
+guide = "Menu ở đoạn 1, cửa hàng và đơn từ ở đoạn 2.\nThơ ở đoạn 3 thuộc loại \"especially **hard** to handle\", không phải lợi ích."
+example_image = "rnot.svg"
+example_alt = "Các bước làm câu hỏi NOT mentioned"
+
+[[questions.questions]]
+id = "7"
+type = "multiple_choice"
+prompt = "The word \"offend\" in paragraph 3 is CLOSEST in meaning to ______."
+options = ["attack", "punish", "upset", "confuse"]
+answer = 2
+time = 45
+hint = "Xưng hô sai vai vế khiến người nghe cảm thấy thế nào?"
+guide = "Đoán sai cách xưng hô làm người nghe **phật ý**: upset.\n\"confuse\" chỉ là gây khó hiểu. \"attack\", \"punish\" quá mạnh."
+example_image = "rsyn.svg"
+example_alt = "Thẻ đoán nghĩa từ trong ngữ cảnh"
+
+[[questions.questions]]
+id = "8"
+type = "multiple_choice"
+prompt = "Which paragraph discusses changes in the work of professionals?"
+options = ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"]
+answer = 3
+time = 60
+hint = "Đoạn nào mở đầu bằng câu hỏi về người dịch?"
+guide = "Đoạn 4: \"What does this mean for **translators**?\", \"many **professionals** now spend their days correcting drafts\"."
+example_image = "rpar.svg"
+example_alt = "Bảng các bước tìm đoạn văn"
+
+[[questions.questions]]
+id = "9"
+type = "multiple_choice"
+prompt = "Which of the following best paraphrases the bold sentence in paragraph 4?"
+options = ["There is hardly any difference today between acceptable and outstanding translation.", "Readers seldom care whether a translation is acceptable or outstanding.", "The difference between acceptable and outstanding translation is now unusually important.", "Outstanding translation has rarely been harder to find than it is now."]
+answer = 2
+time = 80
+hint = "\"Rarely has...\" là đảo ngữ: hiếm khi nào trước đây điều này lại quan trọng như vậy."
+guide = "\"Rarely has the gap mattered so much\" = khoảng cách này **giờ quan trọng hơn hầu hết mọi lúc**.\nCâu về \"hardly any difference\" và \"seldom care\" hiểu sai \"Rarely\"."
+example_image = "rpara.svg"
+example_alt = "Thẻ câu diễn đạt lại"
+
+[[questions.questions]]
+id = "10"
+type = "multiple_choice"
+prompt = "What can be inferred from the passage?"
+options = ["People will still be needed where translation errors have serious consequences.", "Machine translation is more accurate than human translation.", "Professional translators will soon disappear.", "Vietnamese is the most difficult language for machines to translate."]
+answer = 0
+time = 80
+hint = "Đọc câu cuối bài: \"a life, a court case or a reputation\"."
+guide = "\"somebody must still take responsibility for every word, and that somebody **cannot be a machine**\".\nTiếng Việt chỉ là một ví dụ, không phải \"most difficult\". \"soon disappear\" trái với câu cuối."
+example_image = "rinf.svg"
+example_alt = "Thẻ câu hỏi suy luận"
