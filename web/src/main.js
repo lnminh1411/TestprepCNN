@@ -34,6 +34,7 @@ async function route() {
   await gone;
   if (mine !== turn) return done?.();
   cleanup = done;
+  document.title = root.dataset.title ?? 'Ôn thi CNN'; // only here: a slower page that was left must not set it
   app.replaceChildren(root);
   scrollTo(0, 0);
 }

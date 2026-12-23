@@ -5,6 +5,6 @@ import { result } from './result.js';
 
 export async function openTest(root, slug, screen) {
   const { default: test } = await loaders[slug]();
-  document.title = `${test.title} | Ôn thi CNN`;
+  root.dataset.title = `${test.subject ? `${test.subject}, ` : ''}${test.title} | Ôn thi CNN`;
   return ({ play, result }[screen] ?? start)(root, test);
 }

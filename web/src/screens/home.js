@@ -22,7 +22,6 @@ const soonCard = (title) => h('div', { class: `${card} border-dashed text-text-2
 const group = (title, cards) => cards.length > 0 && h('section', null, title && h('h3 mb-2', null, title), h('div grid gap-3 sm:grid-cols-2 lg:grid-cols-3', null, cards));
 
 export function home(root) {
-  document.title = 'Ôn thi CNN';
   root.append(
     header(),
     h('main mx-auto w-full max-w-5xl px-4 py-6 sm:px-6', null,
