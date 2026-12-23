@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "echo no build",
+  "outputDirectory": "api-static",
+  "regions": ["sin1"],
+  "functions": {
+    "api/*.js": { "includeFiles": "web/public/tests/**/*.toml", "maxDuration": 10 }
+  }
+}

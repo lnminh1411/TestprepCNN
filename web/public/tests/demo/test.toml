@@ -1,0 +1,280 @@
+title = "Đề thử: đủ 29 dạng câu hỏi"
+section = "Cuối Học Kỳ 1"
+description = "Làm quen với mọi dạng câu trước khi vào đề thật."
+
+[[questions]]
+id = "mo-dau"
+type = "slide"
+layout = "list"
+title = "Đề này có gì?"
+items = ["Đủ mọi dạng câu bạn sẽ gặp", "Toán, Lý, Hóa, Sinh, Sử, Văn, Anh, mỗi môn một ít", "Sai thì đọc giải thích, cuối bài làm lại câu sai"]
+
+[[questions]]
+id = "trac-nghiem"
+type = "multiple_choice"
+prompt = "Đạo hàm của hàm số $y = x^3$ là"
+options = ["$3x^2$", "$x^2$", "$3x$", "$\\dfrac{x^4}{4}$"]
+answer = 0
+explanation = "Dùng $(x^n)' = nx^{n-1}$ với $n = 3$."
+
+[[questions]]
+id = "nhieu-dap-an"
+type = "multi_select"
+prompt = "Những chất nào là axit mạnh? Chọn tất cả đáp án đúng."
+options = ["$HCl$", "$CH_3COOH$", "$HNO_3$", "$H_2CO_3$"]
+answer = [0, 2]
+explanation = "$HCl$ và $HNO_3$ phân li hoàn toàn trong nước. $CH_3COOH$ và $H_2CO_3$ là axit yếu."
+
+[[questions]]
+id = "dung-sai"
+type = "true_false"
+prompt = "Hàm số $y = \\cos x$ là hàm số chẵn."
+answer = true
+explanation = "$\\cos(-x) = \\cos x$ với mọi $x$, nên hàm số chẵn."
+
+[[questions]]
+id = "nghe"
+type = "quiz_audio"
+prompt = "Listen. What time does the library close on Fridays?"
+audio = "thu-vien.mp3"
+options = ["8:30", "4:15", "4:50", "8:15"]
+answer = 1
+time = 45
+explanation = "\"On Fridays it closes early, at four fifteen.\" 8:30 là giờ mở cửa."
+
+[[questions]]
+id = "dien-tu"
+type = "fill_blank"
+prompt = "Điền vào chỗ trống."
+text = "Chiến dịch Điện Biên Phủ kết thúc thắng lợi năm ___, do Đại tướng ___ chỉ huy."
+answers = ["1954", ["Võ Nguyên Giáp", "Giáp"]]
+explanation = "Chiến dịch kết thúc ngày 7/5/1954. Tổng chỉ huy là Đại tướng Võ Nguyên Giáp."
+
+[[questions]]
+id = "chon-tu"
+type = "dropdown"
+prompt = "Hoàn thành nhận xét về parabol $y = x^2 - 4x + 3$."
+text = "Bề lõm của parabol hướng ___ và trục đối xứng là đường thẳng ___."
+blanks = [
+  { options = ["lên trên", "xuống dưới"], answer = 0 },
+  { options = ["x = 2", "x = -2", "x = 4"], answer = 0 },
+]
+explanation = "$a = 1 > 0$ nên bề lõm hướng lên. Trục đối xứng: $x = -\\dfrac{b}{2a} = 2$."
+
+[[questions]]
+id = "chu-nong"
+type = "hot_text"
+prompt = "Chọn các từ láy trong hai câu thơ."
+text = "[[Lom khom]] dưới [[núi]], tiều vài [[chú]]\n[[Lác đác]] bên [[sông]], chợ mấy nhà."
+answer = [0, 3]
+explanation = "\"Lom khom\" và \"lác đác\" là từ láy. Trích *Qua Đèo Ngang*, Bà Huyện Thanh Quan."
+
+[[questions]]
+id = "sap-xep"
+type = "reorder"
+prompt = "Sắp xếp các sự kiện từ sớm đến muộn."
+items = ["Cách mạng tháng Tám thành công", "Chiến thắng Điện Biên Phủ", "Hiệp định Paris được ký kết", "Giải phóng miền Nam, thống nhất đất nước"]
+explanation = "Lần lượt là 1945, 1954, 1973 và 1975."
+
+[[questions]]
+id = "ghep-cap"
+type = "match"
+prompt = "Ghép mỗi chất với loại hợp chất của nó."
+pairs = [
+  { left = "$CH_4$", right = "Alkane" },
+  { left = "$C_2H_4$", right = "Alkene" },
+  { left = "$C_2H_2$", right = "Alkyne" },
+  { left = "$C_2H_5OH$", right = "Alcohol" },
+]
+explanation = "Methane chỉ có liên kết đơn, ethylene có một liên kết đôi, acetylene có một liên kết ba, ethanol có nhóm $-OH$."
+
+[[questions]]
+id = "phan-loai"
+type = "categorize"
+prompt = "Xếp các sinh vật vào đúng nhóm."
+categories = ["Nhân sơ", "Nhân thực"]
+items = [
+  { text = "Vi khuẩn *E. coli*", category = 0 },
+  { text = "Nấm men", category = 1 },
+  { text = "Vi khuẩn lam", category = 0 },
+  { text = "Cây lúa", category = 1 },
+]
+explanation = "Vi khuẩn chưa có màng nhân nên là sinh vật nhân sơ. Nấm men và cây lúa có nhân hoàn chỉnh."
+
+[[questions]]
+id = "keo-tha"
+type = "drag_drop"
+prompt = "Kéo từ thích hợp vào chỗ trống."
+text = "Theo định luật II Newton, gia tốc của vật tỉ lệ ___ với lực tác dụng và tỉ lệ ___ với khối lượng."
+answers = ["thuận", "nghịch"]
+distractors = ["bậc hai"]
+explanation = "$a = \\dfrac{F}{m}$: lực tăng thì gia tốc tăng, khối lượng tăng thì gia tốc giảm."
+
+[[questions]]
+id = "gan-nhan"
+type = "labeling"
+prompt = "Gắn tên các bộ phận của tế bào thực vật."
+image = "te-bao.svg"
+labels = [
+  { text = "Nhân", x = 23.8, y = 36 },
+  { text = "Không bào", x = 60, y = 48 },
+  { text = "Lục lạp", x = 22.5, y = 72 },
+  { text = "Thành tế bào", x = 92.5, y = 50 },
+]
+distractors = ["Trung thể"]
+explanation = "Tế bào thực vật có thành tế bào, lục lạp và không bào trung tâm lớn. Trung thể có ở tế bào động vật."
+
+[[questions]]
+id = "cham-hinh"
+type = "hotspot"
+prompt = "Chạm vào bào quan thực hiện quang hợp."
+image = "te-bao.svg"
+areas = [
+  { shape = "rect", x = 14, y = 65, w = 17, h = 14 },
+  { shape = "rect", x = 73.5, y = 75, w = 13, h = 10 },
+  { shape = "rect", x = 43.5, y = 13, w = 13, h = 9 },
+]
+explanation = "Quang hợp diễn ra ở lục lạp, các hạt màu xanh đậm trong hình."
+
+[[questions]]
+id = "thanh-truot"
+type = "slider"
+prompt = "Khí oxygen chiếm khoảng bao nhiêu phần trăm thể tích không khí?"
+min = 0
+max = 100
+answer = 21
+tolerance = 1
+unit = "%"
+explanation = "Không khí khô có khoảng 78% nitrogen, 21% oxygen, còn lại là argon, $CO_2$ và các khí khác."
+
+[[questions]]
+id = "do-thi"
+type = "graphing"
+prompt = "Vẽ đồ thị hàm số $y = x^2 - 4x + 3$. Đặt đỉnh trước, rồi một điểm nữa."
+mode = "parabola"
+x_range = [-2, 6]
+y_range = [-3, 5]
+answer = { vertex = [2, -1], point = [0, 3] }
+time = 60
+explanation = "Đỉnh có $x = -\\dfrac{b}{2a} = 2$, $y = -1$. Đồ thị cắt trục tung tại $(0; 3)$."
+
+[[questions]]
+id = "bieu-thuc"
+type = "math_response"
+prompt = "Tính đạo hàm của $y = x^3 - 3x^2 + 2$."
+answer = "3x^2 - 6x"
+time = 60
+explanation = "$y' = 3x^2 - 6x$. Viết $3x(x - 2)$ cũng được tính đúng."
+
+[[questions]]
+id = "doan-doc"
+type = "passage"
+title = "The Red River Delta"
+text = "The Red River Delta lies in northern Vietnam. Its flat, fertile land was built up over thousands of years by soil that the river carried down from the mountains.\n\nRice is the main crop. To protect their fields from floods, farmers have built and repaired dykes along the river for centuries."
+
+[[questions.questions]]
+id = "y-chinh"
+type = "multiple_choice"
+prompt = "What made the land of the delta?"
+options = ["Soil carried by the river", "Volcanic ash", "Sand from the sea", "Farmers moving rocks"]
+answer = 0
+time = 60
+explanation = "\"...built up over thousands of years by soil that the river carried down from the mountains.\""
+
+[[questions.questions]]
+id = "de"
+type = "multiple_choice"
+prompt = "Why did farmers build dykes?"
+options = ["To stop floods", "To catch fish", "To mark borders", "To grow fruit"]
+answer = 0
+explanation = "\"To protect their fields from floods, farmers have built and repaired dykes...\""
+
+[[questions]]
+id = "video"
+type = "interactive_video"
+video = "roi-tu-do.mp4"
+
+[[questions.questions]]
+id = "giay-1"
+at = 5.8
+type = "multiple_choice"
+prompt = "Sau 1 giây, viên bi rơi được bao nhiêu mét?"
+options = ["5 m", "10 m", "1 m", "20 m"]
+answer = 0
+explanation = "$h = \\dfrac{1}{2}gt^2 = \\dfrac{1}{2} \\cdot 10 \\cdot 1^2 = 5$ m."
+
+[[questions.questions]]
+id = "giay-2"
+at = 11.5
+type = "fill_blank"
+prompt = "Riêng trong giây thứ hai, viên bi rơi thêm bao nhiêu mét? (chỉ điền số)"
+answers = ["15"]
+explanation = "Sau 2 giây rơi được 20 m, trừ 5 m của giây đầu còn 15 m."
+
+[[questions]]
+id = "slide-giua"
+type = "slide"
+layout = "big_number"
+number = "29"
+title = "Sắp xong rồi"
+caption = "Phần còn lại không tính điểm: khảo sát và tự luận."
+
+[[questions]]
+id = "khao-sat"
+type = "poll"
+prompt = "Môn nào làm bạn lo nhất kỳ này?"
+options = ["Toán", "Vật lý", "Hóa học", "Ngữ văn"]
+
+[[questions]]
+id = "thang-do"
+type = "scale"
+prompt = "Bạn thấy mình sẵn sàng cho cuối kỳ đến mức nào?"
+min = 1
+max = 5
+min_label = "Chưa học gì"
+max_label = "Sẵn sàng"
+
+[[questions]]
+id = "nps"
+type = "nps"
+prompt = "Bạn có muốn giới thiệu trang này cho bạn cùng lớp không?"
+
+[[questions]]
+id = "dam-may"
+type = "word_cloud"
+prompt = "Một từ tả mùa thi của bạn?"
+
+[[questions]]
+id = "y-tuong"
+type = "brainstorm"
+prompt = "Mẹo ôn thi hay nhất của bạn là gì?"
+
+[[questions]]
+id = "tha-ghim"
+type = "drop_pin"
+prompt = "Bạn hay học ở đâu nhất? Thả ghim vào hình."
+image = "goc-hoc.svg"
+
+[[questions]]
+id = "tu-luan"
+type = "open_ended"
+prompt = "Vì sao Cách mạng tháng Tám năm 1945 giành thắng lợi nhanh chóng?"
+sample_answer = "Phát xít Nhật đầu hàng Đồng minh, quân Nhật ở Đông Dương rệu rã, tạo thời cơ thuận lợi. Đảng đã chuẩn bị lực lượng suốt 15 năm và kịp thời phát động Tổng khởi nghĩa. Nhân dân có truyền thống yêu nước và đồng lòng nổi dậy."
+
+[[questions]]
+id = "ve"
+type = "draw"
+prompt = "Vẽ phác đồ thị hàm số $y = x^2 - 2x$."
+sample_answer = "Parabol có bề lõm hướng lên, đỉnh $(1; -1)$, cắt trục hoành tại $x = 0$ và $x = 2$."
+
+[[questions]]
+id = "ghi-am"
+type = "audio_response"
+prompt = "Say in English: what do you do to protect the environment?"
+sample_answer = "I ride my bike to school, sort my rubbish at home and carry a reusable bottle."
+
+[[questions]]
+id = "quay-video"
+type = "video_response"
+prompt = "Trình bày định luật II Newton trong 30 giây."
+sample_answer = "Gia tốc cùng hướng với lực tác dụng, tỉ lệ thuận với độ lớn của lực và tỉ lệ nghịch với khối lượng: $\\vec{a} = \\dfrac{\\vec{F}}{m}$."

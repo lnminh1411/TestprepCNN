@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "katex/dist/katex.min.css";
+
+/* WinUI 3 tokens, same values as BetterRecall br-ui/src/fluent/tokens.rs */
+:root {
+  color-scheme: light;
+  --text: #000000e4; --text-2: #0000009e; --text-3: #00000072; --text-off: #0000005c;
+  --accent: #0067c0; --accent-hover: #0067c0e6; --accent-press: #0067c0cc; --accent-off: #00000037;
+  --accent-text: #003e92; --on-accent: #ffffff;
+  --bg: #eaeaea; --bg-2: #d9d9d9; --solid: #f6f6f6; --flyout: #fcfcfcd9;
+  --card: #ffffffb3; --card-stroke: #0000001a; --divider: #0000001a;
+  --control: #ffffffb3; --control-hover: #f9f9f980; --control-press: #f9f9f94d;
+  --control-stroke: #00000017; --control-edge: #00000029; --strong-stroke: #00000072;
+  --subtle-hover: #00000012; --subtle-press: #0000000c;
+  --input: #ffffff; --focus: #000000e4;
+  --ok: #0b640b; --ok-bg: #dff6dd; --warn: #744500; --warn-bg: #fff4ce; --bad: #9e1f15; --bad-bg: #fde7e9;
+  --shadow: 0 8px 16px #00000024;
+  --tile-0: #2d70ae; --tile-1: #1f7a82; --tile-2: #e5a022; --tile-3: #c23f5a; --tile-4: #85397e; --tile-5: #3c7a3a;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --text: #ffffff; --text-2: #ffffffc5; --text-3: #ffffff87; --text-off: #ffffff5d;
+  --accent: #0078d4; --accent-hover: #0078d4e6; --accent-press: #0078d4cc; --accent-off: #ffffff28;
+  --accent-text: #99ebff; --on-accent: #ffffff;
+  --bg: #202020; --bg-2: #1c1c1c; --solid: #282828; --flyout: #2c2c2cd9;
+  --card: #ffffff0d; --card-stroke: #00000019; --divider: #ffffff15;
+  --control: #ffffff0f; --control-hover: #ffffff15; --control-press: #ffffff08;
+  --control-stroke: #ffffff12; --control-edge: #ffffff18; --strong-stroke: #ffffff8b;
+  --subtle-hover: #ffffff0f; --subtle-press: #ffffff0a;
+  --input: #1e1e1eb3; --focus: #ffffff;
+  --ok: #6ccb5f; --ok-bg: #393d1b; --warn: #fce100; --warn-bg: #433519; --bad: #ff99a4; --bad-bg: #442726;
+  --shadow: 0 8px 16px #00000042;
+}
+
+@theme inline {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI Variable", "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --color-text: var(--text); --color-text-2: var(--text-2); --color-text-3: var(--text-3);
+  --color-accent: var(--accent); --color-accent-text: var(--accent-text); --color-on-accent: var(--on-accent);
+  --color-bg: var(--bg); --color-bg-2: var(--bg-2); --color-solid: var(--solid);
+  --color-card: var(--card); --color-card-stroke: var(--card-stroke); --color-divider: var(--divider);
+  --color-control: var(--control); --color-control-stroke: var(--control-stroke); --color-strong-stroke: var(--strong-stroke);
+  --color-ok: var(--ok); --color-ok-bg: var(--ok-bg); --color-warn: var(--warn); --color-warn-bg: var(--warn-bg);
+  --color-bad: var(--bad); --color-bad-bg: var(--bad-bg);
+}
+
+@layer base {
+  html { background: var(--bg); color: var(--text); font: 14px/20px var(--font-sans, "Segoe UI Variable Text"), sans-serif; -webkit-text-size-adjust: 100%; }
+  body { font-family: "Segoe UI Variable Text", "Segoe UI Variable", "Inter Variable", "Segoe UI", system-ui, sans-serif; min-height: 100dvh; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  h1, h2, h3 { font-family: "Segoe UI Variable Display", "Inter Variable", "Segoe UI", sans-serif; font-weight: 600; text-wrap: balance; }
+  h1 { font-size: 28px; line-height: 38px; } h2 { font-size: 20px; line-height: 27px; } h3 { font-size: 16px; line-height: 22px; }
+}
+
+@layer components {
+  .card { background: var(--card); border: 1px solid var(--card-stroke); border-radius: 8px; }
+  .flyout { background: var(--flyout); border: 1px solid var(--card-stroke); border-radius: 8px; box-shadow: var(--shadow); backdrop-filter: blur(30px) saturate(1.25); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 6px 16px; border-radius: 4px; background: var(--control); border: 1px solid var(--control-stroke); border-bottom-color: var(--control-edge); color: var(--text); font-weight: 400; white-space: nowrap; transition: background-color .083s; user-select: none; }
+  .btn:hover:not(:disabled) { background: var(--control-hover); }
+  .btn:active:not(:disabled) { background: var(--control-press); color: var(--text-2); }
+  .btn:disabled { color: var(--text-off); }
+  .btn-accent { background: var(--accent); color: var(--on-accent); border-color: #ffffff14; border-bottom-color: #00000066; font-weight: 600; }
+  .btn-accent:hover:not(:disabled) { background: var(--accent-hover); }
+  .btn-accent:active:not(:disabled) { background: var(--accent-press); color: var(--on-accent); }
+  .btn-accent:disabled { background: var(--accent-off); color: var(--text-off); border-color: transparent; }
+  .btn-subtle { background: transparent; border-color: transparent; }
+  .btn-subtle:hover:not(:disabled) { background: var(--subtle-hover); }
+  .btn-subtle:active:not(:disabled) { background: var(--subtle-press); }
+  .btn-icon { width: 40px; padding: 0; }
+  .field { width: 100%; min-height: 40px; padding: 6px 12px; border-radius: 4px; background: var(--control); border: 1px solid var(--control-stroke); border-bottom-color: var(--strong-stroke); color: var(--text); font-size: 16px; }
+  .field:focus { outline: none; background: var(--input); border-bottom: 2px solid var(--accent); padding-bottom: 5px; }
+  .field::placeholder { color: var(--text-2); }
+  .caption { font-size: 12px; line-height: 16px; color: var(--text-2); }
+  .icon { width: 20px; height: 20px; flex: none; fill: currentColor; display: inline-flex; }
+  .icon svg { width: 100%; height: 100%; fill: currentColor; }
+
+  /* Answer tiles. Text contrast on every tile is 4.5:1 or better. */
+  .tile { --tile: var(--tile-0); --tile-text: #fff; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; gap: 8px; min-height: 72px; padding: 16px; border-radius: 8px; border: 0; background: var(--tile); color: var(--tile-text); font-size: 18px; line-height: 26px; font-weight: 600; box-shadow: inset 0 -4px 0 #0000002e; transition: transform .12s, opacity .2s, filter .12s; overflow-wrap: anywhere; user-select: none; touch-action: manipulation; }
+  .tile:hover:not(:disabled) { filter: brightness(1.08); }
+  .tile:active:not(:disabled) { transform: scale(.98); }
+  .tile-1 { --tile: var(--tile-1); } .tile-2 { --tile: var(--tile-2); --tile-text: #1b1300; } .tile-3 { --tile: var(--tile-3); } .tile-4 { --tile: var(--tile-4); } .tile-5 { --tile: var(--tile-5); }
+  .tile.is-selected { outline: 4px solid var(--focus); outline-offset: 2px; }
+  .tile.is-right { --tile: #107c10; --tile-text: #fff; opacity: 1; }
+  .tile.is-wrong { --tile: #c42b1c; --tile-text: #fff; opacity: 1; }
+  .tile.is-dim { background: color-mix(in srgb, var(--tile) 25%, var(--solid)); color: var(--text-2); box-shadow: none; opacity: 1; }
+  .tile.is-erased { visibility: hidden; }
+
+  /* Movable or selectable pieces on a plain background. */
+  .chip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 6px 14px; border-radius: 6px; background: var(--solid); border: 1px solid var(--strong-stroke); color: var(--text); font-size: 16px; line-height: 22px; user-select: none; touch-action: manipulation; overflow-wrap: anywhere; }
+  .chip.is-selected { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .slot { display: inline-flex; align-items: center; justify-content: center; min-width: 88px; min-height: 40px; padding: 4px 8px; border-radius: 6px; border: 1px dashed var(--strong-stroke); background: var(--control); }
+  .slot.is-over { border-style: solid; border-color: var(--accent); background: var(--subtle-hover); }
+  .is-right:not(.tile) { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+  .is-wrong:not(.tile) { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+}
+
+@layer base {
+  .katex-display { overflow: auto hidden; max-width: 100%; }
+}
+@layer utilities {
+  .shake { animation: shake .4s; }
+  .pop { animation: pop .35s cubic-bezier(.2, 1.6, .4, 1); }
+  .rise { animation: rise .25s cubic-bezier(0, 0, 0, 1); }
+}
+@keyframes shake { 20%, 60% { translate: -8px } 40%, 80% { translate: 8px } }
+@keyframes pop { from { scale: .6; opacity: 0 } }
+@keyframes rise { from { translate: 0 16px; opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

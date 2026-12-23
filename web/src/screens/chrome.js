@@ -1,0 +1,48 @@
+import { h } from '../lib/dom.js';
+import { icon } from '../lib/icons.js';
+import { getSettings, setSettings } from '../lib/store.js';
+
+const THEMES = { system: ['desktop', 'Theo máy'], light: ['weather_sunny', 'Sáng'], dark: ['weather_moon', 'Tối'] };
+
+function themeButton() {
+  const btn = h('button btn btn-subtle', { type: 'button' });
+  const draw = () => {
+    const [name, label] = THEMES[getSettings().theme];
+    btn.replaceChildren(icon(name), h('span hidden sm:inline', null, label));
+    btn.setAttribute('aria-label', `Giao diện: ${label}. Bấm để đổi`);
+  };
+  btn.onclick = () => {
+    const keys = Object.keys(THEMES);
+    setSettings({ theme: keys[(keys.indexOf(getSettings().theme) + 1) % keys.length] });
+    draw();
+  };
+  draw();
+  return btn;
+}
+
+/** Icon toggle bound to one boolean setting. */
+export function toggle(key, on, off, label) {
+  const btn = h('button btn btn-subtle btn-icon', { type: 'button', title: label });
+  const draw = () => {
+    const value = getSettings()[key];
+    btn.replaceChildren(icon(value ? on : off));
+    btn.classList.toggle('text-text-3', !value);
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('aria-pressed', String(value));
+  };
+  btn.onclick = () => { setSettings({ [key]: !getSettings()[key] }); draw(); };
+  draw();
+  return btn;
+}
+export const soundToggles = () => [
+  toggle('music', 'music_note_2', 'music_note_off_2', 'Nhạc'),
+  toggle('sound', 'speaker_2', 'speaker_mute', 'Hiệu ứng âm thanh'),
+  toggle('memes', 'emoji_laugh', 'dismiss_circle', 'Meme'),
+];
+
+export const header = () => h('header flex items-center justify-between px-4 py-3 sm:px-6', null,
+  h('a', { href: '#/', 'aria-label': 'Trang chủ' }, h('img h-10 w-auto', { src: `${import.meta.env.BASE_URL}logo.svg`, alt: 'CNN' })),
+  themeButton());
+
+export const footer = () => h('footer mt-auto px-4 py-3 sm:px-6', null,
+  h('a caption inline-flex min-h-10 items-center hover:underline', { href: 'https://lnminh1411.is-a.dev', target: '_blank', rel: 'noopener' }, 'Made by lnminh1411 - A3K56 CNN'));

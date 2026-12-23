@@ -1,0 +1,5 @@
+web/public/tests/**/*.mp3
+web/public/tests/**/*.mp4
+web/public/memes
+dist
+tests

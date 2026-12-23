@@ -1,0 +1,5 @@
+# Dropdown sections on the home page, in order.
+# A test joins a section when its test.toml has the same `section` text.
+[[sections]]
+title = "Cuối Học Kỳ 1"
+coming_soon = ["Đề số 1", "Đề số 2", "Đề số 3"]

@@ -1,0 +1,70 @@
+// Each test guards a fixed bug or a behaviour checked by hand. The message says which, so a failure explains itself.
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { parse } from 'smol-toml';
+import { isBlocked } from '../api/_lib/blocklist.js';
+import { checkMath } from '../web/plugins/check-math.js';
+import { readTests } from '../web/plugins/read-tests.js';
+import { memeUrl } from '../web/src/fun/meme-url.js';
+import { maxScore, scoreAnswer } from '../web/src/game/scoring.js';
+import { rich } from '../web/src/lib/rich.js';
+import { normalizeTest } from '../web/src/lib/test-schema.js';
+import { equivalent, parse as readMath, toTex } from '../web/src/questions/_math.js';
+import { TYPES } from '../web/src/questions/types.js';
+
+const errorsOf = (questions) => normalizeTest({ title: 't', section: 's', questions }, 't').errors;
+const math = (a, b, positive) => equivalent(readMath(a), readMath(b), positive);
+
+test('published tests are valid', () => {
+  const { tests, errors } = readTests('web/public/tests');
+  assert.deepEqual([...errors, ...checkMath(tests)], [], 'every test.toml must pass, or the site build fails');
+});
+
+test('scoring matches the agreed rules', () => {
+  const base = { share: 1, timeLeft: 1, streak: 0, score: 5000 };
+  const points = (o) => scoreAnswer({ ...base, ...o }).points;
+  assert.equal(points({}), 1000, 'agreed: 600 + 400 for speed');
+  assert.equal(points({ timeLeft: 0, streak: 9 }), 850, 'agreed: streak bonus stops at 250');
+  assert.equal(points({ share: 0.5, streak: 3 }), 500, 'agreed: part of the answer gives part of the points, no streak bonus');
+  assert.equal(points({ share: 0, power: 'jeopardy' }), -600, 'agreed: wrong with double or nothing loses 600');
+  assert.equal(points({ share: 0, power: 'jeopardy', score: 200 }), -200, 'agreed: the score never drops below 0');
+  assert.equal(scoreAnswer({ ...base, share: 0, streak: 4, power: 'streak_saver' }).streak, 4, 'agreed: streak saver keeps the streak');
+  assert.equal(points({ streak: 99, power: 'double', supersonic: true }), maxScore(1), 'API rejects scores above maxScore, so it must be the real maximum');
+});
+
+test('fill_blank accepts both Vietnamese tone placements', () => {
+  const grade = (answer, typed) => TYPES.fill_blank.grade({ answers: [answer] }, [typed]);
+  for (const [a, b] of [['hóa học', 'hoá học'], ['thủy phân', 'thuỷ phân'], ['Khỏe', 'khoẻ']]) assert.equal(grade(a, b), 1, `bug: "${b}" was wrong for "${a}", it depends on the keyboard`);
+  assert.equal(grade('của', 'cua'), 0, 'tones must still count');
+  assert.equal(grade('quý', 'quy'), 0, 'tones must still count');
+});
+
+test('author mistakes are reported', () => {
+  const ask = { id: 'q', type: 'true_false', answer: true };
+  assert.match(errorsOf(parse('questions = [{ id = "q", type = "true_false", answer = true, prompt = "$3 \\times 4$" }]').questions).join(), /broken backslash/, 'bug: "\\times" in a normal TOML string became a tab and the build passed');
+  assert.match(errorsOf({ ...ask, prompt: 'x' }).join(), /needs at least one \[\[questions\]\]/, 'bug: [questions] instead of [[questions]] crashed with an unclear message');
+  assert.match(errorsOf([{ id: 'v', type: 'interactive_video', youtube: 'https://youtu.be/abcdefghijk', questions: [{ ...ask, prompt: 'x', at: 5 }] }]).join(), /11-character/, 'bug: a YouTube link passed the build and the video never played');
+  assert.match(errorsOf([{ id: 'm', type: 'multiple_choice', prompt: 'x', options: ['a', 'a'], answer: 0 }]).join(), /same as an earlier/, 'bug: a student could pick the right text and be marked wrong');
+});
+
+test('markup may wrap a formula, and student or author HTML stays text', () => {
+  assert.match(rich('**Cho $x$ và**'), /^<strong>Cho .*<\/strong>$/s, 'bug: ** around a formula was shown literally');
+  assert.ok(!rich('<img src=x onerror=alert(1)>').includes('<img'), 'author text must never become HTML');
+});
+
+test('math answers', () => {
+  assert.ok(math('3x(x-2)', '3x^2-6x'), 'equal expressions in another form are right');
+  assert.ok(!math('3x^2-6', '3x^2-6x'));
+  assert.ok(math('sqrt(ab)', 'sqrt(a)sqrt(b)', true), 'bug: right answers for positive variables were marked wrong');
+  assert.equal(toTex(readMath('x(-2y)')), 'x \\left(-2 y\\right)', 'bug: the preview dropped the brackets and showed x - 2y');
+});
+
+test('blocklist', () => {
+  for (const bad of ['địt mẹ', 'đ.ị.t', 'fuuuck', 'vcl']) assert.ok(isBlocked(bad), `${bad} must be blocked`);
+  for (const good of ['các bạn', 'lớn', 'đèo', 'lon nước', 'class', 'buổi sáng']) assert.ok(!isBlocked(good), `ordinary word blocked: ${good}`);
+});
+
+test('Vietnamese meme captions do not wrap', () => {
+  const url = memeUrl({ lang: 'vi', t: 'drake', text: ['Đọc kỹ đề', 'Bấm trong {sec} giây'] }, { sec: 7 });
+  assert.ok(url.includes('font=notosans') && url.includes('%C2%A07%C2%A0'), 'bug: memegen.link cuts off the second line of wrapped Noto Sans text');
+});

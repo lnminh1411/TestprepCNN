@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.env*
+graphify-out/
+.codegraph/
+.claude/
+*.log
+
+.vercel
+.env*
