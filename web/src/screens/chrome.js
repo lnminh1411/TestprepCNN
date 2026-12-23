@@ -41,7 +41,7 @@ export const soundToggles = () => [
 ];
 
 export const header = () => h('header flex items-center justify-between px-4 py-3 sm:px-6', null,
-  h('a', { href: '#/', 'aria-label': 'Trang chủ' }, h('img h-10 w-auto', { src: `${import.meta.env.BASE_URL}logo.svg`, alt: 'CNN' })),
+  h('a', { href: '#/', 'aria-label': 'Trang chủ' }, h('img size-12', { src: `${import.meta.env.BASE_URL}logo.png`, alt: 'CNN', width: 48, height: 48 })),
   themeButton());
 
 export const footer = () => h('footer mt-auto px-4 py-3 sm:px-6', null,
