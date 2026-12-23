@@ -24,13 +24,13 @@ export function remove(key) {
   } catch { /* nothing stored */ }
 }
 
-const defaults = { theme: 'system', music: true, sound: true, memes: true, volume: 0.3 };
+const defaults = { theme: 'system', music: false, sound: true, memes: true, volume: 0.3 };
 let settings = { ...defaults, ...load('settings', {}) };
 const listeners = new Set();
 export const getSettings = () => settings;
 export function setSettings(patch) {
   settings = { ...settings, ...patch };
-  save('settings', settings);
+  save('settings', { ...load('settings', {}), ...patch }); // only what the student changed, so new defaults reach everyone else
   listeners.forEach((fn) => fn(settings));
 }
 /** Returns an unsubscribe function. */
