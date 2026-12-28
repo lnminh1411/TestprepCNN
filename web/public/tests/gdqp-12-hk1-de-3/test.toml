@@ -4,8 +4,6 @@ subject = "GDQP-AN 12"
 
 section = "Cuối Học Kỳ 1"
 
-description = "Tuyển sinh quân đội, công an; phòng chống diễn biến hoà bình; lực lượng vũ trang địa phương. Đáp án theo SGK."
-
 [[questions]]
 id = "cb-1"
 type = "multiple_choice"

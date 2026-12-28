@@ -4,8 +4,6 @@ subject = "Tiếng Anh 12"
 
 section = "Cuối Học Kỳ 1"
 
-description = "40 câu trắc nghiệm: quảng cáo, tờ rơi, sắp xếp câu, điền mệnh đề, đọc hiểu."
-
 [[questions]]
 id = "qc-1"
 type = "passage"

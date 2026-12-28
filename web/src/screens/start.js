@@ -38,7 +38,7 @@ export function start(root, test) {
     header(),
     h('main mx-auto w-full max-w-2xl px-4 py-6', null,
       h('a btn btn-subtle -ml-4 mb-2', { href: '#/' }, icon('arrow_left'), 'Chọn đề khác'),
-      test.subject && h('p caption', null, test.subject), h('h1', null, test.title), h('p mt-1 text-text-2', null, test.description),
+      test.subject && h('p caption', null, test.subject), h('h1', null, test.title),
       h('p mt-3', null, `${total} câu${pinned ? `: ${pinned} câu cơ bản hỏi trước, các câu sau` : ','} trộn ngẫu nhiên. Không giới hạn thời gian, nhưng nghĩ càng lâu điểm càng giảm. Câu tính toán giảm chậm hơn. Đúng liên tiếp được cộng thêm.`),
       actions,
       h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh, meme:'), soundToggles()),

@@ -1,7 +1,5 @@
 title = "Đề thử: đủ 29 dạng câu hỏi"
 section = "Cuối Học Kỳ 1"
-description = "Làm quen với mọi dạng câu trước khi vào đề thật."
-
 [[questions]]
 id = "mo-dau"
 type = "slide"

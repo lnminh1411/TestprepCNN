@@ -4,14 +4,13 @@ import { icon } from '../lib/icons.js';
 import { load } from '../lib/store.js';
 import { header, footer } from './chrome.js';
 
-const card = 'card flex min-h-36 flex-col gap-1 overflow-hidden p-4 border-l-4';
+const card = 'card flex min-h-24 flex-col gap-1 overflow-hidden p-4 border-l-4';
 
 function testCard(t, i) {
   const best = load(`best:${t.slug}`);
   const session = load(`session:${t.slug}`);
   return h('a', { href: `#/t/${t.slug}`, class: `${card} transition-colors hover:bg-control`, style: { 'border-left-color': `var(--tile-${i % 6})` } },
     h('h4 font-semibold', null, t.title),
-    h('p text-text-2', null, t.description),
     h('div mt-auto flex flex-wrap items-center justify-between gap-2 pt-3', null,
       h('span caption', null, `${t.count} câu`, best ? ` · Cao nhất ${best.score.toLocaleString('vi')} điểm, đúng ${best.pct}%` : ''),
       h('span inline-flex items-center gap-1 font-semibold text-accent-text', null, session ? 'Làm tiếp' : 'Vào ôn', icon('chevron_right'))));

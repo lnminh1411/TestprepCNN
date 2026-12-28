@@ -4,8 +4,6 @@ subject = "Sinh học 12"
 
 section = "Cuối Học Kỳ 1"
 
-description = "Mendel, tương tác gene, di truyền giới tính. 10 câu nền tảng và 40 câu luyện đề."
-
 [[questions]]
 id = "cb-1"
 type = "multiple_choice"

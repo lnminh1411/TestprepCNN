@@ -78,5 +78,5 @@ export function normalizeTest(raw, slug, hasAsset = () => true) {
       });
     } else add(q, id);
   });
-  return { test: { slug, title: raw.title, section: raw.section, subject: raw.subject ?? null, description: raw.description ?? '', questions }, errors };
+  return { test: { slug, title: raw.title, section: raw.section, subject: raw.subject ?? null, questions }, errors };
 }

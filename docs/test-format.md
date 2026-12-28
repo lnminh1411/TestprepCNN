@@ -3,7 +3,6 @@
 ```toml
 title = "Toán, đề số 1"
 section = "Cuối Học Kỳ 1"      # must match a title in catalog.toml
-description = "Hàm số và đạo hàm."
 
 [[questions]]
 id = "q1"                       # unique, never change it later
@@ -25,7 +24,6 @@ Every question may also have `time` (seconds, there is no time limit: the speed 
 |---|---|
 | `title`, `section` | required. `section` must be a title in `catalog.toml` |
 | `subject` | optional. Groups the tests of a section on the home page, must be in `subjects` of that section |
-| `description` | optional |
 
 ## Help
 

@@ -27,7 +27,7 @@ export function readTests(dir) {
   const catalog = sections.map((s) => ({
     title: s.title,
     tests: Object.values(tests).filter((t) => t.section === s.title)
-      .map((t) => ({ slug: t.slug, title: t.title, subject: t.subject, description: t.description, count: t.questions.filter((q) => q.kind !== 'content').length })),
+      .map((t) => ({ slug: t.slug, title: t.title, subject: t.subject, count: t.questions.filter((q) => q.kind !== 'content').length })),
     subjects: s.subjects ?? [],
     comingSoon: s.coming_soon ?? [],
   }));
