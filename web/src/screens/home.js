@@ -1,19 +1,28 @@
 import catalog from 'virtual:catalog';
 import { h } from '../lib/dom.js';
 import { icon } from '../lib/icons.js';
-import { load } from '../lib/store.js';
+import { load, save } from '../lib/store.js';
+import { stats } from '../lib/api.js';
 import { header, footer } from './chrome.js';
 
 const card = 'card flex min-h-24 flex-col gap-1 overflow-hidden p-4 border-l-4';
 
 function testCard(t, i) {
-  const best = load(`best:${t.slug}`);
   const session = load(`session:${t.slug}`);
   return h('a', { href: `#/t/${t.slug}`, class: `${card} transition-colors hover:bg-control`, style: { 'border-left-color': `var(--tile-${i % 6})` } },
     h('h4 font-semibold', null, t.title),
-    h('div mt-auto flex flex-wrap items-center justify-between gap-2 pt-3', null,
-      h('span caption', null, `${t.count} câu`, best ? ` · Cao nhất ${best.score.toLocaleString('vi')} điểm, đúng ${best.pct}%` : ''),
-      h('span inline-flex items-center gap-1 font-semibold text-accent-text', null, session ? 'Làm tiếp' : 'Vào ôn', icon('chevron_right'))));
+    h('div mt-auto flex items-center justify-between gap-2 pt-3', null,
+      h('span caption', null, `${t.count} câu`),
+      h('span inline-flex items-center gap-1 font-semibold text-accent-text', null, session ? 'Làm tiếp' : 'Vào ôn', icon('chevron_right'))),
+    h('p caption min-h-[16px]', { 'data-stats': t.slug })); // keeps its height while empty, so nothing jumps when the numbers arrive
+}
+
+/** Best score and average of everyone, not of this student. */
+function showStats(root, all) {
+  for (const el of root.querySelectorAll('[data-stats]')) {
+    const s = all?.[el.dataset.stats];
+    el.textContent = s ? `Cao nhất ${s.top.toLocaleString('vi')} điểm · TB đúng ${s.pct}%` : all ? 'Chưa ai làm xong' : '';
+  }
 }
 
 const soonCard = (title) => h('div', { class: `${card} border-dashed text-text-2`, 'aria-disabled': 'true' }, h('h4 font-semibold', null, title), h('p mt-auto', null, 'Sắp có'));
@@ -34,5 +43,7 @@ export function home(root) {
           [null, ...s.subjects].map((subject) => group(subject, s.tests.filter((t) => t.subject === subject).map(testCard))),
           group(s.comingSoon.length && s.tests.some((t) => t.subject) ? 'Sắp có' : null, s.comingSoon.map(soonCard)))))),
     footer());
+  showStats(root, load('stats')); // the last known numbers until the new ones arrive
+  stats().then((all) => all && (save('stats', all), showStats(root, all)));
   return null;
 }
