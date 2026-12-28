@@ -3,4 +3,4 @@
 # `subjects` sets the order of the groups. A test without `subject` comes before them.
 [[sections]]
 title = "Cuối Học Kỳ 1"
-subjects = ["Hóa học 12", "Sinh học 12", "Tiếng Anh 12"]
+subjects = ["GDQP-AN 12", "Hóa học 12", "Sinh học 12", "Tiếng Anh 12"]

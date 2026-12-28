@@ -1,0 +1,617 @@
+title = "Đề số 1"
+
+subject = "GDQP-AN 12"
+
+section = "Cuối Học Kỳ 1"
+
+description = "Tuyển sinh quân đội, công an; phòng chống diễn biến hoà bình; lực lượng vũ trang địa phương. Đáp án theo SGK."
+
+[[questions]]
+id = "cb-1"
+type = "multiple_choice"
+prompt = "\"Diễn biến hoà bình\" là chiến lược chủ yếu dùng loại biện pháp nào?"
+options = ["Trừng phạt hình sự", "Vũ trang", "Quân sự", "Phi quân sự"]
+answer = 3
+time = 30
+pinned = true
+hint = "Chú ý hai chữ \"hoà bình\" trong tên gọi."
+guide = "SGK: nhằm lật đổ chế độ chính trị từ bên trong, chủ yếu bằng biện pháp phi quân sự. Dùng bạo lực là đặc điểm của bạo loạn lật đổ."
+example_image = "kn.svg"
+example_alt = "Hai khái niệm dễ nhầm"
+
+[[questions]]
+id = "cb-2"
+type = "multiple_choice"
+prompt = "Bạo loạn lật đổ là hành động chống phá bằng"
+options = ["bạo lực, có tổ chức", "đàm phán ngoại giao", "cạnh tranh kinh tế", "trao đổi văn hoá"]
+answer = 0
+time = 30
+pinned = true
+hint = "Từ \"bạo loạn\" đã gợi ý cách làm."
+guide = "SGK: là hành động chống phá bằng bạo lực, có tổ chức, do lực lượng phản động hay li khai, đối lập tiến hành."
+example_image = "kn.svg"
+example_alt = "Hai khái niệm dễ nhầm"
+
+[[questions]]
+id = "cb-3"
+type = "multiple_choice"
+prompt = "Trong thủ đoạn \"diễn biến hoà bình\", lĩnh vực nào được lấy làm **mũi nhọn**?"
+options = ["Ngoại giao", "Kinh tế", "Quân sự", "Tôn giáo"]
+answer = 1
+time = 30
+pinned = true
+hint = "Lĩnh vực gắn với đầu tư, liên doanh."
+guide = "Hình 4.1: lấy kinh tế làm mũi nhọn. Dân tộc, tôn giáo là ngòi nổ, ngoại giao để cô lập, quân sự để răn đe."
+example_image = "vaitro.svg"
+example_alt = "Vai trò của từng thủ đoạn (Hình 4.1 SGK)"
+
+[[questions]]
+id = "cb-4"
+type = "multiple_choice"
+prompt = "Lực lượng vũ trang quần chúng **không thoát li** sản xuất, công tác là"
+options = ["Dân quân tự vệ", "Bộ đội Biên phòng", "Công an nhân dân", "Bộ đội địa phương"]
+answer = 0
+time = 30
+pinned = true
+hint = "Họ vẫn làm công việc hằng ngày của mình."
+guide = "Dân quân tự vệ vừa sản xuất, công tác vừa làm nhiệm vụ. Ba lực lượng còn lại là lực lượng chuyên trách."
+example_image = "tphan.svg"
+example_alt = "Năm lực lượng ở địa phương"
+
+[[questions]]
+id = "cb-5"
+type = "multiple_choice"
+prompt = "Lực lượng nào làm **nòng cốt** trong chiến tranh nhân dân địa phương?"
+options = ["Bộ đội Biên phòng", "Bộ đội địa phương", "Dự bị động viên", "Công an nhân dân"]
+answer = 1
+time = 30
+pinned = true
+hint = "Tên lực lượng gắn với chữ \"địa phương\"."
+guide = "Theo đề cương, bộ đội địa phương là nòng cốt của chiến tranh nhân dân địa phương. Bộ đội Biên phòng chuyên trách biên giới."
+example_image = "tphan.svg"
+example_alt = "Năm lực lượng ở địa phương"
+
+[[questions]]
+id = "cb-6"
+type = "multiple_choice"
+prompt = "Các trường công an tuyển sinh theo quy định riêng của cơ quan nào?"
+options = ["Bộ Quốc phòng", "Bộ Ngoại giao", "Bộ Công an", "Bộ Nội vụ"]
+answer = 2
+time = 30
+pinned = true
+hint = "Cơ quan quản lí trực tiếp lực lượng công an."
+guide = "Quy chế chung là của Bộ Giáo dục và Đào tạo, quy định riêng là của Bộ Công an. Bộ Quốc phòng quản lí trường quân đội."
+example_image = "mua-hs.svg"
+example_alt = "Quân đội và công an: so sánh nhanh"
+
+[[questions]]
+id = "cb-7"
+type = "multiple_choice"
+prompt = "Tiêu chuẩn văn hoá để vào đại học, cao đẳng quân đội là"
+options = ["đã tốt nghiệp Trung học phổ thông", "đang học lớp 11 trở lên", "đã tốt nghiệp Trung học cơ sở", "đã có bằng trung cấp nghề"]
+answer = 0
+time = 30
+pinned = true
+hint = "Tính đến thời điểm xét tuyển."
+guide = "Phải tốt nghiệp THPT theo quy định của Bộ GD&ĐT. Chỉ có bằng trung cấp nghề thì chưa đủ."
+example_image = "quy-trinh.svg"
+example_alt = "Các bước vào trường quân đội, công an"
+
+[[questions]]
+id = "cb-8"
+type = "multiple_choice"
+prompt = "Khi học trong các trường quân đội, công an, học viên có phải đóng học phí không?"
+options = ["Đóng một nửa mức học phí", "Đóng đủ như trường dân sự", "Không phải đóng học phí", "Chỉ đóng trong năm đầu"]
+answer = 2
+time = 30
+pinned = true
+hint = "Nhà nước bảo đảm chế độ cho học viên."
+guide = "SGK: được bảo đảm ăn, ở, mặc, phụ cấp hằng tháng và không phải đóng học phí."
+example_image = "quyen.svg"
+example_alt = "Quyền lợi và nghĩa vụ của học viên"
+
+[[questions]]
+id = "cb-9"
+type = "multiple_choice"
+prompt = "\"Gắn bó máu thịt với nhân dân\" là một trong những"
+options = ["truyền thống của lực lượng vũ trang địa phương", "thủ đoạn \"diễn biến hoà bình\"", "phương thức tuyển sinh của các trường quân đội", "tiêu chuẩn sơ tuyển công an"]
+answer = 0
+time = 30
+pinned = true
+hint = "Đây là nét đẹp, cội nguồn sức mạnh."
+guide = "Truyền thống thứ tư: gắn bó máu thịt với nhân dân, sẵn sàng hi sinh bảo vệ tính mạng, tài sản của nhân dân."
+example_image = "tthong.svg"
+example_alt = "Năm truyền thống"
+
+[[questions]]
+id = "cb-10"
+type = "multiple_choice"
+prompt = "Với tin chưa được kiểm chứng trên mạng, học sinh nên"
+options = ["chia sẻ để hỏi ý kiến mọi người", "gửi riêng cho bạn thân", "\"LIKE\" nhưng không bình luận", "không \"LIKE\", không chia sẻ"]
+answer = 3
+time = 30
+pinned = true
+hint = "Mỗi lượt tương tác giúp tin lan rộng."
+guide = "SGK: không đọc, xem, LIKE, chia sẻ thông tin chưa kiểm chứng. Chia sẻ \"để hỏi\" vẫn làm tin lan đi."
+example_image = "mang.svg"
+example_alt = "Thủ đoạn trên không gian mạng"
+
+[[questions]]
+id = "tn-1"
+type = "multiple_choice"
+prompt = "Học viện nào sau đây **không** tuyển thí sinh từ học sinh phổ thông?"
+options = ["Học viện Quốc phòng", "Học viện Quân y", "Học viện Biên phòng", "Học viện Hậu cần"]
+answer = 0
+time = 30
+hint = "Có ba học viện thuộc nhóm này, đào tạo cán bộ đã có quá trình công tác."
+guide = "Ba học viện không tuyển học sinh phổ thông: Quốc phòng, Lục quân, Chính trị."
+example_image = "qd-ht.svg"
+example_alt = "Trường quân đội và học sinh phổ thông"
+
+[[questions]]
+id = "tn-2"
+type = "multiple_choice"
+prompt = "Bạn Lan muốn trở thành bác sĩ quân đội. Lan nên tìm hiểu trường nào?"
+options = ["Học viện Khoa học Quân sự", "Học viện Hậu cần", "Học viện Quân y", "Trường Sĩ quan Phòng hoá"]
+answer = 2
+time = 30
+hint = "Trường này còn có tên Trường Đại học Y – Dược Lê Hữu Trác."
+guide = "Học viện Quân y đào tạo Y khoa, Y học dự phòng. Hậu cần đào tạo ngành Hậu cần quân sự."
+example_image = "qd-hv.svg"
+example_alt = "Học viện quân đội đào tạo ngành gì?"
+
+[[questions]]
+id = "tn-3"
+type = "multiple_choice"
+prompt = "Trường Sĩ quan Lục quân 1 còn có tên là"
+options = ["Trường Đại học Nguyễn Huệ", "Trường Đại học Ngô Quyền", "Trường Đại học Trần Quốc Tuấn", "Trường Đại học Lê Quý Đôn"]
+answer = 2
+time = 30
+hint = "Tên vị tướng nhà Trần."
+guide = "Lục quân 1: Trần Quốc Tuấn. Lục quân 2: Nguyễn Huệ. Công binh: Ngô Quyền. Kĩ thuật Quân sự: Lê Quý Đôn."
+example_image = "qd-ten.svg"
+example_alt = "Tên gọi khác của trường quân đội"
+
+[[questions]]
+id = "tn-4"
+type = "multiple_choice"
+prompt = "Thanh niên ngoài quân đội dự tuyển đại học quân sự phải không quá bao nhiêu tuổi (tính đến năm dự tuyển)?"
+options = ["25", "23", "22", "21"]
+answer = 3
+time = 30
+hint = "Mốc này thấp hơn mốc của quân nhân tại ngũ."
+guide = "Thanh niên ngoài quân đội: 21. Quân nhân tại ngũ, đã xuất ngũ: 23. Mốc 22 và 25 là của trường công an."
+example_image = "tuoi.svg"
+example_alt = "Độ tuổi dự tuyển (tính đến năm dự tuyển, theo SGK)"
+
+[[questions]]
+id = "tn-5"
+type = "multiple_choice"
+prompt = "Thí sinh là thanh niên ngoài quân đội đăng kí sơ tuyển vào trường quân đội tại"
+options = ["công an cấp huyện nơi mình thường trú", "Sở Giáo dục và Đào tạo", "trường quân đội muốn học", "Ban Tuyển sinh quân sự cấp huyện"]
+answer = 3
+time = 30
+hint = "Nơi thí sinh có hộ khẩu thường trú, cấp huyện."
+guide = "Quân đội: Ban Tuyển sinh quân sự cấp huyện. Công an cấp huyện là nơi sơ tuyển của trường công an."
+example_image = "mua-hs.svg"
+example_alt = "Quân đội và công an: so sánh nhanh"
+
+[[questions]]
+id = "tn-6"
+type = "multiple_choice"
+prompt = "Phương thức 3 trong tuyển sinh đại học quân đội là xét tuyển từ"
+options = ["kết quả thi đánh giá năng lực do Bộ Quốc phòng tổ chức", "kết quả thi đánh giá năng lực tư duy của một số trường đại học", "học bạ cấp Trung học phổ thông", "kết quả thi tốt nghiệp Trung học phổ thông"]
+answer = 0
+time = 40
+hint = "Kì thi do chính bộ chủ quản tổ chức."
+guide = "Thứ tự: 1 tuyển thẳng, 2 thi của trường đại học, 3 thi của Bộ Quốc phòng, 4 tốt nghiệp THPT, 5 học bạ."
+example_image = "qd-pt.svg"
+example_alt = "Năm phương thức tuyển sinh quân đội"
+
+[[questions]]
+id = "tn-7"
+type = "multiple_choice"
+prompt = "Trường Đại học Phòng cháy chữa cháy đào tạo các ngành"
+options = ["ngôn ngữ Anh và ngôn ngữ Trung Quốc", "kĩ thuật và hậu cần công an", "phòng chống ma tuý và quản lí cửa khẩu", "phòng cháy chữa cháy và cứu nạn, cứu hộ"]
+answer = 3
+time = 30
+hint = "Lực lượng này còn làm việc gì ngoài dập lửa?"
+guide = "SGK ghi hai mảng: phòng cháy chữa cháy; cứu nạn, cứu hộ. Kĩ thuật – Hậu cần là trường khác."
+example_image = "ca-ng.svg"
+example_alt = "Trường công an đào tạo ngành gì?"
+
+[[questions]]
+id = "tn-8"
+type = "multiple_choice"
+prompt = "Học viện nào đào tạo nhóm ngành Nghiệp vụ Cảnh sát?"
+options = ["Học viện Chính trị Công an nhân dân", "Học viện Cảnh sát nhân dân", "Học viện Quốc tế", "Học viện An ninh nhân dân"]
+answer = 1
+time = 30
+hint = "Tên ngành trùng với tên học viện."
+guide = "An ninh: Nghiệp vụ An ninh. Quốc tế: ngôn ngữ. Chính trị CAND: Xây dựng Đảng và chính quyền Nhà nước."
+example_image = "ca-ng.svg"
+example_alt = "Trường công an đào tạo ngành gì?"
+
+[[questions]]
+id = "tn-9"
+type = "multiple_choice"
+prompt = "Người dân tộc thiểu số dự tuyển đại học công an được quy định không quá"
+options = ["22 tuổi", "21 tuổi", "25 tuổi", "23 tuổi"]
+answer = 2
+time = 30
+hint = "Đây là mức ưu tiên, cao nhất trong các mốc."
+guide = "Công an: 22 tuổi, riêng người dân tộc thiểu số 25 tuổi."
+example_image = "tuoi.svg"
+example_alt = "Độ tuổi dự tuyển (tính đến năm dự tuyển, theo SGK)"
+
+[[questions]]
+id = "tn-10"
+type = "multiple_choice"
+prompt = "Nội dung nào là **nghĩa vụ** của học viên trường quân đội, công an?"
+options = ["Được phong quân hàm sĩ quan khi tốt nghiệp", "Được nhận phụ cấp hằng tháng", "Được nghỉ hè, nghỉ Tết theo quy định", "Sẵn sàng nhận nhiệm vụ theo phân công khi ra trường"]
+answer = 3
+time = 30
+hint = "Phân biệt điều được hưởng với điều phải làm."
+guide = "Ba đáp án có chữ \"được\" là quyền lợi. Nghĩa vụ: chấp hành kỉ luật và nhận nhiệm vụ theo phân công."
+example_image = "quyen.svg"
+example_alt = "Quyền lợi và nghĩa vụ của học viên"
+
+[[questions]]
+id = "tn-11"
+type = "multiple_choice"
+prompt = "Sau khi nhận hồ sơ sơ tuyển, Ban Tuyển sinh cấp huyện phân công cán bộ làm gì?"
+options = ["Phân công công tác cho người dự tuyển", "Chấm bài thi và công bố điểm trúng tuyển cho thí sinh", "Tổ chức thi tốt nghiệp Trung học phổ thông", "Thẩm tra, xác minh lí lịch của gia đình và người dự tuyển"]
+answer = 3
+time = 40
+hint = "Việc này nhằm kiểm tra tiêu chuẩn chính trị."
+guide = "SGK: thẩm tra, xác minh lí lịch chính trị, thành phần kinh tế, quan hệ xã hội của gia đình và bản thân."
+example_image = "tr-nhiem.svg"
+example_alt = "Ai làm gì trong hướng nghiệp quân sự, công an?"
+
+[[questions]]
+id = "tn-12"
+type = "multiple_choice"
+prompt = "Nguyên tắc nào đúng khi tổ chức tuyển sinh quân đội, công an?"
+options = ["Ưu tiên người đăng kí sớm nhất", "Công khai, minh bạch, nghiêm cấm gây phiền hà", "Chỉ nhận con em cán bộ trong ngành", "Tuyển càng nhiều càng tốt, không cần tiêu chuẩn"]
+answer = 1
+time = 30
+hint = "Nghĩ tới sự công bằng với người dự tuyển."
+guide = "SGK: tổ chức công khai, minh bạch, nghiêm cấm mọi hành vi sách nhiễu, gây phiền hà cho người dự tuyển."
+example_image = "ngtac.svg"
+example_alt = "Nguyên tắc tuyển sinh"
+
+[[questions]]
+id = "tn-13"
+type = "multiple_choice"
+prompt = "Trường Sĩ quan Công binh đào tạo chuyên ngành nào sau đây?"
+options = ["Phi công vận tải", "Trinh sát", "Biên đạo múa", "Cầu đường"]
+answer = 3
+time = 30
+hint = "Công binh mở đường, bắc cầu."
+guide = "Công binh: Công trình, Cầu đường, Vượt sông, Xe máy. Trinh sát ở Lục quân, phi công ở Không quân."
+example_image = "qd-sq.svg"
+example_alt = "Trường sĩ quan đào tạo ngành gì?"
+
+[[questions]]
+id = "tn-14"
+type = "multiple_choice"
+prompt = "Nam 21 tuổi, có bằng trung cấp nghề nhưng chưa tốt nghiệp Trung học phổ thông. Nam có đủ điều kiện dự tuyển đại học quân sự không?"
+options = ["Có, vì chỉ cần đủ sức khoẻ và độ tuổi", "Không, vì chưa tốt nghiệp Trung học phổ thông", "Không, vì đã quá tuổi quy định", "Có, vì bằng trung cấp nghề thay được bằng tốt nghiệp"]
+answer = 1
+time = 40
+hint = "Kiểm tra lần lượt tuổi rồi văn hoá."
+guide = "Tuổi 21 vẫn hợp lệ. Thiếu tiêu chuẩn văn hoá: phải tốt nghiệp THPT."
+example_image = "tuoi.svg"
+example_alt = "Độ tuổi dự tuyển (tính đến năm dự tuyển, theo SGK)"
+
+[[questions]]
+id = "tn-15"
+type = "multiple_choice"
+prompt = "Mục tiêu của chiến lược \"diễn biến hoà bình\" là gì?"
+options = ["Giúp các nước phát triển kinh tế", "Mở rộng giao lưu văn hoá giữa các nước", "Đánh chiếm lãnh thổ các nước khác bằng quân đội chính quy", "Lật đổ chế độ chính trị của các nước tiến bộ từ bên trong"]
+answer = 3
+time = 30
+hint = "\"Từ bên trong\" là điểm mấu chốt."
+guide = "SGK: lật đổ chế độ chính trị của các nước tiến bộ, trước hết là các nước xã hội chủ nghĩa, từ bên trong."
+example_image = "kn.svg"
+example_alt = "Hai khái niệm dễ nhầm"
+
+[[questions]]
+id = "tn-16"
+type = "multiple_choice"
+prompt = "Quan hệ giữa \"diễn biến hoà bình\" và bạo loạn lật đổ là"
+options = ["quan hệ chặt chẽ, hoạt động trước tạo điều kiện cho hoạt động sau", "hai hoạt động phủ định lẫn nhau", "hai hoạt động tách rời, không liên quan", "bạo loạn lật đổ luôn đi trước để chuẩn bị cho \"diễn biến hoà bình\""]
+answer = 0
+time = 40
+hint = "Một bên chuẩn bị, một bên là hệ quả."
+guide = "\"Diễn biến hoà bình\" đi trước, chuẩn bị tư tưởng, tổ chức, lực lượng. Bạo loạn lật đổ là hệ quả."
+example_image = "qhe.svg"
+example_alt = "Quan hệ giữa hai hoạt động"
+
+[[questions]]
+id = "tn-17"
+type = "multiple_choice"
+prompt = "Dân tộc, tôn giáo bị các thế lực thù địch lợi dụng với vai trò"
+options = ["cô lập", "mũi nhọn", "ngòi nổ", "hàng đầu"]
+answer = 2
+time = 30
+hint = "Hình ảnh của thứ châm lên vụ nổ."
+guide = "Kích động dân tộc, tôn giáo để làm bùng phát xung đột, nên gọi là ngòi nổ. Mũi nhọn là kinh tế."
+example_image = "vaitro.svg"
+example_alt = "Vai trò của từng thủ đoạn (Hình 4.1 SGK)"
+
+[[questions]]
+id = "tn-18"
+type = "multiple_choice"
+prompt = "Bịa đặt chuyện mất đoàn kết trong nội bộ Đảng và Chính phủ là thủ đoạn trên lĩnh vực"
+options = ["chính trị", "kinh tế", "văn hoá", "quốc phòng"]
+answer = 0
+time = 30
+hint = "Đối tượng bị xuyên tạc là tổ chức lãnh đạo đất nước."
+guide = "Lĩnh vực chính trị: xuyên tạc nội bộ, gây nghi ngờ, tiến tới đòi \"đa nguyên chính trị\", \"đa đảng đối lập\"."
+example_image = "linhvuc.svg"
+example_alt = "Từ khoá nhận ra từng lĩnh vực"
+
+[[questions]]
+id = "tn-19"
+type = "multiple_choice"
+prompt = "Đòi \"phi chính trị hoá\" Quân đội và Công an nhân dân thuộc lĩnh vực"
+options = ["văn hoá", "kinh tế", "quốc phòng, an ninh", "dân tộc, tôn giáo"]
+answer = 2
+time = 30
+hint = "Nhìn vào hai lực lượng được nhắc tới."
+guide = "Mục đích là xoá vai trò lãnh đạo của Đảng với lực lượng vũ trang, làm lực lượng này mất phương hướng."
+example_image = "linhvuc.svg"
+example_alt = "Từ khoá nhận ra từng lĩnh vực"
+
+[[questions]]
+id = "tn-20"
+type = "multiple_choice"
+prompt = "Du nhập lối sống thực dụng, hưởng lạc để tạo ra \"thế hệ mất gốc\" thuộc lĩnh vực"
+options = ["quốc phòng, an ninh", "ngoại giao", "kinh tế", "văn hoá"]
+answer = 3
+time = 30
+hint = "Tác động vào lối sống, đạo đức."
+guide = "SGK xếp việc du nhập lối sống, làm xói mòn đạo đức, giá trị dân tộc vào lĩnh vực văn hoá."
+example_image = "linhvuc.svg"
+example_alt = "Từ khoá nhận ra từng lĩnh vực"
+
+[[questions]]
+id = "tn-21"
+type = "multiple_choice"
+prompt = "Một tài khoản giả mạo cắt ghép ảnh cũ rồi đăng kèm tin bịa đặt về một địa phương. Đây là thủ đoạn"
+options = ["trên lĩnh vực ngoại giao", "trên lĩnh vực quân sự", "trên lĩnh vực kinh tế", "trên không gian mạng"]
+answer = 3
+time = 30
+hint = "Nơi diễn ra hành vi là đâu?"
+guide = "SGK: lập website, tài khoản giả mạo để cắt, ghép thông tin, hình ảnh, tung tin bịa đặt, gieo rắc hoài nghi."
+example_image = "mang.svg"
+example_alt = "Thủ đoạn trên không gian mạng"
+
+[[questions]]
+id = "tn-22"
+type = "multiple_choice"
+prompt = "Việc nào thuộc giai đoạn **chuẩn bị** gây bạo loạn lật đổ?"
+options = ["Đập phá trụ sở cơ quan", "Mở rộng bạo loạn ra nhiều vùng", "Khống chế cơ quan quyền lực địa phương", "Lựa chọn điểm nóng và chờ thời cơ"]
+answer = 3
+time = 30
+hint = "Giai đoạn này diễn ra trước, bí mật."
+guide = "Lập kế hoạch, chọn điểm nóng, chờ thời cơ là chuẩn bị. Ba việc còn lại diễn ra khi đã tiến hành."
+example_image = "baoloan.svg"
+example_alt = "Hai giai đoạn của bạo loạn lật đổ"
+
+[[questions]]
+id = "tn-23"
+type = "multiple_choice"
+prompt = "Khi tiến hành bạo loạn, bọn phản động kêu gọi bên ngoài can thiệp nhằm"
+options = ["tăng sức mạnh cho chúng", "giúp nhân dân ổn định đời sống", "bảo vệ trụ sở chính quyền", "chấm dứt bạo loạn"]
+answer = 0
+time = 30
+hint = "Lợi ích thuộc về ai?"
+guide = "SGK: mở rộng quy mô, địa bàn, đồng thời kêu gọi sự can thiệp, giúp đỡ từ bên ngoài để tăng sức mạnh."
+example_image = "baoloan.svg"
+example_alt = "Hai giai đoạn của bạo loạn lật đổ"
+
+[[questions]]
+id = "tn-24"
+type = "multiple_choice"
+prompt = "Khi bạo loạn xảy ra, cách xử lí đúng là"
+options = ["kéo dài thời gian để thăm dò", "chờ bạo loạn tự lắng xuống rồi mới bắt đầu xử lí", "kiên quyết, linh hoạt, nhanh chóng, đúng đối tượng", "xử phạt như nhau mọi người có mặt"]
+answer = 2
+time = 30
+hint = "Mục tiêu là không để lan rộng, kéo dài."
+guide = "Xử lí đúng đối tượng, nhất là kẻ cầm đầu, vì nhiều người chỉ bị lôi kéo, cưỡng ép."
+example_image = "giaiphap.svg"
+example_alt = "Giải pháp phòng, chống"
+
+[[questions]]
+id = "tn-25"
+type = "multiple_choice"
+prompt = "\"Miễn nhiễm\" và \"sức đề kháng\" của xã hội trong phòng, chống \"diễn biến hoà bình\" được tạo ra chủ yếu nhờ"
+options = ["hạn chế người dân dùng Internet", "tăng số ngày nghỉ lễ", "tuyên truyền, giáo dục", "tiêm chủng mở rộng"]
+answer = 2
+time = 30
+hint = "Đây là cách nói ẩn dụ về nhận thức."
+guide = "Hiểu đường lối, pháp luật thì người dân tự nhận ra và không tin luận điệu sai trái."
+example_image = "giaiphap.svg"
+example_alt = "Giải pháp phòng, chống"
+
+[[questions]]
+id = "tn-26"
+type = "multiple_choice"
+prompt = "Bạn em thường \"LIKE\" và chia sẻ bài viết mà không đọc. Trong đó có bài xuyên tạc lịch sử Việt Nam. Em nên làm gì?"
+options = ["Lập nhóm để công kích bạn trên mạng", "Chia sẻ lại bài đó kèm lời chê để mọi người cùng biết mà tránh", "Giải thích cho bạn, khuyên bạn gỡ bài và kiểm chứng trước khi chia sẻ", "Im lặng vì đó là quyền riêng của bạn"]
+answer = 2
+time = 40
+hint = "Chọn cách vừa giúp bạn vừa ngăn tin xấu lan đi."
+guide = "Chia sẻ kèm lời chê vẫn làm bài lan rộng. Công kích bạn không giúp sửa hành vi."
+example_image = "hs4.svg"
+example_alt = "Học sinh làm gì? (Bài 4)"
+
+[[questions]]
+id = "tn-27"
+type = "multiple_choice"
+prompt = "Giải pháp nào góp phần củng cố niềm tin, làm mất chỗ dựa của các luận điệu kích động?"
+options = ["Giảm bớt các trường học", "Đóng cửa, không giao lưu, hợp tác với nước ngoài", "Ngừng mọi hoạt động tôn giáo", "Nâng cao đời sống nhân dân, chống tham nhũng, lãng phí"]
+answer = 3
+time = 30
+hint = "Kẻ xấu thường khai thác khó khăn trong đời sống."
+guide = "SGK: nâng cao đời sống vật chất, tinh thần, thực hành tiết kiệm, chống tham nhũng, xoá đói giảm nghèo."
+example_image = "giaiphap.svg"
+example_alt = "Giải pháp phòng, chống"
+
+[[questions]]
+id = "tn-28"
+type = "multiple_choice"
+prompt = "Lực lượng vũ trang ở địa phương gồm bao nhiêu thành phần?"
+options = ["3", "6", "5", "4"]
+answer = 2
+time = 30
+hint = "Đếm: bộ đội địa phương, Biên phòng, dân quân tự vệ..."
+guide = "Bộ đội địa phương, Bộ đội Biên phòng, dân quân tự vệ, dự bị động viên, công an nhân dân."
+example_image = "tphan.svg"
+example_alt = "Năm lực lượng ở địa phương"
+
+[[questions]]
+id = "tn-29"
+type = "multiple_choice"
+prompt = "Lực lượng nào chuyên trách quản lí, bảo vệ biên giới quốc gia?"
+options = ["Dân quân tự vệ", "Bộ đội Biên phòng", "Bộ đội địa phương", "Dự bị động viên"]
+answer = 1
+time = 30
+hint = "Tên lực lượng nói rõ nhiệm vụ."
+guide = "Bộ đội Biên phòng là thành phần của Quân đội nhân dân, nòng cốt, chuyên trách bảo vệ biên giới."
+example_image = "tphan.svg"
+example_alt = "Năm lực lượng ở địa phương"
+
+[[questions]]
+id = "tn-30"
+type = "multiple_choice"
+prompt = "Truyền thống \"độc lập tự chủ, tự lực, tự cường\" thể hiện ở phương châm nào?"
+options = ["Tự lực cánh sinh, dựa vào sức mình là chính", "Tránh mọi cuộc đối đầu với địch", "Chờ viện trợ rồi mới đánh", "Chỉ đánh khi có bộ đội chủ lực đi cùng"]
+answer = 0
+time = 30
+hint = "\"Đem sức ta mà giải phóng cho ta\"."
+guide = "SGK: dựa vào sức mình là chính, phát huy sức mạnh tại chỗ, chủ động đánh địch."
+example_image = "tthong.svg"
+example_alt = "Năm truyền thống"
+
+[[questions]]
+id = "tn-31"
+type = "multiple_choice"
+prompt = "\"Hũ gạo kháng chiến\" nói lên điều gì?"
+options = ["Địch cấp gạo cho dân làng", "Nhà nước thu thuế bằng gạo", "Nhân dân góp lương thực nuôi bộ đội", "Bộ đội bán gạo cho nhân dân"]
+answer = 2
+time = 30
+hint = "Ai góp, ai nhận?"
+guide = "Nhân dân chắt chiu góp gạo, gửi áo ấm, đào hầm nuôi giấu bộ đội, thể hiện tình quân dân."
+example_image = "quandan.svg"
+example_alt = "Quân dân gắn bó"
+
+[[questions]]
+id = "tn-32"
+type = "multiple_choice"
+prompt = "Mẹ Nguyễn Thị Suốt được biết đến với việc"
+options = ["mở trường học trong vùng địch", "lập xưởng quân giới ở Phú Yên", "chèo đò đưa bộ đội qua sông Nhật Lệ", "chỉ huy trận địa pháo ở Thủ đô"]
+answer = 2
+time = 30
+hint = "Hình ảnh gắn với con sông ở Quảng Bình."
+guide = "Trong kháng chiến chống Mỹ, mẹ Suốt chèo đò chở bộ đội qua sông Nhật Lệ dưới bom đạn."
+example_image = "quandan.svg"
+example_alt = "Quân dân gắn bó"
+
+[[questions]]
+id = "tn-33"
+type = "multiple_choice"
+prompt = "Phương châm \"bốn tại chỗ\" trong nghệ thuật quân sự địa phương gồm"
+options = ["lương thực, y tế, giáo dục, văn hoá tại chỗ", "tuyển quân, huấn luyện, chiến đấu, khen thưởng tại chỗ", "chỉ huy, lực lượng, phương tiện, hậu cần tại chỗ", "chỉ huy, lực lượng, vũ khí, ngoại giao tại chỗ"]
+answer = 2
+time = 40
+hint = "Người chỉ huy, người làm, đồ dùng và nguồn cung."
+guide = "Bốn tại chỗ: chỉ huy, lực lượng, phương tiện, hậu cần. Không có \"ngoại giao tại chỗ\"."
+example_image = "taicho.svg"
+example_alt = "Phương châm bốn tại chỗ"
+
+[[questions]]
+id = "tn-34"
+type = "multiple_choice"
+prompt = "Sở trường của lực lượng vũ trang địa phương là cách đánh"
+options = ["du kích", "không chiến", "đánh lớn bằng xe tăng", "trận địa chiến dài ngày"]
+answer = 0
+time = 30
+hint = "Lấy ít địch nhiều, đánh nhanh, rút nhanh."
+guide = "SGK: đánh du kích, bí mật bất ngờ, cơ động linh hoạt, đánh nhanh, rút nhanh."
+example_image = "nthuat.svg"
+example_alt = "Năm nét nghệ thuật quân sự"
+
+[[questions]]
+id = "tn-35"
+type = "multiple_choice"
+prompt = "Vì sao lực lượng vũ trang địa phương khai thác tốt địa hình để đánh địch?"
+options = ["Vì họ rất thông thạo địa hình ở địa bàn của mình", "Vì họ được trang bị bản đồ vệ tinh hiện đại hơn", "Vì địch đã rút khỏi địa bàn", "Vì địa hình nước ta bằng phẳng"]
+answer = 0
+time = 30
+hint = "Họ là người sống ở đó."
+guide = "Người địa phương nắm rõ địa hình, thời tiết nên lập được công sự, hầm, hào, địa đạo."
+example_image = "nthuat.svg"
+example_alt = "Năm nét nghệ thuật quân sự"
+
+[[questions]]
+id = "tn-36"
+type = "multiple_choice"
+prompt = "Hoạt động nào của lực lượng địa phương trực tiếp giúp bộ đội chủ lực trước trận đánh?"
+options = ["Tổ chức thi tuyển sinh quân sự", "Phong quân hàm cho chiến sĩ", "Kí hiệp định với địch", "Cung cấp tin về địch và dẫn đường"]
+answer = 3
+time = 30
+hint = "Người tại chỗ biết điều gì mà quân chủ lực chưa biết?"
+guide = "SGK: thường xuyên cung cấp thông tin về địch, dẫn đường, tiếp tế lương thực, vận chuyển đạn dược."
+example_image = "phoihop.svg"
+example_alt = "Địa phương phối hợp với bộ đội chủ lực"
+
+[[questions]]
+id = "tn-37"
+type = "multiple_choice"
+prompt = "Câu nào diễn tả đúng tư tưởng tiến công của lực lượng vũ trang địa phương?"
+options = ["Lấy tiến công là chính, kết hợp phòng ngự chủ động", "Rút lui liên tục để giữ lực lượng", "Chỉ tiến công khi quân số đông hơn địch", "Chỉ phòng ngự, không bao giờ tiến công"]
+answer = 0
+time = 30
+hint = "Tìm câu có cả \"chủ động\"."
+guide = "SGK: lấy hành động tiến công là chính, kết hợp với phòng ngự chủ động, kiên cường bám trụ."
+example_image = "nthuat.svg"
+example_alt = "Năm nét nghệ thuật quân sự"
+
+[[questions]]
+id = "tn-38"
+type = "multiple_choice"
+prompt = "Công trình nào ghi nhận sự hi sinh của lực lượng vũ trang địa phương?"
+options = ["Nghĩa trang liệt sĩ", "Nhà máy thuỷ điện", "Sân vận động", "Trung tâm thương mại"]
+answer = 0
+time = 30
+hint = "Nơi người dân đến thắp hương tri ân."
+guide = "SGK nêu: nghĩa trang liệt sĩ, tượng đài, đền thờ, nhà tưởng niệm."
+example_image = "timhieu.svg"
+example_alt = "Tìm hiểu truyền thống địa phương"
+
+[[questions]]
+id = "tn-39"
+type = "multiple_choice"
+prompt = "An cho rằng thời bình không cần tìm hiểu truyền thống chiến đấu của địa phương. Ý kiến nào hợp lí nhất?"
+options = ["An đúng, vì chỉ nên học khoa học hiện đại", "An sai, vì tìm hiểu truyền thống là trách nhiệm và giúp ta biết ơn, tự hào", "An sai, vì truyền thống là môn duy nhất cần học", "An đúng, vì truyền thống chiến đấu chỉ có ích khi đất nước có chiến tranh"]
+answer = 1
+time = 40
+hint = "Hiện đại và truyền thống có loại trừ nhau không?"
+guide = "Tìm hiểu truyền thống là trách nhiệm, niềm tự hào của mỗi người và không cản trở việc học kiến thức mới."
+example_image = "hs5.svg"
+example_alt = "Học sinh làm gì? (Bài 5)"
+
+[[questions]]
+id = "tn-40"
+type = "multiple_choice"
+prompt = "Thấy một trang mạng bôi nhọ lịch sử quê hương, học sinh nên"
+options = ["chia sẻ trang đó thật rộng rãi cho nhiều người biết", "kịp thời phản ánh với nhà trường, chính quyền địa phương", "dùng lời lẽ tục tĩu để đáp trả", "bỏ qua vì không liên quan đến mình"]
+answer = 1
+time = 30
+hint = "Ai có thẩm quyền xử lí?"
+guide = "SGK: kịp thời phản ánh hành vi bôi nhọ, xuyên tạc với nhà trường, chính quyền địa phương."
+example_image = "hs5.svg"
+example_alt = "Học sinh làm gì? (Bài 5)"
