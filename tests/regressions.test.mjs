@@ -80,3 +80,13 @@ test('Vietnamese meme captions do not wrap', () => {
   const url = memeUrl({ lang: 'vi', t: 'drake', text: ['Đọc kỹ đề', 'Bấm trong {sec} giây'] }, { sec: 7 });
   assert.ok(url.includes('font=notosans') && url.includes('%C2%A07%C2%A0'), 'bug: memegen.link cuts off the second line of wrapped Noto Sans text');
 });
+
+test('a half-finished test keeps its place when questions are replaced', async () => {
+  const { newSession, loadSession, saveSession } = await import('../web/src/game/session.js');
+  const make = (...ids) => ({ slug: 'why-session', questions: ids.map((id) => ({ id, kind: 'graded', pinned: true })) });
+  const s = newSession(make('a', 'b', 'c', 'd'));
+  saveSession({ ...s, i: 2, score: 900 });
+  const r = loadSession(make('a', 'c', 'd', 'e'));
+  assert.deepEqual([r?.order, r?.i, r?.score], [['a', 'c', 'd', 'e'], 1, 900],
+    'Why: replacing 2 GDQP-AN questions (2026-12-28) would have sent every student who was partway through back to question 1. Removed questions drop out, new ones come last.');
+});

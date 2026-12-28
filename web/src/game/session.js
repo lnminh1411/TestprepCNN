@@ -60,8 +60,14 @@ export function newSession(test, only = null) {
 export const saveSession = (s) => save(`session:${s.slug}`, s);
 export function loadSession(test) {
   const s = load(`session:${test.slug}`);
-  // The test file may have changed since: only resume when every question still exists.
-  return s?.order?.every((id) => test.questions.some((q) => q.id === id)) ? s : null;
+  if (!s?.order) return null;
+  const ids = test.questions.map((q) => q.id);
+  const exists = (id) => ids.includes(id);
+  if (s.order.every(exists)) return s;
+  // The test file changed since: keep the student's place, drop removed questions, ask new ones last.
+  const played = s.order.slice(0, s.i).filter(exists);
+  const left = [...s.order.slice(s.i).filter(exists), ...(s.redo ? [] : ids.filter((id) => !s.order.includes(id)))];
+  return left.length ? { ...s, order: [...played, ...left], i: played.length } : null;
 }
 export const dropSession = (slug) => remove(`session:${slug}`);
 
