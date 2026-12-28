@@ -3,6 +3,7 @@ import { h } from './lib/dom.js';
 import { leave } from './lib/motion.js';
 import { initTheme } from './lib/theme.js';
 import { home } from './screens/home.js';
+import { outdated } from './lib/outdated.js';
 
 initTheme();
 const app = document.getElementById('app');
@@ -25,8 +26,9 @@ async function route() {
       if (mine !== turn) return;
       done = await openTest(root, slug, screen);
     } catch (e) {
-      // Offline, or the site was updated while this page was open
       console.error(e);
+      if (await outdated()) return location.reload();
+      if (mine !== turn) return;
       root.append(h('main m-auto p-6 text-center', null, h('h1', null, 'Không mở được đề này'), h('p my-4', null, 'Kiểm tra mạng rồi tải lại trang.'),
         h('div flex justify-center gap-2', null, h('button btn btn-accent', { type: 'button', onclick: () => location.reload() }, 'Tải lại'), h('a btn', { href: '#/' }, 'Về trang chủ'))));
     }
