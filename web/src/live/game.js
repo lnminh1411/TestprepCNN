@@ -61,10 +61,22 @@ export function liveGame(link, test, room, lobby) {
     rank.replaceChildren(icon('trophy'), row ? `${row.rank}/${last.total}` : '');
     top.update(last.rows);
     table?.update(last.rows);
+    pause(!last.open);
     const { score } = link.me() ?? s;
     if (score !== s.score) { s.score = score; redraw(); }
   };
   link.on.event = (e) => paused(() => suffer(e));
+  let cover = null;
+  function pause(yes) {
+    if (yes && !cover) {
+      pauses++;
+      document.body.append(cover = h('div fade fixed inset-0 z-[95] flex flex-col items-center justify-center gap-3 bg-solid p-4 text-center', { role: 'status' }, h('h1', null, 'Host đang tạm dừng'), h('p text-text-2', null, 'Bài được giữ nguyên, thời gian không tính.')));
+    } else if (!yes && cover) {
+      pauses--;
+      cover.remove();
+      cover = null;
+    }
+  }
   let offline = null;
   link.on.offline = (yes) => {
     if (yes && !offline) document.body.append(offline = h('p fixed inset-x-0 top-14 z-[90] mx-auto w-fit rounded bg-bad-bg px-3 py-1 text-bad', { role: 'status' }, 'Mất mạng, đang kết nối lại. Bài vẫn được lưu.'));
@@ -169,6 +181,7 @@ export function liveGame(link, test, room, lobby) {
     close() {
       this.keep();
       offline?.remove();
+      cover?.remove();
       link.close();
     },
   };

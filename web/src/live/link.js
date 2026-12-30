@@ -2,7 +2,7 @@ import { liveCall } from '../lib/api.js';
 import { load, save } from '../lib/store.js';
 import { answerQuestion } from '../game/live.js';
 
-const POLL_MS = 3000, HIDDEN_MS = 12_000, LOCKED_MS = 20_000, RETRY_MS = 1500;
+const POLL_MS = 3000, HIDDEN_MS = 12_000, RETRY_MS = 1500;
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
 /**
@@ -15,11 +15,10 @@ export function connect(room, questionAt) {
   const kept = { queue: [], since: null, ...load(key, {}) };
   const store = () => save(key, kept);
   const on = { change() {}, event() {}, offline() {} };
-  let last = null, closed = false, timer = null, pumping = null, offset = 0;
+  let last = null, closed = false, timer = null, pumping = null;
 
   function take(reply) {
     if (!reply?.rows) return;
-    offset = reply.now - Date.now();
     const old = last?.me && reply.me && reply.me.v < last.me.v; // overtaken by a later reply
     last = old ? { ...reply, me: last.me } : reply;
     const since = kept.since;
@@ -38,9 +37,12 @@ export function connect(room, questionAt) {
   async function insist(action, body, tries = Infinity) {
     for (let n = 1; !closed; n++) {
       const reply = await call(action, body);
-      if (reply && reply.error !== 'server') { on.offline(false); return reply; }
+      if (reply?.error === 'paused') { // nothing is lost, it goes on when the host does
+        on.offline(false);
+        if (last.open) { last.open = false; on.change(); }
+      } else if (reply && reply.error !== 'server') { on.offline(false); return reply; }
       if (n >= tries) return null;
-      if (n > 1) on.offline(true);
+      if (n > 1 && reply?.error !== 'paused') on.offline(true);
       await wait(RETRY_MS);
     }
     return null;
@@ -63,15 +65,13 @@ export function connect(room, questionAt) {
     if (!kept.queue.length) on.offline(!(await call('state')) && last !== null);
     if (closed) return;
     clearTimeout(timer);
-    const locked = last && !last.open;
-    timer = setTimeout(poll, locked ? Math.min(LOCKED_MS, Math.max(300, last.opens - Date.now() - offset + Math.random() * 800)) : document.hidden ? HIDDEN_MS : POLL_MS);
+    timer = setTimeout(poll, document.hidden ? HIDDEN_MS : POLL_MS);
   }
   const wake = () => { if (!document.hidden && !closed) poll(); };
   document.addEventListener('visibilitychange', wake);
 
   return {
-    on, kept, store, idle, insist, poll,
-    now: () => Date.now() + offset,
+    on, kept, call, store, idle, insist, poll,
     last: () => last,
     /** { name, score, state } with the waiting answers counted, or null before joining. */
     me() {

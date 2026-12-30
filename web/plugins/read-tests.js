@@ -30,10 +30,10 @@ export function readTests(dir) {
       .map((t) => ({ slug: t.slug, title: t.title, subject: t.subject, count: t.questions.filter((q) => q.kind !== 'content').length })),
     subjects: s.subjects ?? [],
     comingSoon: s.coming_soon ?? [],
-    live: s.live ? { ...s.live, opens: new Date(s.live.opens).getTime() } : null,
+    live: s.live ?? null,
   }));
   for (const s of sections) if (s.subjects !== undefined && !Array.isArray(s.subjects)) errors.push(`catalog.toml: "subjects" of section "${s.title}" must be a list, like ["Hóa học 12"]`);
-  for (const { live } of catalog) if (live && !(live.test in tests && live.opens && live.questions === tests[live.test].questions.length)) errors.push(`catalog.toml: live game "${live.title}" needs "opens", a "test" folder that exists and its number of "questions"`);
+  for (const { live } of catalog) if (live && !(live.test in tests && live.questions === tests[live.test].questions.length)) errors.push(`catalog.toml: live game "${live.title}" needs a "test" folder that exists and its number of "questions"`);
   for (const t of Object.values(tests)) {
     const section = sections.find((s) => s.title === t.section);
     if (!section) errors.push(`${t.slug}: section "${t.section}" is not in catalog.toml`);

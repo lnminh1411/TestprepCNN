@@ -49,6 +49,12 @@ CREATE TABLE IF NOT EXISTS live_players (
   PRIMARY KEY (room, browser)
 );
 
+CREATE TABLE IF NOT EXISTS live_rooms (
+  room text PRIMARY KEY,
+  open boolean NOT NULL,
+  changed_at timestamptz NOT NULL DEFAULT now()
+);
+
 CREATE TABLE IF NOT EXISTS live_events (
   id bigserial PRIMARY KEY,
   room text NOT NULL,

@@ -11,6 +11,6 @@ export const findQuestion = (test, id) => questions.get(`${test}/${id}`);
 /** Null for an unknown test. */
 export const topScore = (slug) => (Object.hasOwn(tests, slug) ? maxScore(tests[slug].questions.filter((q) => q.kind === 'graded').length) : null);
 
-/** The live games: { title, test, questions, opens, preview }, see catalog.toml. */
+/** The live games: { title, test, questions, preview }, see catalog.toml. */
 export const lives = catalog.map((s) => s.live).filter(Boolean);
 export const questionsOf = (slug) => tests[slug].questions;

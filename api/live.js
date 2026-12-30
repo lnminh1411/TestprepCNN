@@ -1,16 +1,18 @@
-import { createHash } from 'node:crypto';
+import { createHash, timingSafeEqual } from 'node:crypto';
 import { answerQuestion, boxDue, openBox, newState, orderOf, spend, stealFrom } from '../web/src/game/live.js';
 import { handler } from './_lib/body.js';
 import { db } from './_lib/db.js';
 import { preflight } from './_lib/http.js';
 import { findQuestion, lives, questionsOf } from './_lib/questions.js';
 
-// One live game per catalog entry. Its room is the test's slug. The test room has a secret key as its name and is always open.
-const sha = (text) => createHash('sha256').update(text).digest('hex');
+// One live game per catalog entry. Its room is the test's slug. The test room has a secret key as its name.
+// Players may join at any time, but only the host's password (LIVE_HOST_PASSWORD) starts or pauses the game.
+const digest = (text) => createHash('sha256').update(text).digest();
+const sha = (text) => digest(text).toString('hex');
+const isHost = (password) => Boolean(process.env.LIVE_HOST_PASSWORD) && typeof password === 'string' && timingSafeEqual(digest(password), digest(process.env.LIVE_HOST_PASSWORD));
 function findRoom(room) {
   for (const live of lives) {
-    if (room === live.test) return { live, open: Date.now() >= live.opens };
-    if (live.preview && sha(room) === live.preview) return { live, open: true };
+    if (room === live.test || (live.preview && sha(room) === live.preview)) return live;
   }
   return null;
 }
@@ -37,7 +39,7 @@ async function change(sql, room, browser, total, step) {
 
 /** Everything the page needs. Marks the player as present. `since`: last event the page has shown. */
 async function snapshot(sql, room, browser, since) {
-  const [, [me], rows, events] = await sql.transaction([
+  const [, [me], rows, events, [game]] = await sql.transaction([
     sql`UPDATE live_players SET seen_at = now() WHERE room = ${room} AND browser = ${browser} AND seen_at < now() - interval '8 seconds'`,
     readMe(sql, room, browser),
     sql`SELECT name, score::float8 AS score, (state->>'i')::int AS i, done, browser = ${browser} AS me, rank() OVER (ORDER BY score DESC)::int AS rank, count(*) OVER ()::int AS total
@@ -45,9 +47,10 @@ async function snapshot(sql, room, browser, since) {
     since === null
       ? sql`SELECT coalesce(max(id), 0)::float8 AS id, NULL AS kind, NULL AS data FROM live_events WHERE room = ${room}`
       : sql`SELECT id::float8 AS id, kind, data FROM live_events WHERE room = ${room} AND browser = ${browser} AND id > ${since} ORDER BY id LIMIT 20`,
+    sql`SELECT open FROM live_rooms WHERE room = ${room}`,
   ]);
   return {
-    now: Date.now(), me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
+    open: game?.open ?? false, me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
     last: events.at(-1)?.id ?? since, events: events.filter((e) => e.kind),
   };
 }
@@ -93,24 +96,32 @@ async function act(sql, room, browser, kind, rid) {
 export const OPTIONS = preflight;
 
 /**
- * Body { browser, room, action, since? }. Every reply is a snapshot: { now, opens, open, me, total, rows, last, events }.
- * join | state | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid }
+ * Body { browser, room, action, since? }. Every reply is a snapshot: { open, me, total, rows, last, events }.
+ * join | state | host { password, open? } | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid }
  * All actions may be sent again after a lost reply, they count once.
  */
 export const POST = handler(async ({ browser, room, action, since, ...body }, { ok, fail }) => {
-  const found = typeof room === 'string' && room.length <= 64 ? findRoom(room) : null;
-  if (!found) return fail(404, 'not_found');
-  const { live, open } = found;
-  const info = { opens: live.opens, open };
-  if (!open) return action === 'state' ? ok({ ...info, now: Date.now(), me: null, total: 0, rows: [], last: null, events: [] }) : fail(423, 'locked');
+  const live = typeof room === 'string' && room.length <= 64 ? findRoom(room) : null;
+  if (!live) return fail(404, 'not_found');
   const sql = db();
   const total = questionsOf(live.test).length;
   let extra = {};
+
+  if (['answer', 'box', 'steal', 'shake'].includes(action)) {
+    const [game] = await sql`SELECT open FROM live_rooms WHERE room = ${room}`;
+    if (!game?.open) return fail(423, 'paused');
+  }
 
   if (action === 'join') {
     const rows = await sql`INSERT INTO live_players (room, browser, name, state) SELECT ${room}, browser, name, ${JSON.stringify(newState())}::jsonb FROM players WHERE browser = ${browser}
       ON CONFLICT (room, browser) DO UPDATE SET name = excluded.name, seen_at = now() RETURNING 1`;
     if (!rows.length) return fail(409, 'no_name');
+  } else if (action === 'host') {
+    if (!isHost(body.password)) {
+      await new Promise((done) => setTimeout(done, 700)); // slows down guessing
+      return fail(403, 'password');
+    }
+    if (typeof body.open === 'boolean') await sql`INSERT INTO live_rooms (room, open) VALUES (${room}, ${body.open}) ON CONFLICT (room) DO UPDATE SET open = excluded.open, changed_at = now()`;
   } else if (action === 'answer') {
     const i = body.i, share = num(body.share, 1), ms = num(body.ms, 1e7);
     if (!Number.isInteger(i) || share === null || ms === null || (body.power != null && typeof body.power !== 'string')) return fail(400, 'invalid');
@@ -137,5 +148,5 @@ export const POST = handler(async ({ browser, room, action, since, ...body }, { 
 
   if (extra.error === 'not_joined') return fail(409, 'not_joined');
   const reply = await snapshot(sql, room, browser, Number.isFinite(since) ? since : null);
-  return ok({ ...info, ...reply, ...(extra.error && { error: extra.error }), ...(extra.act && { act: extra.act }) });
+  return ok({ ...reply, ...(extra.error && { error: extra.error }), ...(extra.act && { act: extra.act }) });
 });

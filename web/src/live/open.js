@@ -23,6 +23,6 @@ export async function openLive(root, parts) {
   const link = connect(room, (i) => byId.get(order[i]));
   await link.poll();
   if (!link.last()) { link.close(); throw new Error('live server unreachable'); }
-  if (!link.last().me || link.last().me.done) { link.close(); location.replace(base); return null; }
+  if (!link.last().open || !link.last().me || link.last().me.done) { link.close(); location.replace(base); return null; }
   return play(root, test, liveGame(link, test, room, base));
 }

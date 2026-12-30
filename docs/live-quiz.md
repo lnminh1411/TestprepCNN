@@ -1,6 +1,6 @@
 # Live Quiz
 
-One game that everyone plays at the same time, at `#/live`. There is no host. The page opens by itself at the set time, each player answers at their own speed, and the ranking updates every 3 seconds. Someone who joins late starts from question 1.
+One game that everyone plays at the same time, at `#/live`. Students join a waiting room, and the game starts for all of them within 3 seconds of the host pressing the button. Each player then answers at their own speed, and the ranking updates every 3 seconds. Someone who joins late starts from question 1.
 
 ## Set up a game
 
@@ -11,15 +11,20 @@ In `web/public/tests/catalog.toml`, under a section:
 title = "Từ vựng: Practice Test 6"
 questions = 150                       # must match the test
 test = "live-tu-vung-6"               # folder in web/public/tests
-opens = 2026-12-31T13:00:00+07:00
 preview = "<SHA-256 of the test room key>"
 ```
 
 The number of questions should be a multiple of 10, because a round is 10 questions. The test folder is a normal test (`docs/test-format.md`) with the live section's title as its `section`. It cannot be opened as a solo test.
 
-The server refuses to let anyone join before `opens`. To open earlier or later, change `opens` and push.
+## Host
 
-The test room is `#/live/<key>`. The key starts with `x-`, and `node -e "console.log(require('crypto').createHash('sha256').update('x-...').digest('hex'))"` gives the hash for `preview`. The test room is always open and has its own ranking.
+Press "Host" on the `#/live` page, enter the password, then "Bắt đầu cho cả phòng". The same button pauses the game: every screen is covered, thinking time stops and answers are kept. The host does not have to play.
+
+The password is the environment variable `LIVE_HOST_PASSWORD` on Vercel. After changing it, redeploy.
+
+## Test room
+
+The test room is `#/live/<key>`. The key starts with `x-`, and `node -e "console.log(require('crypto').createHash('sha256').update('x-...').digest('hex'))"` gives the hash for `preview`. It has its own ranking and its own start button, with the same password.
 
 The site and this repository are public, so a curious student can read the questions before the game.
 

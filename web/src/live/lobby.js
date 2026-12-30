@@ -9,7 +9,6 @@ import { nameForm } from '../screens/board.js';
 import { footer, header, soundToggles } from '../screens/chrome.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
 import { connect } from './link.js';
-import { countdown, openingTime } from './clock.js';
 import { suffer } from './game.js';
 import { ranking } from './ranking.js';
 
@@ -19,12 +18,12 @@ export function lobby(root, live, room, base) {
   const top = ranking({ total: live.questions });
   const actions = h('div mt-5');
   const count = h('span caption');
-  let shown = null, tick = null, result = null;
+  let shown = null, result = null, waited = false;
 
   const start = async (button) => {
     button.disabled = true;
     const error = await link.join();
-    if (!error) { location.hash = `${base}/play`; return; }
+    if (!error) { if (link.last().open) location.hash = `${base}/play`; else update(); return; }
     button.disabled = false;
     if (error === 'no_name') return draw('name');
     actions.querySelector('[role=status]').textContent = 'Chưa vào được. Kiểm tra mạng rồi bấm lại.';
@@ -35,22 +34,17 @@ export function lobby(root, live, room, base) {
   };
   const askName = () => h('div card rise p-4', null, nameForm({ label: 'Tiếp tục', onDone: () => { shown = null; update(); } }));
 
-  /** view: locked | name | ready | playing | done | wait */
+  /** view: name | ready | waiting | playing | done | wait. waiting: joined, the host has not started yet. */
   function draw(view) {
     if (view === shown) return;
     shown = view;
-    clearInterval(tick);
     const name = link.last()?.me?.name ?? load('name');
     const me = link.last()?.me;
     const row = link.last()?.rows.find((r) => r.me);
     resize(actions, () => {
-      if (view === 'locked') {
-        const clock = h('p text-center text-5xl font-bold tabular-nums');
-        const write = () => { clock.textContent = countdown(live.opens - link.now()); };
-        write();
-        tick = setInterval(write, 250);
-        actions.replaceChildren(h('div card flex flex-col gap-3 p-6', null, h('p flex items-center justify-center gap-2 font-semibold', null, icon('lock_closed'), `Mở lúc ${openingTime(live.opens)}`), clock,
-          h('p text-center text-text-2', null, 'Để nguyên trang này, đến giờ sẽ tự mở.')), load('name') ? '' : h('div mt-4', null, askName()));
+      if (view === 'waiting') {
+        actions.replaceChildren(h('div card rise p-6 text-center', { role: 'status' }, h('h2', null, 'Chờ host bắt đầu'), h('p mt-2', null, 'Bạn đã vào phòng với tên ', h('strong', null, name), '.'),
+          h('p mt-1 text-text-2', null, 'Để nguyên trang này, game sẽ tự bắt đầu.')));
       } else if (view === 'name') actions.replaceChildren(askName());
       else if (view === 'done') {
         const pct = Math.round((100 * me.state.shares) / live.questions);
@@ -62,7 +56,7 @@ export function lobby(root, live, room, base) {
         actions.replaceChildren(
           h('p fade mb-3 flex flex-wrap items-center gap-2', null, h('span', null, 'Chơi với tên ', h('strong', null, name)),
             view === 'ready' && h('button btn btn-subtle', { type: 'button', onclick: () => draw('name') }, 'Đổi tên')),
-          startButton(view === 'playing' ? `Chơi tiếp từ câu ${me.state.i + 1}/${live.questions}` : 'Vào chơi'), h('p mt-2 text-bad empty:hidden', { role: 'status' }));
+          startButton(view === 'playing' ? `Chơi tiếp từ câu ${me.state.i + 1}/${live.questions}` : 'Vào phòng'), h('p mt-2 text-bad empty:hidden', { role: 'status' }));
       }
     });
   }
@@ -72,7 +66,9 @@ export function lobby(root, live, room, base) {
     if (!last) return draw('wait');
     top.update(last.rows);
     count.textContent = last.total ? `${last.total} người` : '';
-    if (!last.open) return draw('locked');
+    drawHost();
+    if (last.open && waited && last.me && !last.me.done) { location.hash = `${base}/play`; return; }
+    waited = !last.open && Boolean(last.me);
     if (shown === 'name' && load('name') && !last.me) return; // the player is changing the name
     if (last.me?.done) { // drawn again only for a new score or place
       const now = `${last.me.score}/${last.rows.find((r) => r.me).rank}/${last.total}`;
@@ -80,7 +76,39 @@ export function lobby(root, live, room, base) {
       result = now;
       return draw('done');
     }
-    draw(!load('name') && !last.me ? 'name' : last.me ? 'playing' : 'ready');
+    draw(!load('name') && !last.me ? 'name' : !last.me ? 'ready' : last.open ? 'playing' : 'waiting');
+  }
+
+  // Host controls. The password stays in this page's memory only.
+  const host = h('div mt-6');
+  let password = null;
+  const command = async (open, note) => {
+    const reply = await link.call('host', { password, open });
+    if (!reply?.rows && note) note.textContent = reply?.error === 'password' ? 'Sai mật khẩu.' : 'Chưa kết nối được. Thử lại nhé.';
+    return Boolean(reply?.rows);
+  };
+  const askPassword = () => {
+    const input = h('input field', { type: 'password', id: 'host-password', autocomplete: 'off' });
+    const note = h('p mt-2 text-bad empty:hidden', { role: 'status' });
+    resize(host, () => host.replaceChildren(h('form card rise p-4', { onsubmit: async (e) => {
+      e.preventDefault();
+      password = input.value;
+      if (await command(undefined, note)) { hostShown = null; drawHost(); } else password = null;
+    } }, h('label mb-2 block font-semibold', { for: 'host-password' }, 'Mật khẩu host'), h('div flex gap-2', null, input, h('button btn btn-accent min-h-12', { type: 'submit' }, 'Mở')), note)));
+    input.focus();
+  };
+  let hostShown = null;
+  function drawHost() {
+    const open = link.last()?.open;
+    if (password === null ? hostShown === 'button' : hostShown === open) return;
+    if (password === null) {
+      hostShown = 'button';
+      return host.replaceChildren(h('button btn btn-subtle', { type: 'button', onclick: askPassword }, 'Host'));
+    }
+    hostShown = open;
+    const note = h('p mt-2 text-bad empty:hidden', { role: 'status' });
+    const b = h('button', { type: 'button', class: `btn ${open ? '' : 'btn-accent'} min-h-12 w-full text-base`, onclick: async () => { b.disabled = true; await command(!open, note); b.disabled = false; } }, open ? 'Tạm dừng game' : 'Bắt đầu cho cả phòng');
+    resize(host, () => host.replaceChildren(h('div card p-4', null, h('p mb-3 font-semibold', null, open ? 'Host: game đang chạy' : 'Host: game chưa chạy'), b, note)));
   }
   link.on.change = update;
   link.on.event = suffer;
@@ -95,7 +123,7 @@ export function lobby(root, live, room, base) {
       h('p caption', null, 'Live Quiz'), h('h1', null, live.title),
       h('div grid gap-x-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr]', null,
         h('div min-w-0', null, actions,
-          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false }))),
+          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false })), host),
         h('section mt-6 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-5', null, h('div mb-3 flex items-baseline gap-3', null, h('h2', null, 'Bảng xếp hạng'), count), top.el),
         h('section card mt-6 min-w-0 self-start p-4', null, h('h2 mb-3', null, 'Luật chơi'), h('ul flex flex-col gap-3', null,
           rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Mỗi người có thứ tự câu riêng. Trả lời càng nhanh điểm càng cao.'),
@@ -104,5 +132,5 @@ export function lobby(root, live, room, base) {
           rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
           rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text))))),
     footer());
-  return () => { clearInterval(tick); link.close(); };
+  return () => link.close();
 }
