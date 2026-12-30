@@ -34,9 +34,9 @@ export function toggle(key, on, off, label) {
   draw();
   return btn;
 }
-export const soundToggles = ({ memes = true } = {}) => [
-  toggle('music', 'music_note_2', 'music_note_off_2', 'Nhạc'),
-  toggle('sound', 'speaker_2', 'speaker_mute', 'Hiệu ứng âm thanh'),
+export const soundToggles = ({ music = true, sound = true, memes = true } = {}) => [
+  music && toggle('music', 'music_note_2', 'music_note_off_2', 'Nhạc'),
+  sound && toggle('sound', 'speaker_2', 'speaker_mute', 'Hiệu ứng âm thanh'),
   memes && toggle('memes', 'emoji_laugh', 'dismiss_circle', 'Meme'),
 ];
 

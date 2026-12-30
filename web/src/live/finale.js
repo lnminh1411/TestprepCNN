@@ -29,9 +29,10 @@ export const isFresh = (last, now) => last.rows.length > 0 && now - last.ended <
 /**
  * Places 5 and 4, then the podium from third to first. rows: the final ranking. startAt and now() in server time, so that
  * the whole class sees it together. Someone who comes late gets the missed part without the show.
+ * tunes: plays the drum rolls and the victory tune, on the host's page only, not on 35 phones at once.
  * Returns close().
  */
-export function finale(root, { rows, total, ended, now, replay = false, onClose }) {
+export function finale(root, { rows, total, ended, now, replay = false, tunes, onClose }) {
   const startAt = replay ? now() + 600 : ended + LEAD;
   const { steps, end } = script(rows.length);
   const timers = [];
@@ -72,7 +73,7 @@ export function finale(root, { rows, total, ended, now, replay = false, onClose 
     if (!quiet) spoken.textContent = `Hạng ${place}: ${who(r)}, ${points(r.score)} điểm`;
     if (place > 3) {
       runners[place].classList.remove('invisible');
-      if (!quiet) { runners[place].classList.add('pop'); sound('right'); }
+      if (!quiet) { runners[place].classList.add('pop'); if (tunes) sound('right'); }
       return;
     }
     const { bar, label, score } = columns[place];
@@ -85,7 +86,7 @@ export function finale(root, { rows, total, ended, now, replay = false, onClose 
       label.animate([{ opacity: 0, scale: 0.4 }, { opacity: 0, scale: 0.4, offset: 0.4 }, { opacity: 1, scale: 1 }], { duration: 1000, easing: 'cubic-bezier(.2, 1.4, .4, 1)' });
     }
     roll(0, r.score, (n) => { score.textContent = points(n); }, 1200);
-    sound(place === 1 ? 'victory' : 'reveal');
+    if (tunes) sound(place === 1 ? 'victory' : 'reveal');
     burst(place === 1 ? 'finish' : 'streak');
     if (place === 1) for (const ms of [1500, 3000, 4500]) timers.push(setTimeout(() => burst('finish'), ms));
   }
@@ -114,7 +115,7 @@ export function finale(root, { rows, total, ended, now, replay = false, onClose 
   document.documentElement.style.overflow = 'hidden';
   document.addEventListener('keydown', onKey);
   el.focus({ preventScroll: true });
-  for (const { at, place, drums } of steps) plan(at, (quiet) => { if (place) reveal(place, quiet); else if (!quiet) sound(drums); });
+  for (const { at, place, drums } of steps) plan(at, (quiet) => { if (place) reveal(place, quiet); else if (!quiet && tunes) sound(drums); });
   plan(end, (quiet) => { ending.classList.remove('invisible'); if (!quiet) ending.classList.add('rise'); });
   return close;
 }

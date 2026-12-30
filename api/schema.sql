@@ -81,3 +81,4 @@ ALTER TABLE live_rooms ADD COLUMN IF NOT EXISTS round int NOT NULL DEFAULT 1;
 
 ALTER TABLE live_players ADD COLUMN IF NOT EXISTS vote int NOT NULL DEFAULT 0;
 ALTER TABLE live_rooms ADD COLUMN IF NOT EXISTS ended_at timestamptz;
+ALTER TABLE live_rooms ADD COLUMN IF NOT EXISTS rest boolean NOT NULL DEFAULT false; -- between two rounds, until the host goes on

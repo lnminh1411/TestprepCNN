@@ -20,7 +20,7 @@ The number of questions must be a multiple of 10, because a round is 10 question
 
 Press "Host" on the `#/live` page, enter the password, then "Bắt đầu cho cả phòng". The same button pauses the game: every screen is covered, thinking time stops and answers are kept. The host does not have to play. A reload of the same tab keeps the host signed in.
 
-The host page also shows how far the class is with the round, the live ranking and a log: who joined, used a powerup, opened a box, stole from or shook someone, or finished. "Kết thúc vòng này ngay" ends the round without a vote. Six buttons hit everyone who is still playing:
+The host page also shows how far the class is with the round, the live ranking and a log: who joined, used a powerup, opened a box, stole from or shook someone, or finished. "Kết thúc vòng này ngay" ends the round without a vote. After every round the class rests until the host presses "Bắt đầu vòng ...". Six buttons hit everyone who is still playing:
 
 - Thả powerup: one random powerup each, kept until used
 - Mất powerup: one powerup less
@@ -33,7 +33,7 @@ The password is the environment variable `LIVE_HOST_PASSWORD` on Vercel. After c
 "Kết thúc game, công bố top 5" (press it twice) stops the game for good and starts the podium on every page at the same time: places 5 and 4, then third, second and first. It can be watched again from the ranking. Until then only the host's page shows the ranking outside the game, players see it on their question page. "Mở lại game" undoes the end, with all points kept.
 
 ## Music
-The note button plays YouTube songs, and it is off until someone presses it. The waiting room has Kahoot's lobby music, a running game mixes Kahoot, Kevin MacLeod and V-pop. The lists are in `web/src/fun/songs.js`. The podium has its own drum roll and tune, which belong to the sound effects button.
+Only the host's page plays music. After the password it has a note button for YouTube songs, off until pressed. Students have no note button in the live game, so 35 phones do not play 35 songs. The waiting room has Kahoot's lobby music, a running game mixes Kahoot, Kevin MacLeod and V-pop. The lists are in `web/src/fun/songs.js`. The podium's drum roll and tune also play on the host's page only, and belong to its sound effects button.
 
 ## Test room
 
@@ -45,6 +45,7 @@ The site and this repository are public, so a curious student can read the quest
 
 - Everyone gets the same 10 questions in a round, each in their own order.
 - Whoever finishes a round opens a box and waits. When 2/3 of the players have finished, a big "Vote Skip" shows up for them and for the host. Votes from 1/3 of that 2/3 end the round: with 35 players, 24 must finish and 8 must vote. The others skip their remaining questions without points and also open a box. The round ends without a vote when everyone has finished.
+- Between two rounds the class rests. Boxes can be opened, but nobody can answer until the host starts the next round. There is no break after the last round.
 - Players who were not seen for 40 seconds are not counted, and nor is the host's own page.
 - Points per question are the same as in solo tests.
 - Every round starts with 3 new powerups. Unused ones from the last round are gone. All 12 have the same chance: the 9 from solo tests, "Cướp điểm", "Động đất" and "Khiên".

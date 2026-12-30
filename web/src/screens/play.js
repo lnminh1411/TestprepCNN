@@ -42,11 +42,11 @@ export function play(root, test, live = null) {
     h('header sticky top-0 z-10 bg-bg', null,
       h('div flex items-center gap-2 px-2 py-1 sm:gap-4 sm:px-4', null,
         h('a btn btn-subtle btn-icon', { href: home, 'aria-label': 'Thoát, bài làm được lưu lại', title: 'Thoát, bài làm được lưu lại' }, icon('dismiss')),
-        counter, live?.rank, h('div grow'), streak, score, soundToggles({ memes: !live })),
+        counter, live?.rank, h('div grow'), streak, score, soundToggles({ music: !live, memes: !live })),
       h('div h-1 bg-divider', { 'aria-hidden': 'true' }, progress)),
     h('main mx-auto flex w-full max-w-6xl grow flex-col gap-4 p-4 lg:flex-row', null, stage, side),
     dock);
-  const music = mountMusic(side, live?.songs);
+  const music = live ? { start() {}, stop() {}, duck() {}, destroy() {} } : mountMusic(side); // in a live game only the host's page plays music
   if (live) side.append(live.panel);
   music.start();
   // iPhones ignore volume changes from a page, so pause the music there.

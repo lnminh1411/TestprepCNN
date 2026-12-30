@@ -33,12 +33,13 @@ export function lobby(root, live, room, base) {
   const board = h('section mt-6 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-5', { hidden: true }, h('div mb-3 flex flex-wrap items-center gap-3', null, h('h2', null, 'Bảng xếp hạng'), count, again), top.el);
   const tunes = h('div mt-4 empty:hidden');
   const music = mountMusic(tunes, LOBBY_SONGS);
+  const note = h('span', { hidden: true }, soundToggles({ sound: false, memes: false })); // music is for the host's page, or every phone plays its own song
   let shown = null, result = null, waited = false, showing = null, seen = null; // seen: the end of game whose podium was shown
 
   function show(replay) {
     const { rows, total, ended } = link.last();
     music.stop(); // the podium brings its own music and covers the player
-    showing = finale(root, { rows, total, ended, replay, now: link.now, onClose() { showing = null; music.start(); board.scrollIntoView({ block: 'start' }); } });
+    showing = finale(root, { rows, total, ended, replay, now: link.now, tunes: Boolean(link.password), onClose() { showing = null; if (link.password) music.start(); board.scrollIntoView({ block: 'start' }); } });
   }
 
   const start = async (button) => {
@@ -122,12 +123,13 @@ export function lobby(root, live, room, base) {
   const rules = h('section card mt-6 min-w-0 self-start p-4', null, h('h2 mb-3', null, 'Luật chơi'), h('ul flex flex-col gap-3', null,
           rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Cả lớp làm cùng một vòng, thứ tự câu mỗi người một khác. 50 câu đầu là nghĩa của từ. Trả lời càng nhanh điểm càng cao.'),
           rule('fast_forward', 'Vote Skip', 'Xong vòng thì đợi cả lớp. Khi 2/3 lớp đã xong, các bạn đó được vote. Đủ 1/3 số phiếu thì ai chưa xong bị bỏ qua các câu còn lại, không có điểm.'),
+          rule('clock', 'Nghỉ giữa vòng', 'Hết vòng thì cả lớp nghỉ. Host bấm thì vòng sau mới bắt đầu.'),
           rule('wand', '3 powerup mới mỗi vòng', 'Sau 10 câu powerup được đổi mới, cái chưa dùng sẽ mất.'),
           rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể nhân từ ×0,5 đến ×3, hay gặp nhất là ×1,25. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
           rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
           rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text),
           rule('shield_checkmark', ALL_POWERUPS.shield.name, ALL_POWERUPS.shield.text)));
-  const host = hostDesk(link, live.questions, (on) => { rules.hidden = on; board.hidden = !on; });
+  const host = hostDesk(link, live.questions, (on) => { rules.hidden = on; board.hidden = !on; note.hidden = !on; if (on && !showing) music.start(); });
   link.on.change = update;
   link.on.event = suffer;
   draw('wait');
@@ -140,9 +142,8 @@ export function lobby(root, live, room, base) {
       h('p caption', null, 'Live Quiz'), h('h1', null, live.title),
       h('div grid gap-x-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr]', null,
         h('div min-w-0', null, vote, actions,
-          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false })), tunes, host.el),
+          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Âm thanh:'), note, soundToggles({ music: false, memes: false })), tunes, host.el),
         board, rules)),
     footer());
-  music.start();
   return () => { showing?.(); music.destroy(); link.close(); };
 }

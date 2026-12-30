@@ -38,6 +38,8 @@ export function orderOf(questions, room, browser) {
 
 /** A round opens for everyone at once. When 2/3 of the players have finished it, those may vote to skip the rest. */
 export const mayAnswer = (state, round) => state.i < round * ROUND;
+/** The last round that may be played. During the break before round n that is n - 1. */
+export const playable = ({ n, rest }) => (rest ? n - 1 : n);
 export function tally(players, finished, votes) {
   const need = Math.ceil((players * 2) / 3), votesNeed = Math.ceil(need / 3);
   const voting = players > 0 && finished >= need && finished < players;

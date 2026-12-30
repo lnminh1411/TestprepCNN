@@ -19,6 +19,7 @@ function describe({ name, kind, data }) {
   if (kind === 'shake') return ['phone_vibrate', `${name} rung màn hình của ${data.to}`];
   if (kind === 'shield') return ['shield_checkmark', `${name} bật khiên 45 giây`];
   if (kind === 'round') return ['fast_forward', `Hết vòng ${data.round}${data.skipped ? `, ${data.skipped} bạn bị bỏ qua phần còn lại` : ''}`];
+  if (kind === 'next') return ['play', `Host bắt đầu vòng ${data.round}`];
   if (kind === 'box') return ['gift', `${name} mở hộp: ${data.result === 'power' ? `thêm ${power(data.gained)}` : data.result === 'x1' ? 'không đổi gì' : `×${BOXES[data.result].times.toLocaleString('vi')}`}`];
   if (kind === 'start') return ['live', 'Host bắt đầu game'];
   if (kind === 'end') return ['flag', 'Host kết thúc game'];
@@ -35,7 +36,7 @@ export function hostDesk(link, total, onOpen) {
   const start = h('button btn min-h-12 w-full text-base', { type: 'button' });
   const drops = Object.entries(DROPS).map(([id, d]) => h('button btn h-auto min-h-12 justify-start py-2 text-left whitespace-normal', { type: 'button', title: d.text, onclick: (e) => send({ drop: id }, e.currentTarget) },
     icon(d.icon), h('span min-w-0', null, h('span block font-semibold', null, d.name), h('span caption block', null, d.text))));
-  const card = roundCard(link, total, { host: true });
+  const card = roundCard(link, total, { host: true, onNext: (next, button) => send({ next }, button) });
   const skip = h('button btn mt-3 min-h-12 w-full', { type: 'button', onclick: () => send({ skip: link.last().round.n }, skip) }, icon('fast_forward'), 'Kết thúc vòng này ngay');
   const end = h('button btn mt-3 min-h-12 w-full', { type: 'button' });
   let sure = null; // timer while the end button waits for the second press
@@ -68,7 +69,7 @@ export function hostDesk(link, total, onOpen) {
     end.replaceChildren(icon('flag'), sure ? 'Bấm lần nữa để kết thúc' : 'Kết thúc game, công bố top 5');
     end.classList.toggle('btn-accent', open && (over || Boolean(sure)));
     for (const b of drops) b.hidden = !open;
-    skip.hidden = !open || over;
+    skip.hidden = !open || over || round.rest;
     card.update();
     const fresh = lines.filter((l) => l.id > newest).reverse();
     for (const line of fresh) {

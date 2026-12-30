@@ -1,6 +1,6 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { ALL_POWERUPS } from '../web/src/game/powerups.js';
-import { answerQuestion, boxDue, DROPS, TAX, lateState, mayAnswer, openBox, orderOf, raiseShield, ROUND, spend, stealFrom, tally } from '../web/src/game/live.js';
+import { answerQuestion, boxDue, DROPS, TAX, lateState, mayAnswer, openBox, orderOf, playable, raiseShield, ROUND, spend, stealFrom, tally } from '../web/src/game/live.js';
 import { handler } from './_lib/body.js';
 import { db } from './_lib/db.js';
 import { preflight } from './_lib/http.js';
@@ -46,14 +46,14 @@ async function change(sql, room, browser, total, step) {
 
 /**
  * Ends the round when tally() says so or `force`: everyone who is not done with it skips the rest. A skipped question gives
- * no points. The same request from many players ends it once.
+ * no points. Then the class rests until the host starts the next round. The same request from many players ends it once.
  */
 async function endRound(sql, room, round, total, force) {
   const end = round * ROUND;
   const [, [{ ended }]] = await sql.transaction([
     sql`SELECT pg_advisory_xact_lock(hashtext(${room}))`, // same lock as steals
     sql`WITH next AS (
-        UPDATE live_rooms SET round = round + 1 WHERE room = ${room} AND round = ${round} AND open RETURNING room
+        UPDATE live_rooms SET round = round + 1, rest = ${end < total}::boolean WHERE room = ${room} AND round = ${round} AND open AND NOT rest RETURNING room
       ), skipped AS (
         UPDATE live_players p SET state = p.state || jsonb_build_object('i', ${end}::int, 'box', greatest((p.state->>'box')::int, ${round - 1}::int)), v = p.v + 1
         FROM next WHERE p.room = next.room AND (p.state->>'i')::int < ${end}::int RETURNING p.browser, p.seen_at
@@ -66,14 +66,14 @@ async function endRound(sql, room, round, total, force) {
 }
 
 /** Players who finished the round against all who are here. Someone who finished the whole game counts as both. */
-const countRound = (sql, room) => sql`SELECT g.open, g.round, extract(epoch FROM g.ended_at)::float8 * 1000 AS ended, count(p.browser)::int AS players, count(*) FILTER (WHERE (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS finished,
+const countRound = (sql, room) => sql`SELECT g.open, g.round, g.rest, extract(epoch FROM g.ended_at)::float8 * 1000 AS ended, count(p.browser)::int AS players, count(*) FILTER (WHERE (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS finished,
     count(*) FILTER (WHERE p.vote = g.round AND (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS votes
-  FROM live_rooms g LEFT JOIN live_players p ON p.room = g.room AND p.seen_at > now() - ${HERE}::interval WHERE g.room = ${room} GROUP BY g.open, g.round, g.ended_at`;
+  FROM live_rooms g LEFT JOIN live_players p ON p.room = g.room AND p.seen_at > now() - ${HERE}::interval WHERE g.room = ${room} GROUP BY g.open, g.round, g.rest, g.ended_at`;
 
 /** Everything the page needs. Marks the player as present, but not the host, who only watches. `since`: last event the page has shown. */
 async function snapshot(sql, room, browser, since, total, watching) {
   const reply = await look(sql, room, browser, since, watching);
-  if (reply.open && reply.round.over && reply.round.n * ROUND <= total && await endRound(sql, room, reply.round.n, total, false)) return look(sql, room, browser, since, watching);
+  if (reply.open && reply.round.over && !reply.round.rest && reply.round.n * ROUND <= total && await endRound(sql, room, reply.round.n, total, false)) return look(sql, room, browser, since, watching);
   return reply;
 }
 async function look(sql, room, browser, since, watching) {
@@ -88,7 +88,7 @@ async function look(sql, room, browser, since, watching) {
     countRound(sql, room),
   ]);
   return {
-    open: game?.open ?? false, ended: game?.ended ?? null, now: Date.now(), round: { n: game?.round ?? 1, ...tally(game?.players ?? 0, game?.finished ?? 0, game?.votes ?? 0) }, me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
+    open: game?.open ?? false, ended: game?.ended ?? null, now: Date.now(), round: { n: game?.round ?? 1, rest: game?.rest ?? false, ...tally(game?.players ?? 0, game?.finished ?? 0, game?.votes ?? 0) }, me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
     last: events.at(-1)?.id ?? since, events: events.filter((e) => e.kind),
   };
 }
@@ -163,7 +163,7 @@ export const OPTIONS = preflight;
 
 /**
  * Body { browser, room, action, since? }. Every reply is a snapshot: { open, ended, now, round, me, total, rows, last, events }, for the host also log.
- * join | state | host { password, open?, end?, drop?, skip? } | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid } | shield { rid } | vote { round }
+ * join | state | host { password, open?, end?, drop?, skip?, next? } | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid } | shield { rid } | vote { round }
  * All actions may be sent again after a lost reply, they count once.
  */
 export const POST = handler(async ({ browser, room, action, since, ...body }, { ok, fail }) => {
@@ -173,11 +173,12 @@ export const POST = handler(async ({ browser, room, action, since, ...body }, { 
   const total = questionsOf(live.test).length;
   let extra = {};
 
-  let round = 1;
+  let round = 1, rest = false;
   if (['answer', 'box', 'steal', 'shake', 'shield', 'vote', 'join'].includes(action)) {
-    const [game] = await sql`SELECT open, round FROM live_rooms WHERE room = ${room}`;
+    const [game] = await sql`SELECT open, round, rest FROM live_rooms WHERE room = ${room}`;
     if (!game?.open && action !== 'join') return fail(423, 'paused');
     round = Math.min(game?.round ?? 1, total / ROUND);
+    rest = game?.rest ?? false;
   }
 
   if (action === 'join') {
@@ -197,6 +198,8 @@ export const POST = handler(async ({ browser, room, action, since, ...body }, { 
       INSERT INTO live_log (room, name, kind, data) SELECT room, 'Host', 'end', '{}'::jsonb FROM ended`;
     if (Object.hasOwn(DROPS, body.drop ?? '')) await dropOn(sql, room, body.drop);
     if (Number.isInteger(body.skip) && body.skip * ROUND <= total) await endRound(sql, room, body.skip, total, true);
+    if (Number.isInteger(body.next)) await sql`WITH going AS (UPDATE live_rooms SET rest = false WHERE room = ${room} AND round = ${body.next}::int AND rest AND open RETURNING round)
+      INSERT INTO live_log (room, name, kind, data) SELECT ${room}, 'Host', 'next', jsonb_build_object('round', round) FROM going`;
     extra.log = await sql`SELECT id::float8 AS id, name, kind, data, extract(epoch FROM created_at)::float8 * 1000 AS at FROM live_log WHERE room = ${room} ORDER BY id DESC LIMIT 100`;
   } else if (action === 'answer') {
     const i = body.i, share = num(body.share, 1), ms = num(body.ms, 1e7);
@@ -204,7 +207,7 @@ export const POST = handler(async ({ browser, room, action, since, ...body }, { 
     const order = orderOf(questionsOf(live.test), room, browser);
     extra = await change(sql, room, browser, total, (me) => {
       if (i < me.state.i) return {}; // counted before
-      if (i > me.state.i || i >= total || boxDue(me.state) || !mayAnswer(me.state, round)) return { error: 'out_of_step' };
+      if (i > me.state.i || i >= total || boxDue(me.state) || !mayAnswer(me.state, playable({ n: round, rest }))) return { error: 'out_of_step' };
       const { state, score } = answerQuestion(me.state, me.score, findQuestion(live.test, order[i]), { share, ms, power: body.power ?? null, supersonic: body.supersonic === true });
       const used = body.power != null && spend(me.state, body.power);
       return { state, score, log: used && { kind: 'power', power: body.power, right: share >= 1 } };
