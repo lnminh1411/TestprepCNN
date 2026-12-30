@@ -8,6 +8,7 @@ import { burst } from '../fun/confetti.js';
 import { nameForm } from '../screens/board.js';
 import { footer, header, soundToggles } from '../screens/chrome.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
+import { hostDesk } from './host.js';
 import { connect } from './link.js';
 import { suffer } from './game.js';
 import { ranking } from './ranking.js';
@@ -66,8 +67,8 @@ export function lobby(root, live, room, base) {
     if (!last) return draw('wait');
     top.update(last.rows);
     count.textContent = last.total ? `${last.total} người` : '';
-    drawHost();
-    if (last.open && waited && last.me && !last.me.done) { location.hash = `${base}/play`; return; }
+    host.update();
+    if (last.open && waited && !link.password && last.me && !last.me.done) { location.hash = `${base}/play`; return; }
     waited = !last.open && Boolean(last.me);
     if (shown === 'name' && load('name') && !last.me) return; // the player is changing the name
     if (last.me?.done) { // drawn again only for a new score or place
@@ -79,43 +80,19 @@ export function lobby(root, live, room, base) {
     draw(!load('name') && !last.me ? 'name' : !last.me ? 'ready' : last.open ? 'playing' : 'waiting');
   }
 
-  // Host controls. The password stays in this page's memory only.
-  const host = h('div mt-6');
-  let password = null;
-  const command = async (open, note) => {
-    const reply = await link.call('host', { password, open });
-    if (!reply?.rows && note) note.textContent = reply?.error === 'password' ? 'Sai mật khẩu.' : 'Chưa kết nối được. Thử lại nhé.';
-    return Boolean(reply?.rows);
-  };
-  const askPassword = () => {
-    const input = h('input field', { type: 'password', id: 'host-password', autocomplete: 'off' });
-    const note = h('p mt-2 text-bad empty:hidden', { role: 'status' });
-    resize(host, () => host.replaceChildren(h('form card rise p-4', { onsubmit: async (e) => {
-      e.preventDefault();
-      password = input.value;
-      if (await command(undefined, note)) { hostShown = null; drawHost(); } else password = null;
-    } }, h('label mb-2 block font-semibold', { for: 'host-password' }, 'Mật khẩu host'), h('div flex gap-2', null, input, h('button btn btn-accent min-h-12', { type: 'submit' }, 'Mở')), note)));
-    input.focus();
-  };
-  let hostShown = null;
-  function drawHost() {
-    const open = link.last()?.open;
-    if (password === null ? hostShown === 'button' : hostShown === open) return;
-    if (password === null) {
-      hostShown = 'button';
-      return host.replaceChildren(h('button btn btn-subtle', { type: 'button', onclick: askPassword }, 'Host'));
-    }
-    hostShown = open;
-    const note = h('p mt-2 text-bad empty:hidden', { role: 'status' });
-    const b = h('button', { type: 'button', class: `btn ${open ? '' : 'btn-accent'} min-h-12 w-full text-base`, onclick: async () => { b.disabled = true; await command(!open, note); b.disabled = false; } }, open ? 'Tạm dừng game' : 'Bắt đầu cho cả phòng');
-    resize(host, () => host.replaceChildren(h('div card p-4', null, h('p mb-3 font-semibold', null, open ? 'Host: game đang chạy' : 'Host: game chưa chạy'), b, note)));
-  }
+  const rule = (name, title, text) => h('li flex gap-3', null, icon(name), h('span', null, h('strong', null, title), h('br'), h('span text-text-2', null, text)));
+  const rules = h('section card mt-6 min-w-0 self-start p-4', null, h('h2 mb-3', null, 'Luật chơi'), h('ul flex flex-col gap-3', null,
+          rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Mỗi người có thứ tự câu riêng. Trả lời càng nhanh điểm càng cao.'),
+          rule('wand', '3 powerup mới mỗi vòng', 'Sau 10 câu powerup được đổi mới, cái chưa dùng sẽ mất.'),
+          rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể ×3, ×2, ×1,75, ×1,5, ×1,25, giữ nguyên, ×0,75 hoặc ×0,5. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
+          rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
+          rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text)));
+  const host = hostDesk(link, (on) => { rules.hidden = on; });
   link.on.change = update;
   link.on.event = suffer;
   draw('wait');
   link.poll();
 
-  const rule = (name, title, text) => h('li flex gap-3', null, icon(name), h('span', null, h('strong', null, title), h('br'), h('span text-text-2', null, text)));
   root.append(
     header(),
     h('main mx-auto w-full max-w-5xl px-4 py-6', null,
@@ -123,14 +100,9 @@ export function lobby(root, live, room, base) {
       h('p caption', null, 'Live Quiz'), h('h1', null, live.title),
       h('div grid gap-x-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr]', null,
         h('div min-w-0', null, actions,
-          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false })), host),
+          h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false })), host.el),
         h('section mt-6 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-5', null, h('div mb-3 flex items-baseline gap-3', null, h('h2', null, 'Bảng xếp hạng'), count), top.el),
-        h('section card mt-6 min-w-0 self-start p-4', null, h('h2 mb-3', null, 'Luật chơi'), h('ul flex flex-col gap-3', null,
-          rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Mỗi người có thứ tự câu riêng. Trả lời càng nhanh điểm càng cao.'),
-          rule('wand', '3 powerup mới mỗi vòng', 'Sau 10 câu powerup được đổi mới, cái chưa dùng sẽ mất.'),
-          rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể ×3, ×2, ×1,75, ×1,5, ×1,25, giữ nguyên, ×0,75 hoặc ×0,5. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
-          rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
-          rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text))))),
+        rules)),
     footer());
   return () => link.close();
 }

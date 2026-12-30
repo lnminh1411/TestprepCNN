@@ -64,4 +64,15 @@ CREATE TABLE IF NOT EXISTS live_events (
   created_at timestamptz NOT NULL DEFAULT now()
 );
 
-CREATE INDEX IF NOT EXISTS live_events_target ON live_events (room, browser, id)
+CREATE INDEX IF NOT EXISTS live_events_target ON live_events (room, browser, id);
+
+CREATE TABLE IF NOT EXISTS live_log (
+  id bigserial PRIMARY KEY,
+  room text NOT NULL,
+  name text NOT NULL,
+  kind text NOT NULL,
+  data jsonb NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE INDEX IF NOT EXISTS live_log_room ON live_log (room, id)

@@ -6,8 +6,8 @@ import { leave, resize, roll } from '../lib/motion.js';
 import { play as sound } from '../lib/sound.js';
 import { burst } from '../fun/confetti.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
-import { answerQuestion, boxDue, BOXES, held, orderOf, ROUND } from '../game/live.js';
-import { quake, stealWheel, toast } from './fx.js';
+import { answerQuestion, boxDue, BOXES, DROPS, held, orderOf, ROUND } from '../game/live.js';
+import { quake, stealWheel, toast, twist } from './fx.js';
 import { ranking } from './ranking.js';
 
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
@@ -24,6 +24,15 @@ export async function suffer({ kind, data }) {
   } else if (kind === 'shake') {
     toast('phone_vibrate', 'bad', `${data.from} rung màn hình của bạn!`);
     await quake();
+  } else if (DROPS[kind]) {
+    const name = ALL_POWERUPS[data.power]?.name;
+    toast(DROPS[kind].icon, DROPS[kind].good ? 'ok' : 'bad', {
+      gift: `Host tặng bạn powerup ${name}`, strip: `Host lấy mất powerup ${name} của bạn`, tax: `Host thu thuế 10%: −${points(data.amount ?? 0)} điểm`,
+      quake: 'Host cho cả phòng động đất!', flip: 'Host lật ngược màn hình!', blur: 'Host giấu kính của bạn rồi!',
+    }[kind]);
+    if (kind === 'quake') await quake();
+    else if (kind === 'flip' || kind === 'blur') await twist(kind);
+    else sound(DROPS[kind].good ? 'powerup' : 'wrong');
   }
 }
 
@@ -42,11 +51,14 @@ export function liveGame(link, test, room, lobby) {
   const top = ranking({ total, limit: 8 });
   let redraw = () => {}, pauses = 0, busy = false, table = null;
 
-  function sync() {
-    const { score, state } = link.me();
+  function hand(state) {
     const mine = held(state);
     if (s.power && mine.includes(s.power)) mine.splice(mine.indexOf(s.power), 1);
-    Object.assign(s, { i: state.i, score, streak: state.streak, held: mine });
+    return mine;
+  }
+  function sync() {
+    const { score, state } = link.me();
+    Object.assign(s, { i: state.i, score, streak: state.streak, held: hand(state) });
   }
   sync();
 
@@ -62,8 +74,10 @@ export function liveGame(link, test, room, lobby) {
     top.update(last.rows);
     table?.update(last.rows);
     pause(!last.open);
-    const { score } = link.me() ?? s;
-    if (score !== s.score) { s.score = score; redraw(); }
+    const me = link.me();
+    if (!me) return;
+    const mine = hand(me.state);
+    if (me.score !== s.score || mine.join() !== s.held.join()) { Object.assign(s, { score: me.score, held: mine }); redraw(); }
   };
   link.on.event = (e) => paused(() => suffer(e));
   let cover = null;

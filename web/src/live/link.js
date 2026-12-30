@@ -20,7 +20,7 @@ export function connect(room, questionAt) {
   function take(reply) {
     if (!reply?.rows) return;
     const old = last?.me && reply.me && reply.me.v < last.me.v; // overtaken by a later reply
-    last = old ? { ...reply, me: last.me } : reply;
+    last = { ...reply, me: old ? last.me : reply.me, log: reply.log ?? last?.log };
     const since = kept.since;
     if (reply.last != null) kept.since = Math.max(since ?? 0, reply.last);
     store();
@@ -62,7 +62,7 @@ export function connect(room, questionAt) {
 
   async function poll() {
     clearTimeout(timer);
-    if (!kept.queue.length) on.offline(!(await call('state')) && last !== null);
+    if (!kept.queue.length) on.offline(!(await (link.password ? call('host', { password: link.password }) : call('state'))) && last !== null);
     if (closed) return;
     clearTimeout(timer);
     timer = setTimeout(poll, document.hidden ? HIDDEN_MS : POLL_MS);
@@ -70,8 +70,9 @@ export function connect(room, questionAt) {
   const wake = () => { if (!document.hidden && !closed) poll(); };
   document.addEventListener('visibilitychange', wake);
 
-  return {
-    on, kept, call, store, idle, insist, poll,
+  /** password: set by the host, then every poll also brings the event log. */
+  const link = {
+    password: null, on, kept, call, store, idle, insist, poll,
     last: () => last,
     /** { name, score, state } with the waiting answers counted, or null before joining. */
     me() {
@@ -95,4 +96,5 @@ export function connect(room, questionAt) {
       document.removeEventListener('visibilitychange', wake);
     },
   };
+  return link;
 }

@@ -6,7 +6,7 @@ import { play as sound } from '../lib/sound.js';
 import { burst } from '../fun/confetti.js';
 
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
-const SPIN_MS = 4200, SHAKE_MS = 4500;
+const SPIN_MS = 4200, SHAKE_MS = 4500, TWIST_MS = 8000;
 const COLORS = ['var(--tile-0)', 'var(--tile-1)', 'var(--tile-3)', 'var(--tile-4)', 'var(--tile-5)'];
 
 let stack = null;
@@ -50,6 +50,18 @@ export async function stealWheel({ to, names, percent, amount }) {
   await wait(2200);
   await leave(el);
   el.remove();
+}
+
+/** Turns the page over or blurs it for a while. The answers still work. */
+export async function twist(kind) {
+  const page = document.getElementById('app');
+  sound('wrong');
+  if (kind === 'flip') page.style.transformOrigin = `50% ${scrollY + innerHeight / 2}px`;
+  const on = kind === 'flip' ? { rotate: '180deg' } : { filter: 'blur(7px)' };
+  const off = kind === 'flip' ? { rotate: '0deg' } : { filter: 'blur(0)' };
+  page.animate([off, { ...on, offset: 0.06 }, { ...on, offset: 0.94 }, off], { duration: TWIST_MS });
+  await wait(TWIST_MS);
+  page.style.transformOrigin = '';
 }
 
 /** Shakes the whole page. The answers still work. */

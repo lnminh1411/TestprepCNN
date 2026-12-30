@@ -18,7 +18,14 @@ The number of questions should be a multiple of 10, because a round is 10 questi
 
 ## Host
 
-Press "Host" on the `#/live` page, enter the password, then "Bắt đầu cho cả phòng". The same button pauses the game: every screen is covered, thinking time stops and answers are kept. The host does not have to play.
+Press "Host" on the `#/live` page, enter the password, then "Bắt đầu cho cả phòng". The same button pauses the game: every screen is covered, thinking time stops and answers are kept. The host does not have to play. A reload of the same tab keeps the host signed in.
+
+The host page also shows the live ranking and a log: who joined, used a powerup, opened a box, stole from or shook someone, or finished. Six buttons hit everyone who is still playing:
+
+- Thả powerup: one random powerup each, kept until used
+- Mất powerup: one powerup less
+- Thu thuế: 10% of the points gone
+- Động đất, Lật ngược, Mất kính: the screen shakes for 4.5 seconds, or is upside down or blurred for 8 seconds. Thinking time stops meanwhile.
 
 The password is the environment variable `LIVE_HOST_PASSWORD` on Vercel. After changing it, redeploy.
 

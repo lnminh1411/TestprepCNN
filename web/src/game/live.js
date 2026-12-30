@@ -65,6 +65,17 @@ export function openBox(state, score, choice, total, random = Math.random) {
   return { score: opened.after, opened, state: { ...state, box, extra, base: last ? [] : drawRound(extra, random), opened } };
 }
 
+/** What the host can drop on everyone. Handled in api/live.js, shown by live/game.js. */
+export const DROPS = {
+  gift: { name: 'Thả powerup', icon: 'gift', text: 'Mỗi người thêm 1 powerup ngẫu nhiên', good: true },
+  strip: { name: 'Mất powerup', icon: 'dismiss_circle', text: 'Mỗi người mất 1 powerup' },
+  tax: { name: 'Thu thuế', icon: 'money', text: 'Mỗi người mất 10% điểm' },
+  quake: { name: 'Động đất', icon: 'phone_vibrate', text: 'Rung màn hình cả phòng' },
+  flip: { name: 'Lật ngược', icon: 'arrow_repeat_all', text: 'Màn hình lộn ngược 8 giây' },
+  blur: { name: 'Mất kính', icon: 'weather_moon', text: 'Màn hình mờ 8 giây' },
+};
+export const TAX = 0.1;
+
 export function stealFrom(score, random = Math.random) {
   const percent = STEAL_MIN + Math.floor(random() * (STEAL_MAX - STEAL_MIN + 1));
   return { percent, amount: Math.max(1, Math.round((score * percent) / 100)) };

@@ -29,7 +29,7 @@ export function play(root, test, live = null) {
   const home = live ? live.lobby : `#/t/${test.slug}`;
   if (!s) { location.replace(`#/t/${test.slug}`); return null; }
   const byId = new Map(test.questions.map((q) => [q.id, q]));
-  let view = null, segment = null, timer = null, onEnter = null, dead = false;
+  let view = null, segment = null, timer = null, onEnter = null, dead = false, redrawTray = () => {};
 
   const progress = h('div h-full bg-accent transition-[width]');
   const counter = h('span tabular-nums text-text-2');
@@ -84,6 +84,7 @@ export function play(root, test, live = null) {
 
   function show() {
     clear();
+    redrawTray = () => {};
     if (live) {
       if (live.boxDue()) {
         drawHud();
@@ -193,6 +194,7 @@ export function play(root, test, live = null) {
           icon(POWERUPS[id].icon), h('span text-[11px] leading-4 sm:text-sm', null, POWERUPS[id].name))));
     }
     drawTray();
+    redrawTray = () => { if (!done) drawTray(); };
     ctx.changed();
 
     if (q.clip) {
@@ -344,7 +346,7 @@ export function play(root, test, live = null) {
     if (onEnter) { e.preventDefault(); onEnter(); }
   };
   document.addEventListener('keydown', onKey);
-  live?.watch(drawHud);
+  live?.watch(() => { drawHud(); redrawTray(); });
   show();
   return () => {
     dead = true;
