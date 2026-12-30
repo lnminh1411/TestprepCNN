@@ -34,4 +34,28 @@ CREATE TABLE IF NOT EXISTS scores (
   PRIMARY KEY (browser, test)
 );
 
-CREATE INDEX IF NOT EXISTS scores_board ON scores (test, score DESC)
+CREATE INDEX IF NOT EXISTS scores_board ON scores (test, score DESC);
+
+CREATE TABLE IF NOT EXISTS live_players (
+  room text NOT NULL,
+  browser uuid NOT NULL,
+  name text NOT NULL,
+  score bigint NOT NULL DEFAULT 0,
+  state jsonb NOT NULL,
+  v int NOT NULL DEFAULT 0,
+  done boolean NOT NULL DEFAULT false,
+  seen_at timestamptz NOT NULL DEFAULT now(),
+  scored_at timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (room, browser)
+);
+
+CREATE TABLE IF NOT EXISTS live_events (
+  id bigserial PRIMARY KEY,
+  room text NOT NULL,
+  browser uuid NOT NULL,
+  kind text NOT NULL,
+  data jsonb NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE INDEX IF NOT EXISTS live_events_target ON live_events (room, browser, id)

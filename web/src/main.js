@@ -10,21 +10,27 @@ const app = document.getElementById('app');
 let cleanup = null;
 let turn = 0;
 
-/** #/ | #/t/<slug> | #/t/<slug>/play | #/t/<slug>/result */
+/** #/ | #/live[/<test room>][/play] | #/t/<slug> | #/t/<slug>/play | #/t/<slug>/result */
 async function route() {
   const mine = ++turn;
   cleanup?.();
   cleanup = null;
   const gone = leave(app.firstElementChild);
-  const [, slug, screen] = location.hash.replace(/^#\/?/, '').split('/');
+  const [area, slug, screen] = location.hash.replace(/^#\/?/, '').split('/');
   const root = document.createElement('div');
   root.className = 'fade flex min-h-dvh flex-col';
   let done = null;
-  if (slug) {
+  if (slug || area === 'live') {
     try {
-      const { openTest } = await import('./screens/open-test.js');
-      if (mine !== turn) return;
-      done = await openTest(root, slug, screen);
+      if (area === 'live') {
+        const { openLive } = await import('./live/open.js');
+        if (mine !== turn) return;
+        done = await openLive(root, [slug, screen]);
+      } else {
+        const { openTest } = await import('./screens/open-test.js');
+        if (mine !== turn) return;
+        done = await openTest(root, slug, screen);
+      }
     } catch (e) {
       console.error(e);
       if (await outdated()) return location.reload();

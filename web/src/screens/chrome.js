@@ -34,10 +34,10 @@ export function toggle(key, on, off, label) {
   draw();
   return btn;
 }
-export const soundToggles = () => [
+export const soundToggles = ({ memes = true } = {}) => [
   toggle('music', 'music_note_2', 'music_note_off_2', 'Nhạc'),
   toggle('sound', 'speaker_2', 'speaker_mute', 'Hiệu ứng âm thanh'),
-  toggle('memes', 'emoji_laugh', 'dismiss_circle', 'Meme'),
+  memes && toggle('memes', 'emoji_laugh', 'dismiss_circle', 'Meme'),
 ];
 
 export const header = () => h('header flex items-center justify-between px-4 py-3 sm:px-6', null,

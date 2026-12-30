@@ -14,7 +14,7 @@ export function tiles(root, options, order, ctx, onPick) {
   const els = [];
   order.forEach((i, pos) => {
     const { text, image } = items[i];
-    els[i] = h('button tile', { type: 'button', class: `tile-${pos} min-w-0 flex-col px-3 sm:px-9`, onclick: () => onPick(i) },
+    els[i] = h('button tile', { type: 'button', class: `tile-${pos} min-w-0 flex-col px-3 sm:px-5`, onclick: () => onPick(i) },
       h('span', { class: 'absolute left-3 top-2 hidden text-[12px] leading-4 sm:block', 'aria-hidden': 'true' }, pos + 1),
       image && h('img', { src: ctx.asset(image), alt: text ? '' : `Hình ${pos + 1}`, class: 'max-h-40 max-w-full rounded bg-white object-contain p-1' }),
       text && h('span', { html: rich(text) }));

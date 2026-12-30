@@ -1,0 +1,71 @@
+import { ALL_POWERUPS } from './powerups.js';
+import { pickOrder, seeded } from './random.js';
+import { scoreAnswer, speedLeft } from './scoring.js';
+
+// The rules of a live game. Pure: the server keeps the real state, the page uses the same code to show points at once.
+export const ROUND = 10, FRESH = 3, STEAL_MIN = 25, STEAL_MAX = 75, TOP_SCORE = 1e15;
+
+/** Every result has the same chance. `times` works on the total score. */
+export const BOXES = {
+  x3: { times: 3 }, x2: { times: 2 }, x175: { times: 1.75 }, x15: { times: 1.5 }, x125: { times: 1.25 },
+  x1: { times: 1 }, x075: { times: 0.75 }, x05: { times: 0.5 }, power: { times: 1 },
+};
+
+const pick = (list, random) => list[Math.floor(random() * list.length)];
+
+/** A random powerup, one that is not held yet as long as there is one. */
+function drawOne(held, random) {
+  const all = Object.keys(ALL_POWERUPS);
+  const fresh = all.filter((id) => !held.includes(id));
+  return pick(fresh.length ? fresh : all, random);
+}
+function drawRound(extra, random) {
+  const base = [];
+  while (base.length < FRESH) base.push(drawOne([...extra, ...base], random));
+  return base;
+}
+
+/** i: answered questions. base: powerups of this round. extra: powerups from boxes, kept until used. box: rounds whose box is open. */
+export const newState = (random = Math.random) => ({ i: 0, streak: 0, rights: 0, shares: 0, box: 0, base: drawRound([], random), extra: [] });
+
+/** Every player gets their own order, the same one after a reload. */
+export const orderOf = (questions, room, browser) => pickOrder(questions, seeded(`${room}:${browser}`));
+
+export const boxDue = (state) => state.i > 0 && state.i % ROUND === 0 && state.box < state.i / ROUND;
+export const held = (state) => [...state.base, ...state.extra];
+
+/** Without the powerup, or null when the player does not hold it. */
+export function spend(state, id) {
+  for (const from of ['base', 'extra']) {
+    const at = state[from].indexOf(id);
+    if (at >= 0) return { ...state, [from]: state[from].toSpliced(at, 1) };
+  }
+  return null;
+}
+
+/** share: 0 to 1. ms: thinking time. power: used on this question. supersonic: still active when answered. */
+export function answerQuestion(state, score, q, { share, ms, power = null, supersonic = false }) {
+  const after = (power && spend(state, power)) || state;
+  const used = after === state ? null : power;
+  const r = scoreAnswer({ share, speed: speedLeft(ms, q), streak: state.streak, score, power: used, supersonic: supersonic || used === 'supersonic' });
+  return { points: r.points, score: Math.min(TOP_SCORE, r.score), state: { ...after, i: state.i + 1, streak: r.streak, rights: state.rights + (r.full ? 1 : 0), shares: state.shares + share } };
+}
+
+/** Three different results, the player gets boxes[choice]. The last box has no powerup, there is no question left to use it on. */
+export function openBox(state, score, choice, total, random = Math.random) {
+  const last = state.i >= total;
+  const pool = Object.keys(BOXES).filter((id) => !last || id !== 'power');
+  const boxes = Array.from({ length: 3 }, () => pool.splice(Math.floor(random() * pool.length), 1)[0]);
+  const result = boxes[choice];
+  const extra = [...state.extra];
+  const gained = result === 'power' ? drawOne(extra, random) : null;
+  if (gained) extra.push(gained);
+  const box = state.box + 1;
+  const opened = { round: box, choice, boxes, gained, before: score, after: Math.min(TOP_SCORE, Math.round(score * BOXES[result].times)) };
+  return { score: opened.after, opened, state: { ...state, box, extra, base: last ? [] : drawRound(extra, random), opened } };
+}
+
+export function stealFrom(score, random = Math.random) {
+  const percent = STEAL_MIN + Math.floor(random() * (STEAL_MAX - STEAL_MIN + 1));
+  return { percent, amount: Math.max(1, Math.round((score * percent) / 100)) };
+}

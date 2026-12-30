@@ -136,9 +136,9 @@ function build(meme, values) {
   return { meme, art, el, glow };
 }
 
-/** mood: a key of MOOD. values: { sec, streak, pct } for the captions. */
-export function preloadMeme(mood, values) {
-  if (!getSettings().memes || prepared.has(mood)) return;
+/** mood: a key of MOOD. values: { sec, streak, pct } for the captions. always: also when the student turned memes off. */
+export function preloadMeme(mood, values, always = false) {
+  if (!(always || getSettings().memes) || prepared.has(mood)) return;
   const meme = pickMeme(mood);
   if (!meme) return;
   const still = meme.art.kind === 'giphy' && reducedMotion(); // a GIPHY iframe cannot be paused
@@ -149,12 +149,12 @@ const emojiFor = (mood, lang) => // a mixed one has no emoji pool and falls back
   draw(mood, lang, Math.random, (m) => m.art.kind === 'emoji') ?? draw(mood, 'en', Math.random, (m) => m.art.kind === 'emoji');
 
 /** Full-screen meme for 2 seconds. Call preloadMeme earlier, or media has no time to load and an emoji meme is used. */
-export async function showMeme(mood, values) {
-  preloadMeme(mood, values);
+export async function showMeme(mood, values, always = false) {
+  preloadMeme(mood, values, always);
   let slide = prepared.get(mood);
   prepared.delete(mood);
   if (!slide) return;
-  if (!getSettings().memes) return slide.el.remove();
+  if (!always && !getSettings().memes) return slide.el.remove();
   for (let waited = 0; !slide.art.ready && waited < WAIT_MS; waited += 50) await new Promise((done) => setTimeout(done, 50));
   if (!slide.art.ready) {
     slide.el.remove();

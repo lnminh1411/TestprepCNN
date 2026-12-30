@@ -12,6 +12,13 @@ export const POWERUPS = {
   streak_booster: { name: 'Tăng chuỗi', icon: 'arrow_trending_lines', text: 'Đúng thì chuỗi +3' },
 };
 
+/** Only in live games. They act at once and do not count as the powerup of the question. */
+export const LIVE_ONLY = {
+  steal: { name: 'Cướp điểm', icon: 'money', text: 'Cướp 25% đến 75% điểm của một bạn ngẫu nhiên' },
+  shake: { name: 'Động đất', icon: 'phone_vibrate', text: 'Rung màn hình của một bạn ngẫu nhiên' },
+};
+export const ALL_POWERUPS = { ...POWERUPS, ...LIVE_ONLY };
+
 /** A random powerup the player does not already hold. */
 export function draw(held, random = Math.random) {
   const pool = Object.keys(POWERUPS).filter((id) => !held.includes(id));

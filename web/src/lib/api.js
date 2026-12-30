@@ -22,6 +22,8 @@ export const sendAnswer = (test, question, body) => post('answer', { test, quest
 export const claimName = (name) => post('name', { name });
 /** best: { score, pct } or nothing to only read. Reply: { name, total, rows: [{ rank, name, score, pct, me }] } */
 export const leaderboard = (test, best) => post('leaderboard', { test, ...(best && { score: best.score, pct: best.pct }) });
+/** One step of a live game, see api/live.js. The reply also has `error` when the step was refused. */
+export const liveCall = (room, action, body) => post('live', { room, action, ...body });
 /** Everyone's results together. Reply: { <test>: { top, pct } }, pct is the average. Null when unreachable. */
 export async function stats() {
   try {

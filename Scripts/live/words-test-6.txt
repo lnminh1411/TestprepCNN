@@ -1,0 +1,151 @@
+artificial intelligence | /ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/ | trí tuệ nhân tạo
+sophisticated | /səˈfɪstɪkeɪtɪd/ | tinh vi, phức tạp, tiên tiến
+algorithm | /ˈælɡərɪðəm/ | thuật toán
+machine learning | /məˈʃiːn ˈlɜːnɪŋ/ | học máy
+deep learning | /ˌdiːp ˈlɜːnɪŋ/ | học sâu
+neural network | /ˈnjʊərəl ˈnetwɜːk/ | mạng nơ-ron
+autonomous | /ɔːˈtɒnəməs/ | tự động, tự chủ
+replicate | /ˈreplɪkeɪt/ | tái tạo, mô phỏng
+mimic | /ˈmɪmɪk/ | bắt chước, mô phỏng
+robotics | /rəʊˈbɒtɪks/ | ngành robot học
+chatbot | /ˈtʃætbɒt/ | chương trình trò chuyện tự động
+adaptive | /əˈdæptɪv/ | có khả năng thích ứng
+symbolic | /sɪmˈbɒlɪk/ | mang tính biểu tượng
+predefined | /ˌpriːdɪˈfaɪnd/ | được xác định trước
+intervention | /ˌɪntəˈvenʃən/ | sự can thiệp
+application | /ˌæplɪˈkeɪʃən/ | ứng dụng
+innovation | /ˌɪnəˈveɪʃən/ | sự đổi mới, sáng tạo
+advancement | /ədˈvɑːnsmənt/ | sự tiến bộ, bước tiến
+breakthrough | /ˈbreɪkθruː/ | bước đột phá
+optimize | /ˈɒptɪmaɪz/ | tối ưu hóa
+implement | /ˈɪmplɪment/ | triển khai, thực hiện
+deploy | /dɪˈplɔɪ/ | triển khai, đưa vào sử dụng
+generate | /ˈdʒenəreɪt/ | tạo ra, sản sinh
+process | /ˈprəʊses/ | xử lý
+analyze | /ˈænəlaɪz/ | phân tích
+healthcare | /ˈhelθkeə/ | dịch vụ chăm sóc sức khỏe
+diagnosis | /ˌdaɪəɡˈnəʊsɪs/ | sự chẩn đoán
+diagnose | /ˈdaɪəɡnəʊz/ | chẩn đoán bệnh
+disease | /dɪˈziːz/ | bệnh tật
+treatment | /ˈtriːtmənt/ | sự điều trị
+personalized medicine | /ˈpɜːsənəlaɪzd ˈmedɪsɪn/ | y học cá thể hóa
+detection | /dɪˈtekʃən/ | sự phát hiện
+abnormality | /ˌæbnɔːˈmæləti/ | sự bất thường
+medical image | /ˈmedɪkəl ˈɪmɪdʒ/ | hình ảnh y khoa
+patient outcome | /ˈpeɪʃənt ˈaʊtkʌm/ | kết quả điều trị của bệnh nhân
+surgery | /ˈsɜːdʒəri/ | phẫu thuật
+surveillance | /sɜːˈveɪləns/ | sự giám sát, theo dõi
+medical data | /ˈmedɪkəl ˈdeɪtə/ | dữ liệu y tế
+virus | /ˈvaɪrəs/ | vi-rút
+cancer | /ˈkænsə/ | ung thư
+ethical | /ˈeθɪkəl/ | thuộc về đạo đức
+ethics | /ˈeθɪks/ | đạo đức học, các nguyên tắc đạo đức
+consideration | /kənˌsɪdəˈreɪʃən/ | sự cân nhắc, xem xét
+privacy | /ˈprɪvəsi/ | quyền riêng tư
+autonomy | /ɔːˈtɒnəmi/ | quyền tự chủ, tính tự chủ
+transparency | /trænsˈpærənsi/ | tính minh bạch
+responsibility | /rɪˌspɒnsəˈbɪləti/ | trách nhiệm
+regulation | /ˌreɡjuˈleɪʃən/ | sự quản lý, quy định
+oversight | /ˈəʊvəsaɪt/ | sự giám sát
+safeguard | /ˈseɪfɡɑːd/ | bảo vệ; biện pháp bảo vệ
+bias | /ˈbaɪəs/ | sự thiên vị, định kiến
+discrimination | /dɪˌskrɪmɪˈneɪʃən/ | sự phân biệt đối xử
+inequality | /ˌɪnɪˈkwɒləti/ | sự bất bình đẳng
+displacement | /dɪsˈpleɪsmənt/ | sự thay thế, dịch chuyển
+disruption | /dɪsˈrʌpʃən/ | sự gián đoạn, xáo trộn
+apprehension | /ˌæprɪˈhenʃən/ | sự lo ngại, e ngại
+concern | /kənˈsɜːn/ | mối quan ngại
+implication | /ˌɪmplɪˈkeɪʃən/ | hệ quả, hàm ý
+sustainability | /səˌsteɪnəˈbɪləti/ | tính bền vững
+food security | /ˈfuːd sɪˌkjʊərəti/ | an ninh lương thực
+prominent | /ˈprɒmɪnənt/ | nổi bật, có tiếng
+outstanding | /aʊtˈstændɪŋ/ | xuất sắc, nổi trội
+significant | /sɪɡˈnɪfɪkənt/ | đáng kể, quan trọng
+remarkable | /rɪˈmɑːkəbl/ | đáng chú ý, phi thường
+profound | /prəˈfaʊnd/ | sâu sắc, to lớn
+tremendous | /trɪˈmendəs/ | to lớn, khổng lồ
+substantial | /səbˈstænʃəl/ | đáng kể, lớn lao
+sophisticated | /səˈfɪstɪkeɪtɪd/ | tinh vi, phức tạp
+comprehensive | /ˌkɒmprɪˈhensɪv/ | toàn diện, bao quát
+equitably | /ˈekwɪtəbli/ | một cách công bằng
+obsolete | /ˈɒbsəliːt/ | lỗi thời, không còn được sử dụng
+frugal | /ˈfruːɡəl/ | tiết kiệm, tằn tiện
+miserly | /ˈmaɪzəli/ | keo kiệt, bủn xỉn
+prudent | /ˈpruːdənt/ | thận trọng, khôn ngoan
+extravagant | /ɪkˈstrævəɡənt/ | hoang phí, xa hoa
+catastrophe | /kəˈtæstrəfi/ | thảm họa
+resentment | /rɪˈzentmənt/ | sự oán giận, bất bình
+prestige | /preˈstiːʒ/ | uy tín, thanh thế
+precaution | /prɪˈkɔːʃən/ | biện pháp phòng ngừa
+staple | /ˈsteɪpəl/ | chủ yếu, thiết yếu
+astound | /əˈstaʊnd/ | làm kinh ngạc
+outshine | /ˌaʊtˈʃaɪn/ | vượt trội hơn, nổi bật hơn
+regurgitate | /rɪˈɡɜːdʒɪteɪt/ | học thuộc và nhắc lại máy móc
+emit | /iˈmɪt/ | phát ra, thải ra
+wipe out | /waɪp aʊt/ | xóa sổ, tiêu diệt hoàn toàn
+artificial intelligence (AI) | /ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/ | trí tuệ nhân tạo
+sophisticated algorithms | /səˈfɪstɪkeɪtɪd ˈælɡərɪðəmz/ | các thuật toán tinh vi
+machine learning algorithms | /məˈʃiːn ˈlɜːnɪŋ ˈælɡərɪðəmz/ | các thuật toán học máy
+artificial neural networks | /ˌɑːtɪˈfɪʃəl ˈnjʊərəl ˈnetwɜːks/ | mạng nơ-ron nhân tạo
+predefined rules | /ˌpriːdɪˈfaɪnd ruːlz/ | các quy tắc được xác định trước
+logical statements | /ˈlɒdʒɪkəl ˈsteɪtmənts/ | các mệnh đề logic
+human intelligence | /ˈhjuːmən ɪnˈtelɪdʒəns/ | trí thông minh của con người
+autonomous vehicles | /ɔːˈtɒnəməs ˈvɪəklz/ | phương tiện tự hành
+autonomous driving | /ɔːˈtɒnəməs ˈdraɪvɪŋ/ | việc lái xe tự động
+natural language processing | /ˈnætʃrəl ˈlæŋɡwɪdʒ ˈprəʊsesɪŋ/ | xử lý ngôn ngữ tự nhiên
+technological advancements | /ˌteknəˈlɒdʒɪkəl ədˈvɑːnsmənts/ | những tiến bộ công nghệ
+technological breakthroughs | /ˌteknəˈlɒdʒɪkəl ˈbreɪkθruːz/ | những bước đột phá công nghệ
+rule-based systems | /ˈruːl beɪst ˈsɪstəmz/ | các hệ thống dựa trên quy tắc
+vast amounts of data | /vɑːst əˈmaʊnts əv ˈdeɪtə/ | lượng dữ liệu khổng lồ
+large datasets | /lɑːdʒ ˈdeɪtəsets/ | các tập dữ liệu lớn
+data analysis | /ˈdeɪtə əˈnæləsɪs/ | phân tích dữ liệu
+data processing | /ˈdeɪtə ˈprəʊsesɪŋ/ | xử lý dữ liệu
+pattern recognition | /ˈpætən ˌrekəɡˈnɪʃən/ | nhận dạng mẫu
+image recognition | /ˈɪmɪdʒ ˌrekəɡˈnɪʃən/ | nhận dạng hình ảnh
+decision-making systems | /dɪˈsɪʒən ˌmeɪkɪŋ ˈsɪstəmz/ | hệ thống ra quyết định
+revolutionize healthcare | /ˌrevəˈluːʃənaɪz ˈhelθkeə/ | cách mạng hóa ngành chăm sóc sức khỏe
+diagnose diseases | /ˈdaɪəɡnəʊz dɪˈziːzɪz/ | chẩn đoán bệnh
+predict patient outcomes | /prɪˈdɪkt ˈpeɪʃənt ˈaʊtkʌmz/ | dự đoán kết quả điều trị của bệnh nhân
+personalize treatments | /ˈpɜːsənəlaɪz ˈtriːtmənts/ | cá nhân hóa phương pháp điều trị
+early detection of diseases | /ˈɜːli dɪˈtekʃən əv dɪˈziːzɪz/ | phát hiện bệnh sớm
+analyze medical images | /ˈænəlaɪz ˈmedɪkəl ˈɪmɪdʒɪz/ | phân tích hình ảnh y khoa
+detect abnormalities | /dɪˈtekt ˌæbnɔːˈmælətiz/ | phát hiện những bất thường
+improve learning outcomes | /ɪmˈpruːv ˈlɜːnɪŋ ˈaʊtkʌmz/ | cải thiện kết quả học tập
+personalized learning experiences | /ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ɪkˈspɪəriənsɪz/ | trải nghiệm học tập được cá nhân hóa
+cater to individual student needs | /ˈkeɪtə tə ˌɪndɪˈvɪdʒuəl ˈstjuːdənt niːdz/ | đáp ứng nhu cầu riêng của từng học sinh
+improve educational outcomes | /ɪmˈpruːv ˌedʒuˈkeɪʃənəl ˈaʊtkʌmz/ | nâng cao kết quả giáo dục
+provide personalized medicine | /prəˈvaɪd ˈpɜːsənəlaɪzd ˈmedɪsɪn/ | cung cấp dịch vụ y học cá thể hóa
+ethical considerations | /ˈeθɪkəl kənˌsɪdəˈreɪʃənz/ | những cân nhắc về đạo đức
+ethical issues | /ˈeθɪkəl ˈɪʃuːz/ | các vấn đề đạo đức
+ethical concerns | /ˈeθɪkəl kənˈsɜːnz/ | những quan ngại về đạo đức
+privacy issues | /ˈprɪvəsi ˈɪʃuːz/ | các vấn đề về quyền riêng tư
+personal data | /ˈpɜːsənəl ˈdeɪtə/ | dữ liệu cá nhân
+data collection | /ˈdeɪtə kəˈlekʃən/ | việc thu thập dữ liệu
+data storage | /ˈdeɪtə ˈstɔːrɪdʒ/ | việc lưu trữ dữ liệu
+loss of privacy | /lɒs əv ˈprɪvəsi/ | sự mất quyền riêng tư
+human oversight | /ˈhjuːmən ˈəʊvəsaɪt/ | sự giám sát của con người
+human responsibility | /ˈhjuːmən rɪˌspɒnsəˈbɪləti/ | trách nhiệm của con người
+robust regulation | /rəʊˈbʌst ˌreɡjuˈleɪʃən/ | sự quản lý chặt chẽ, hiệu quả
+responsible AI development | /rɪˈspɒnsəbl ˌeɪˈaɪ dɪˈveləpmənt/ | phát triển AI có trách nhiệm
+biased decision-making | /ˈbaɪəst dɪˈsɪʒən ˌmeɪkɪŋ/ | việc ra quyết định thiên vị
+discriminatory outcomes | /dɪˈskrɪmɪnətəri ˈaʊtkʌmz/ | những kết quả mang tính phân biệt đối xử
+economic disruption | /ˌiːkəˈnɒmɪk dɪsˈrʌpʃən/ | sự xáo trộn kinh tế
+economic inequality | /ˌiːkəˈnɒmɪk ˌɪnɪˈkwɒləti/ | bất bình đẳng kinh tế
+job displacement | /dʒɒb dɪsˈpleɪsmənt/ | sự thay thế lao động
+job opportunities | /dʒɒb ˌɒpəˈtjuːnətiz/ | cơ hội việc làm
+safeguard individual privacy | /ˈseɪfɡɑːd ˌɪndɪˈvɪdʒuəl ˈprɪvəsi/ | bảo vệ quyền riêng tư cá nhân
+address ethical concerns | /əˈdres ˈeθɪkəl kənˈsɜːnz/ | giải quyết các quan ngại về đạo đức
+address complex challenges | /əˈdres ˈkɒmpleks ˈtʃælɪndʒɪz/ | giải quyết những thách thức phức tạp
+tackle global challenges | /ˈtækl ˈɡləʊbəl ˈtʃælɪndʒɪz/ | giải quyết các thách thức toàn cầu
+climate change | /ˈklaɪmət tʃeɪndʒ/ | biến đổi khí hậu
+food security | /ˈfuːd sɪˌkjʊərəti/ | an ninh lương thực
+improve human life | /ɪmˈpruːv ˈhjuːmən laɪf/ | cải thiện cuộc sống con người
+enhance daily lives | /ɪnˈhɑːns ˈdeɪli laɪvz/ | nâng cao chất lượng cuộc sống hằng ngày
+increase productivity | /ɪnˈkriːs ˌprɒdʌkˈtɪvəti/ | tăng năng suất
+improve customer service | /ɪmˈpruːv ˈkʌstəmə ˈsɜːvɪs/ | cải thiện dịch vụ khách hàng
+optimize pricing strategies | /ˈɒptɪmaɪz ˈpraɪsɪŋ ˈstrætədʒiz/ | tối ưu hóa chiến lược định giá
+predict purchasing behavior | /prɪˈdɪkt ˈpɜːtʃəsɪŋ bɪˈheɪvjə/ | dự đoán hành vi mua sắm
+manage inventory | /ˈmænɪdʒ ˈɪnvəntri/ | quản lý hàng tồn kho
+detect fraud | /dɪˈtekt frɔːd/ | phát hiện gian lận
+manage risks | /ˈmænɪdʒ rɪsks/ | quản lý rủi ro
+create new job opportunities | /kriˈeɪt njuː dʒɒb ˌɒpəˈtjuːnətiz/ | tạo ra cơ hội việc làm mới
