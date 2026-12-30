@@ -123,7 +123,7 @@ export function lobby(root, live, room, base) {
           rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Cả lớp làm cùng một vòng, thứ tự câu mỗi người một khác. 50 câu đầu là nghĩa của từ. Trả lời càng nhanh điểm càng cao.'),
           rule('fast_forward', 'Vote Skip', 'Xong vòng thì đợi cả lớp. Khi 2/3 lớp đã xong, các bạn đó được vote. Đủ 1/3 số phiếu thì ai chưa xong bị bỏ qua các câu còn lại, không có điểm.'),
           rule('wand', '3 powerup mới mỗi vòng', 'Sau 10 câu powerup được đổi mới, cái chưa dùng sẽ mất.'),
-          rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể ×3, ×2, ×1,75, ×1,5, ×1,25, giữ nguyên, ×0,75 hoặc ×0,5. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
+          rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể nhân từ ×0,5 đến ×3, hay gặp nhất là ×1,25. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
           rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
           rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text),
           rule('shield_checkmark', ALL_POWERUPS.shield.name, ALL_POWERUPS.shield.text)));

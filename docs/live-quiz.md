@@ -48,11 +48,11 @@ The site and this repository are public, so a curious student can read the quest
 - Players who were not seen for 40 seconds are not counted, and nor is the host's own page.
 - Points per question are the same as in solo tests.
 - Every round starts with 3 new powerups. Unused ones from the last round are gone. All 12 have the same chance: the 9 from solo tests, "Cướp điểm", "Động đất" and "Khiên".
-- "Cướp điểm" takes 25% to 75% of the points of a random player who was online in the last 40 seconds or has finished. The wheel is only a picture of what the server already drew.
+- "Cướp điểm" takes 15% to 30% of the points (low values are a bit more likely, 21% on average) of a random player who was online in the last 40 seconds or has finished. The wheel is only a picture of what the server already drew.
 - "Động đất" shakes the screen of a random player for 4.5 seconds.
 - "Khiên" lasts 45 seconds. Nobody can steal from or shake that player, and the host's drops bounce off, except the gift. A second one adds 45 seconds.
 - All three work in addition to the one powerup per question, and thinking time stops during the wheel and the shaking. With no possible target the player keeps the powerup.
-- After every 10 questions the player opens one of 3 boxes. The other two stay closed. The 9 results have the same chance: total points ×3, ×2, ×1.75, ×1.5, ×1.25, ×1, ×0.75, ×0.5, or one more powerup. That extra powerup stays until it is used, also in later rounds. The box after the last question never holds a powerup.
+- After every 10 questions the player opens one of 3 boxes. The other two stay closed. The result multiplies the total points by ×0.5 to ×3 in steps of 0.25, or adds one more powerup. ×1.25 is the most likely (20%), ×3 the least (2%). The chances are the `weight` values in `BOXES` in `web/src/game/live.js`. That extra powerup stays until it is used, also in later rounds. The box after the last question never holds a powerup.
 - Memes are always on.
 
 ## Lost connections

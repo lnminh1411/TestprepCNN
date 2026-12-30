@@ -3,12 +3,13 @@ import { seeded, shuffled } from './random.js';
 import { scoreAnswer, speedLeft } from './scoring.js';
 
 // The rules of a live game. Pure: the server keeps the real state, the page uses the same code to show points at once.
-export const ROUND = 10, FRESH = 3, STEAL_MIN = 25, STEAL_MAX = 75, TOP_SCORE = 1e15;
+export const ROUND = 10, FRESH = 3, STEAL_MIN = 15, STEAL_MAX = 30, TOP_SCORE = 1e15;
 
-/** Every result has the same chance. `times` works on the total score. */
+/** `times` works on the total score. `weight` is the chance in percent, highest at x1.25. */
 export const BOXES = {
-  x3: { times: 3 }, x2: { times: 2 }, x175: { times: 1.75 }, x15: { times: 1.5 }, x125: { times: 1.25 },
-  x1: { times: 1 }, x075: { times: 0.75 }, x05: { times: 0.5 }, power: { times: 1 },
+  x3: { times: 3, weight: 2 }, x275: { times: 2.75, weight: 3 }, x25: { times: 2.5, weight: 4 }, x225: { times: 2.25, weight: 5 },
+  x2: { times: 2, weight: 8 }, x175: { times: 1.75, weight: 11 }, x15: { times: 1.5, weight: 15 }, x125: { times: 1.25, weight: 20 },
+  x1: { times: 1, weight: 10 }, x075: { times: 0.75, weight: 7 }, x05: { times: 0.5, weight: 4 }, power: { times: 1, weight: 11 },
 };
 
 const pick = (list, random) => list[Math.floor(random() * list.length)];
@@ -69,12 +70,19 @@ export function answerQuestion(state, score, q, { share, ms, power = null, super
   return { points: r.points, score: Math.min(TOP_SCORE, r.score), state: { ...after, i: state.i + 1, streak: r.streak, rights: state.rights + (r.full ? 1 : 0), shares: state.shares + share } };
 }
 
+/** Takes one result out of the pool, by weight. */
+function drawBox(pool, random) {
+  let left = random() * pool.reduce((sum, id) => sum + BOXES[id].weight, 0);
+  const at = pool.findIndex((id) => (left -= BOXES[id].weight) < 0);
+  return pool.splice(at, 1)[0];
+}
+
 /** Three different results, the player gets boxes[choice]. The last box has no powerup, there is no question left to use it on. */
 export function openBox(state, score, choice, total, random = Math.random) {
   const last = state.i >= total;
   const pool = Object.keys(BOXES).filter((id) => !last || id !== 'power');
-  const boxes = Array.from({ length: 3 }, () => pool.splice(Math.floor(random() * pool.length), 1)[0]);
-  const result = boxes[choice];
+  const result = drawBox(pool, random); // first, so its chance is exactly its weight
+  const boxes = [drawBox(pool, random), drawBox(pool, random)].toSpliced(choice, 0, result);
   const extra = [...state.extra];
   const gained = result === 'power' ? drawOne(extra, random) : null;
   if (gained) extra.push(gained);
@@ -94,7 +102,8 @@ export const DROPS = {
 };
 export const TAX = 0.1;
 
+/** Whole percent of the victim's score. The power of 1.5 makes low values a bit more likely. */
 export function stealFrom(score, random = Math.random) {
-  const percent = STEAL_MIN + Math.floor(random() * (STEAL_MAX - STEAL_MIN + 1));
+  const percent = STEAL_MIN + Math.floor(random() ** 1.5 * (STEAL_MAX - STEAL_MIN + 1));
   return { percent, amount: Math.max(1, Math.round((score * percent) / 100)) };
 }

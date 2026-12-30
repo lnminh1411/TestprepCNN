@@ -39,10 +39,10 @@ export async function stealWheel({ to, names, percent, amount }) {
   const stop = 360 * 6 - (at + 0.5) * size - (Math.random() - 0.5) * size * 0.7;
   if (reducedMotion()) wheel.style.rotate = `${stop}deg`;
   else {
-    wheel.animate([{ rotate: '0deg' }, { rotate: `${stop}deg` }], { duration: SPIN_MS, easing: 'cubic-bezier(.12, .7, .1, 1)', fill: 'forwards' });
+    const turn = wheel.animate([{ rotate: '0deg' }, { rotate: `${stop}deg` }], { duration: SPIN_MS, easing: 'cubic-bezier(.12, .7, .1, 1)', fill: 'forwards' });
     let gap = 60; // clicks that slow down with the wheel
     for (let t = 0; t < SPIN_MS - 300; t += gap, gap *= 1.13) setTimeout(() => sound('click'), t);
-    await wait(SPIN_MS);
+    await Promise.race([turn.finished, wait(SPIN_MS + 1500)]); // a slow phone draws late: name the victim when the wheel has stopped
   }
   line.replaceChildren(h('span pop inline-block', null, `Cướp ${percent}% của ${to}`), h('br'), h('span pop inline-block text-ok', null, `+${points(amount)} điểm`));
   sound('streak');

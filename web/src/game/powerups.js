@@ -14,7 +14,7 @@ export const POWERUPS = {
 
 /** Only in live games. They act at once and do not count as the powerup of the question. */
 export const LIVE_ONLY = {
-  steal: { name: 'Cướp điểm', icon: 'money', text: 'Cướp 25% đến 75% điểm của một bạn ngẫu nhiên' },
+  steal: { name: 'Cướp điểm', icon: 'money', text: 'Cướp 15% đến 30% điểm của một bạn ngẫu nhiên' },
   shake: { name: 'Động đất', icon: 'phone_vibrate', text: 'Rung màn hình của một bạn ngẫu nhiên' },
   shield: { name: 'Khiên', icon: 'shield_checkmark', text: 'Chặn cướp điểm, động đất và đòn của host trong 45 giây' },
 };

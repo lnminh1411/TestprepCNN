@@ -95,7 +95,7 @@ test('live game: boxes come every 10 questions, extras stay, fresh powerups are 
   const why = 'verified 2026-12-30 with 35 simulated players: round rules of the live quiz the class plays on 31/12';
   const { answerQuestion, boxDue, BOXES, held, newState, openBox } = await import('../web/src/game/live.js');
   const seen = new Set();
-  for (let game = 0; game < 400; game++) {
+  for (let game = 0; game < 1000; game++) {
     let state = newState(), score = 1000;
     assert.equal(held(state).length, 3, why);
     for (let i = 0; i < 10; i++) {
@@ -111,7 +111,7 @@ test('live game: boxes come every 10 questions, extras stay, fresh powerups are 
     assert.equal(boxDue(next.state), false, why);
     assert.equal(held(openBox({ ...next.state, i: 20 }, 0, 0, 20).state).length, next.state.extra.length, `${why}: no new powerups after the last question`);
   }
-  assert.equal(seen.size, 9, `${why}: every result must be possible`);
+  assert.equal(seen.size, Object.keys(BOXES).length, `${why}: every result must be possible`);
 });
 
 test('live game: the class moves from round to round together', async () => {
