@@ -1,5 +1,5 @@
-import { ALL_POWERUPS } from './powerups.js';
-import { pickOrder, seeded } from './random.js';
+import { ALL_POWERUPS, SHIELD_MS } from './powerups.js';
+import { seeded, shuffled } from './random.js';
 import { scoreAnswer, speedLeft } from './scoring.js';
 
 // The rules of a live game. Pure: the server keeps the real state, the page uses the same code to show points at once.
@@ -28,8 +28,26 @@ function drawRound(extra, random) {
 /** i: answered questions. base: powerups of this round. extra: powerups from boxes, kept until used. box: rounds whose box is open. */
 export const newState = (random = Math.random) => ({ i: 0, streak: 0, rights: 0, shares: 0, box: 0, base: drawRound([], random), extra: [] });
 
-/** Every player gets their own order, the same one after a reload. */
-export const orderOf = (questions, room, browser) => pickOrder(questions, seeded(`${room}:${browser}`));
+/** Everyone gets the same 10 questions in a round, each in their own order. The pinned ones (the basics) fill the first rounds. */
+export function orderOf(questions, room, browser) {
+  const random = seeded(room), mine = seeded(`${room}:${browser}`);
+  const ids = [true, false].flatMap((first) => shuffled(questions.filter((q) => Boolean(q.pinned) === first), random)).map((q) => q.id);
+  return Array.from({ length: Math.ceil(ids.length / ROUND) }, (_, r) => shuffled(ids.slice(r * ROUND, (r + 1) * ROUND), mine)).flat();
+}
+
+/** A round opens for everyone at once. When 2/3 of the players have finished it, those may vote to skip the rest. */
+export const mayAnswer = (state, round) => state.i < round * ROUND;
+export function tally(players, finished, votes) {
+  const need = Math.ceil((players * 2) / 3), votesNeed = Math.ceil(need / 3);
+  const voting = players > 0 && finished >= need && finished < players;
+  return { players, finished, need, votes, votesNeed, voting, over: players > 0 && (finished >= players || (voting && votes >= votesNeed)) };
+}
+/** Someone who comes in later starts with the round that is running. */
+export const lateState = (round, random = Math.random) => ({ ...newState(random), i: (round - 1) * ROUND, box: round - 1 });
+
+export const shielded = (state, now) => (state.shield ?? 0) > now;
+/** The time that is left on a running shield is kept. */
+export const raiseShield = (state, now) => ({ ...state, shield: Math.max(now, state.shield ?? 0) + SHIELD_MS });
 
 export const boxDue = (state) => state.i > 0 && state.i % ROUND === 0 && state.box < state.i / ROUND;
 export const held = (state) => [...state.base, ...state.extra];

@@ -2,7 +2,7 @@ import { liveCall } from '../lib/api.js';
 import { load, save } from '../lib/store.js';
 import { answerQuestion } from '../game/live.js';
 
-const POLL_MS = 3000, HIDDEN_MS = 12_000, RETRY_MS = 1500;
+const POLL_MS = 2000, HIDDEN_MS = 12_000, RETRY_MS = 1500;
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
 /**
@@ -15,10 +15,12 @@ export function connect(room, questionAt) {
   const kept = { queue: [], since: null, ...load(key, {}) };
   const store = () => save(key, kept);
   const on = { change() {}, event() {}, offline() {} };
+  let skew = 0; // server clock minus this one
   let last = null, closed = false, timer = null, pumping = null;
 
   function take(reply) {
     if (!reply?.rows) return;
+    skew = reply.now - Date.now();
     const old = last?.me && reply.me && reply.me.v < last.me.v; // overtaken by a later reply
     last = { ...reply, me: old ? last.me : reply.me, log: reply.log ?? last?.log };
     const since = kept.since;
@@ -74,6 +76,7 @@ export function connect(room, questionAt) {
   const link = {
     password: null, on, kept, call, store, idle, insist, poll,
     last: () => last,
+    now: () => Date.now() + skew,
     /** { name, score, state } with the waiting answers counted, or null before joining. */
     me() {
       if (!last?.me) return null;

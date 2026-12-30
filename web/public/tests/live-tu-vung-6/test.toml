@@ -1,5 +1,5 @@
 # Built by Scripts/live/build.mjs. Change Scripts/live/vocab-test-6.mjs, not this file.
-# Pictures: Fluent Emoji by Microsoft, MIT license.
+# Pictures: Fluent Emoji by Microsoft, MIT license. Photos and videos: see each guide.
 title = "Từ vựng: Practice Test 6"
 section = "Live Quiz"
 
@@ -8,6 +8,7 @@ id = "q001"
 type = "multiple_choice"
 prompt = "**artificial intelligence** nghĩa là gì?"
 time = 20
+pinned = true
 image = "q001.svg"
 image_alt = "Hình minh họa"
 hint = "artificial flowers = hoa giả, do người làm ra."
@@ -20,809 +21,402 @@ answer = 0
 [[questions]]
 id = "q002"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The video app uses a clever ___ to decide which clip you see next.\""
-time = 20
-image = "q002.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: thuật toán."
-guide = "**algorithm** /ˈælɡərɪðəm/: thuật toán\nỨng dụng dùng thuật toán để chọn video tiếp theo."
-example_image = "q002-card.svg"
-example_alt = "algorithm: thuật toán"
-options = [ "algorithm", "surgery", "catastrophe", "staple" ]
-answer = 0
-
-[[questions]]
-id = "q003"
-type = "multiple_choice"
 prompt = "Khi máy tính tự học từ dữ liệu thay vì được lập trình từng bước, đó là"
 time = 20
-image = "q003.svg"
+pinned = true
+image = "q002.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: học máy."
+hint = "Lĩnh vực này là một phần của AI."
 guide = "**machine learning** /məˈʃiːn ˈlɜːnɪŋ/: học máy\nmachine = máy, learning = việc học."
-example_image = "q003-card.svg"
+example_image = "q002-card.svg"
 example_alt = "machine learning: học máy"
 options = [ "machine learning", "human oversight", "food security", "customer service" ]
 answer = 0
 
 [[questions]]
-id = "q004"
+id = "q003"
 type = "multiple_choice"
 prompt = "**neural network** lấy cảm hứng từ bộ phận nào của cơ thể?"
 time = 20
-image = "q004.svg"
+pinned = true
+image = "q003.svg"
 image_alt = "Hình minh họa"
 hint = "neural nói về các tế bào thần kinh."
 guide = "**neural network** /ˈnjʊərəl ˈnetwɜːk/: mạng nơ-ron\nneural = thuộc về thần kinh, network = mạng lưới."
-example_image = "q004-card.svg"
+example_image = "q003-card.svg"
 example_alt = "neural network: mạng nơ-ron"
 options = [ "bộ não", "trái tim", "đôi mắt", "lá phổi" ]
 answer = 0
 
 [[questions]]
-id = "q005"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"An ___ car can drive itself without a human driver.\""
-time = 20
-image = "q005.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: tự động, tự chủ."
-guide = "**autonomous** /ɔːˈtɒnəməs/: tự động, tự chủ\nXe tự lái không cần người điều khiển."
-example_image = "q005-card.svg"
-example_alt = "autonomous: tự động, tự chủ"
-options = [ "autonomous", "ethical", "obsolete", "miserly" ]
-answer = 0
-
-[[questions]]
-id = "q006"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Parrots can ___ human speech.\""
-time = 20
-image = "q006.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: bắt chước, mô phỏng."
-guide = "**mimic** /ˈmɪmɪk/: bắt chước, mô phỏng\nCon vẹt bắt chước tiếng người."
-example_image = "q006-card.svg"
-example_alt = "mimic: bắt chước, mô phỏng"
-options = [ "mimic", "emit", "diagnose", "deploy" ]
-answer = 0
-
-[[questions]]
-id = "q007"
-type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **replicate**?\n\"Scientists tried to replicate the experiment in another lab.\""
-time = 20
-image = "q007.svg"
-image_alt = "Hình minh họa"
-hint = "**replicate** = tái tạo, mô phỏng."
-guide = "**replicate** /ˈreplɪkeɪt/: tái tạo, mô phỏng\nreplicate = làm lại y như bản gốc, nên gần với copy."
-example_image = "q007-card.svg"
-example_alt = "replicate: tái tạo, mô phỏng"
-options = [ "copy", "cancel", "predict", "hide" ]
-answer = 0
-
-[[questions]]
-id = "q008"
-type = "multiple_choice"
-prompt = "Bạn nhắn tin hỏi giờ mở cửa lúc 2 giờ sáng và được trả lời ngay. Khả năng cao bạn đang nói chuyện với"
-time = 20
-image = "q008.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: chương trình trò chuyện tự động."
-guide = "**chatbot** /ˈtʃætbɒt/: chương trình trò chuyện tự động\nChatbot trò chuyện tự động, không cần nghỉ."
-example_image = "q008-card.svg"
-example_alt = "chatbot: chương trình trò chuyện tự động"
-options = [ "a chatbot", "a virus", "a catastrophe", "a dataset" ]
-answer = 0
-
-[[questions]]
-id = "q009"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The app is ___: it changes the difficulty to match each learner.\""
-time = 20
-image = "q009.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: có khả năng thích ứng."
-guide = "**adaptive** /əˈdæptɪv/: có khả năng thích ứng\nỨng dụng thay đổi theo người học, tức là có khả năng thích ứng."
-example_image = "q009-card.svg"
-example_alt = "adaptive: có khả năng thích ứng"
-options = [ "adaptive", "predefined", "obsolete", "extravagant" ]
-answer = 0
-
-[[questions]]
-id = "q010"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The white dove has a ___ meaning: it stands for peace.\""
-time = 20
-image = "q010.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: mang tính biểu tượng."
-guide = "**symbolic** /sɪmˈbɒlɪk/: mang tính biểu tượng\nChim bồ câu trắng là biểu tượng của hòa bình."
-example_image = "q010-card.svg"
-example_alt = "symbolic: mang tính biểu tượng"
-options = [ "symbolic", "medical", "frugal", "autonomous" ]
-answer = 0
-
-[[questions]]
-id = "q011"
+id = "q004"
 type = "multiple_choice"
 prompt = "**predefined** gồm **pre-** và **defined**. Tiền tố **pre-** mang nghĩa"
 time = 20
-image = "q011.svg"
+pinned = true
+image = "q004.svg"
 image_alt = "Hình minh họa"
 hint = "Nghĩ tới preview = xem trước, prepare = chuẩn bị."
 guide = "**predefined** /ˌpriːdɪˈfaɪnd/: được xác định trước\npre- = trước, như trong precaution (phòng ngừa từ trước) và predict (đoán trước)."
-example_image = "q011-card.svg"
+example_image = "q004-card.svg"
 example_alt = "predefined: được xác định trước"
 options = [ "trước", "sau", "không", "lại" ]
 answer = 0
 
 [[questions]]
-id = "q012"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Without quick medical ___, the patient could have died.\""
-time = 20
-image = "q012.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự can thiệp."
-guide = "**intervention** /ˌɪntəˈvenʃən/: sự can thiệp\nCần sự can thiệp y tế kịp thời."
-example_image = "q012-card.svg"
-example_alt = "intervention: sự can thiệp"
-options = [ "intervention", "prestige", "inventory", "resentment" ]
-answer = 0
-
-[[questions]]
-id = "q013"
+id = "q005"
 type = "multiple_choice"
 prompt = "**innovation** nghĩa là gì?"
 time = 20
-image = "q013.svg"
+pinned = true
+image = "q005.svg"
 image_alt = "Hình minh họa"
 hint = "Gốc nov có trong novel = mới lạ và renovate = sửa cho mới."
 guide = "**innovation** /ˌɪnəˈveɪʃən/: sự đổi mới, sáng tạo\nGốc nov- = mới, như trong novel, renovate."
-example_image = "q013-card.svg"
+example_image = "q005-card.svg"
 example_alt = "innovation: sự đổi mới, sáng tạo"
 options = [ "sự đổi mới, sáng tạo", "sự lặp lại", "sự lo ngại", "sự phân biệt đối xử" ]
 answer = 0
 
 [[questions]]
-id = "q014"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The new vaccine was a major ___ after years of failed attempts.\""
-time = 20
-image = "q014.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: bước đột phá."
-guide = "**breakthrough** /ˈbreɪkθruː/: bước đột phá\nSau nhiều năm thất bại mới có bước đột phá."
-example_image = "q014-card.svg"
-example_alt = "breakthrough: bước đột phá"
-options = [ "breakthrough", "displacement", "bias", "inequality" ]
-answer = 0
-
-[[questions]]
-id = "q015"
-type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **optimize**?\n\"We need to optimize the website so that it loads faster.\""
-time = 20
-image = "q015.svg"
-image_alt = "Hình minh họa"
-hint = "**optimize** = tối ưu hóa."
-guide = "**optimize** /ˈɒptɪmaɪz/: tối ưu hóa\noptimize = làm cho tốt nhất có thể."
-example_image = "q015-card.svg"
-example_alt = "optimize: tối ưu hóa"
-options = [ "improve as much as possible", "delete completely", "copy exactly", "delay slightly" ]
-answer = 0
-
-[[questions]]
-id = "q016"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The company will ___ the new system in all its offices next month.\""
-time = 20
-image = "q016.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: triển khai, đưa vào sử dụng."
-guide = "**deploy** /dɪˈplɔɪ/: triển khai, đưa vào sử dụng\ndeploy a system = đưa hệ thống vào sử dụng."
-example_image = "q016-card.svg"
-example_alt = "deploy: triển khai, đưa vào sử dụng"
-options = [ "deploy", "astound", "resent", "diagnose" ]
-answer = 0
-
-[[questions]]
-id = "q017"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Wind farms ___ clean electricity for the city.\""
-time = 20
-image = "q017.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: tạo ra, sản sinh."
-guide = "**generate** /ˈdʒenəreɪt/: tạo ra, sản sinh\ngenerate electricity = sản sinh ra điện."
-example_image = "q017-card.svg"
-example_alt = "generate: tạo ra, sản sinh"
-options = [ "generate", "regurgitate", "outshine", "cater" ]
-answer = 0
-
-[[questions]]
-id = "q018"
-type = "multiple_choice"
-prompt = "Xem xét dữ liệu thật kỹ để tìm ra ý nghĩa của nó là"
-time = 20
-image = "q018.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: phân tích."
-guide = "**analyze** /ˈænəlaɪz/: phân tích\nanalyze (v) → analysis (n): sự phân tích."
-example_image = "q018-card.svg"
-example_alt = "analyze: phân tích"
-options = [ "analyze", "emit", "wipe out", "mimic" ]
-answer = 0
-
-[[questions]]
-id = "q019"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The doctor made a ___ after looking at the test results.\""
-time = 20
-image = "q019.svg"
-image_alt = "Hình minh họa"
-hint = "Sau mạo từ \"a\" cần loại từ gì?"
-guide = "**diagnosis** /ˌdaɪəɡˈnəʊsɪs/: sự chẩn đoán\n**diagnose** /ˈdaɪəɡnəʊz/: chẩn đoán bệnh\nSau \"a\" cần danh từ: make a diagnosis. Động từ là diagnose."
-example_image = "q019-card.svg"
-example_alt = "diagnosis: sự chẩn đoán; diagnose: chẩn đoán bệnh"
-options = [ "diagnosis", "diagnose", "diagnosed", "diagnosing" ]
-answer = 0
-
-[[questions]]
-id = "q020"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"She is receiving ___ for a broken leg.\""
-time = 20
-image = "q020.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự điều trị."
-guide = "**treatment** /ˈtriːtmənt/: sự điều trị\nreceive treatment = được điều trị."
-example_image = "q020-card.svg"
-example_alt = "treatment: sự điều trị"
-options = [ "treatment", "privacy", "regulation", "surveillance" ]
-answer = 0
-
-[[questions]]
-id = "q021"
+id = "q006"
 type = "multiple_choice"
 prompt = "**personalized medicine** là cách chữa bệnh"
 time = 20
-image = "q021.svg"
+pinned = true
+image = "q006.svg"
 image_alt = "Hình minh họa"
 hint = "person = người, personal = của riêng một người."
 guide = "**personalized medicine** /ˈpɜːsənəlaɪzd ˈmedɪsɪn/: y học cá thể hóa\npersonalized = được làm riêng cho từng người."
-example_image = "q021-card.svg"
+example_image = "q006-card.svg"
 example_alt = "personalized medicine: y học cá thể hóa"
 options = [ "phù hợp với từng bệnh nhân", "giống nhau cho mọi người", "không dùng thuốc", "chỉ dành cho bác sĩ" ]
 answer = 0
 
 [[questions]]
-id = "q022"
-type = "multiple_choice"
-prompt = "Danh từ của động từ **detect** là"
-time = 20
-image = "q022.svg"
-image_alt = "Hình minh họa"
-hint = "Đuôi danh từ hay gặp nhất: action, education."
-guide = "**detection** /dɪˈtekʃən/: sự phát hiện\ndetection = sự phát hiện. Detective là thám tử, còn detectable là tính từ."
-example_image = "q022-card.svg"
-example_alt = "detection: sự phát hiện"
-options = [ "detection", "detective", "detecting", "detectable" ]
-answer = 0
-
-[[questions]]
-id = "q023"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The scan showed an ___ in his heart, so he needs more tests.\""
-time = 20
-image = "q023.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự bất thường."
-guide = "**abnormality** /ˌæbnɔːˈmæləti/: sự bất thường\nab- + normal: không bình thường."
-example_image = "q023-card.svg"
-example_alt = "abnormality: sự bất thường"
-options = [ "abnormality", "algorithm", "advancement", "application" ]
-answer = 0
-
-[[questions]]
-id = "q024"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"He had ___ to remove his appendix.\""
-time = 20
-image = "q024.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: phẫu thuật."
-guide = "**surgery** /ˈsɜːdʒəri/: phẫu thuật\nhave surgery = được phẫu thuật."
-example_image = "q024-card.svg"
-example_alt = "surgery: phẫu thuật"
-options = [ "surgery", "surveillance", "sustainability", "staple" ]
-answer = 0
-
-[[questions]]
-id = "q025"
-type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **surveillance**?\n\"The building is under 24-hour surveillance.\""
-time = 20
-image = "q025.svg"
-image_alt = "Hình minh họa"
-hint = "**surveillance** = sự giám sát, theo dõi."
-guide = "**surveillance** /sɜːˈveɪləns/: sự giám sát, theo dõi\nunder surveillance = đang bị theo dõi, giám sát."
-example_image = "q025-card.svg"
-example_alt = "surveillance: sự giám sát, theo dõi"
-options = [ "close watch", "heavy rain", "full repair", "free sale" ]
-answer = 0
-
-[[questions]]
-id = "q026"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Is it ___ to test cosmetics on animals?\""
-time = 20
-image = "q026.svg"
-image_alt = "Hình minh họa"
-hint = "Sau \"Is it\" cần loại từ gì?"
-guide = "**ethical** /ˈeθɪkəl/: thuộc về đạo đức\n**ethics** /ˈeθɪks/: đạo đức học, các nguyên tắc đạo đức\nSau \"is it\" cần tính từ: ethical. Ethics là danh từ."
-example_image = "q026-card.svg"
-example_alt = "ethical: thuộc về đạo đức; ethics: đạo đức học, các nguyên tắc đạo đức"
-options = [ "ethical", "ethics", "ethically", "ethic" ]
-answer = 0
-
-[[questions]]
-id = "q027"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"After careful ___, she turned down the job offer.\""
-time = 20
-image = "q027.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự cân nhắc, xem xét."
-guide = "**consideration** /kənˌsɪdəˈreɪʃən/: sự cân nhắc, xem xét\nafter careful consideration = sau khi cân nhắc kỹ."
-example_image = "q027-card.svg"
-example_alt = "consideration: sự cân nhắc, xem xét"
-options = [ "consideration", "discrimination", "displacement", "disruption" ]
-answer = 0
-
-[[questions]]
-id = "q028"
+id = "q007"
 type = "multiple_choice"
 prompt = "Bạn không muốn ai đọc trộm tin nhắn của mình. Bạn đang bảo vệ"
 time = 20
-image = "q028.svg"
+pinned = true
+image = "q007.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: quyền riêng tư."
+hint = "Từ này cùng gốc với private."
 guide = "**privacy** /ˈprɪvəsi/: quyền riêng tư\nprivacy = quyền riêng tư."
-example_image = "q028-card.svg"
+example_image = "q007-card.svg"
 example_alt = "privacy: quyền riêng tư"
 options = [ "your privacy", "your prestige", "your inventory", "your staple food" ]
 answer = 0
 
 [[questions]]
-id = "q029"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Teenagers often want more ___ so that they can make their own choices.\""
-time = 20
-image = "q029.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: quyền tự chủ, tính tự chủ."
-guide = "**autonomy** /ɔːˈtɒnəmi/: quyền tự chủ, tính tự chủ\nautonomy = quyền tự quyết. Tính từ là autonomous."
-example_image = "q029-card.svg"
-example_alt = "autonomy: quyền tự chủ, tính tự chủ"
-options = [ "autonomy", "cancer", "catastrophe", "bias" ]
-answer = 0
-
-[[questions]]
-id = "q030"
-type = "multiple_choice"
-prompt = "Từ nào **trái nghĩa** với **transparency**?\n\"The public demanded transparency about how the money was spent.\""
-time = 20
-image = "q030.svg"
-image_alt = "Hình minh họa"
-hint = "**transparency** = tính minh bạch."
-guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\ntransparency = minh bạch, trái với secrecy = sự giấu giếm."
-example_image = "q030-card.svg"
-example_alt = "transparency: tính minh bạch"
-options = [ "secrecy", "honesty", "openness", "clarity" ]
-answer = 0
-
-[[questions]]
-id = "q031"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"It is the driver's ___ to check the brakes before a long trip.\""
-time = 20
-image = "q031.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: trách nhiệm."
-guide = "**responsibility** /rɪˌspɒnsəˈbɪləti/: trách nhiệm\nIt is one's responsibility to do something = trách nhiệm của ai."
-example_image = "q031-card.svg"
-example_alt = "responsibility: trách nhiệm"
-options = [ "responsibility", "inequality", "resentment", "abnormality" ]
-answer = 0
-
-[[questions]]
-id = "q032"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"New government ___ limit how much smoke factories can release.\""
-time = 20
-image = "q032.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự quản lý, quy định."
-guide = "**regulation** /ˌreɡjuˈleɪʃən/: sự quản lý, quy định\nregulations = các quy định do nhà nước đặt ra."
-example_image = "q032-card.svg"
-example_alt = "regulation: sự quản lý, quy định"
-options = [ "regulations", "surgeries", "chatbots", "viruses" ]
-answer = 0
-
-[[questions]]
-id = "q033"
+id = "q008"
 type = "multiple_choice"
 prompt = "**human oversight** đối với AI nghĩa là"
 time = 20
-image = "q033.svg"
+pinned = true
+image = "q008.svg"
 image_alt = "Hình minh họa"
 hint = "over = ở trên, sight = nhìn. human đứng trước nói ai là người nhìn."
 guide = "**oversight** /ˈəʊvəsaɪt/: sự giám sát\noversight ở đây là sự giám sát."
-example_image = "q033-card.svg"
+example_image = "q008-card.svg"
 example_alt = "oversight: sự giám sát"
 options = [ "con người giám sát AI", "AI giám sát con người", "con người bỏ quên AI", "AI thay thế con người" ]
 answer = 0
 
 [[questions]]
-id = "q034"
-type = "multiple_choice"
-prompt = "Từ nào **trái nghĩa** với **bias**?\n\"The judge was accused of bias against the visiting team.\""
-time = 20
-image = "q034.svg"
-image_alt = "Hình minh họa"
-hint = "**bias** = sự thiên vị, định kiến."
-guide = "**bias** /ˈbaɪəs/: sự thiên vị, định kiến\nbias = thiên vị, trái với fairness = công bằng."
-example_image = "q034-card.svg"
-example_alt = "bias: sự thiên vị, định kiến"
-options = [ "fairness", "prejudice", "favouritism", "unfairness" ]
-answer = 0
-
-[[questions]]
-id = "q035"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Paying women less than men for the same job is a form of ___.\""
-time = 20
-image = "q035.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự phân biệt đối xử."
-guide = "**discrimination** /dɪˌskrɪmɪˈneɪʃən/: sự phân biệt đối xử\nCùng việc mà lương khác nhau vì giới tính là phân biệt đối xử."
-example_image = "q035-card.svg"
-example_alt = "discrimination: sự phân biệt đối xử"
-options = [ "discrimination", "innovation", "precaution", "transparency" ]
-answer = 0
-
-[[questions]]
-id = "q036"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The gap between rich and poor shows the ___ in our society.\""
-time = 20
-image = "q036.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự bất bình đẳng."
-guide = "**inequality** /ˌɪnɪˈkwɒləti/: sự bất bình đẳng\nin- + equality: không bình đẳng."
-example_image = "q036-card.svg"
-example_alt = "inequality: sự bất bình đẳng"
-options = [ "inequality", "autonomy", "treatment", "prestige" ]
-answer = 0
-
-[[questions]]
-id = "q037"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The storm caused serious ___ to flights and trains.\""
-time = 20
-image = "q037.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự gián đoạn, xáo trộn."
-guide = "**disruption** /dɪsˈrʌpʃən/: sự gián đoạn, xáo trộn\ncause disruption to = làm gián đoạn."
-example_image = "q037-card.svg"
-example_alt = "disruption: sự gián đoạn, xáo trộn"
-options = [ "disruption", "optimization", "sustainability", "diagnosis" ]
-answer = 0
-
-[[questions]]
-id = "q038"
-type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **apprehension**?\n\"She waited for the exam results with apprehension.\""
-time = 20
-image = "q038.svg"
-image_alt = "Hình minh họa"
-hint = "**apprehension** = sự lo ngại, e ngại."
-guide = "**apprehension** /ˌæprɪˈhenʃən/: sự lo ngại, e ngại\napprehension = lo ngại điều sắp xảy ra."
-example_image = "q038-card.svg"
-example_alt = "apprehension: sự lo ngại, e ngại"
-options = [ "anxiety", "excitement", "anger", "boredom" ]
-answer = 0
-
-[[questions]]
-id = "q039"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The new law has serious ___ for small businesses.\""
-time = 20
-image = "q039.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: hệ quả, hàm ý."
-guide = "**implication** /ˌɪmplɪˈkeɪʃən/: hệ quả, hàm ý\nhave implications for = gây ra hệ quả cho."
-example_image = "q039-card.svg"
-example_alt = "implication: hệ quả, hàm ý"
-options = [ "implications", "patients", "algorithms", "cancers" ]
-answer = 0
-
-[[questions]]
-id = "q040"
+id = "q009"
 type = "multiple_choice"
 prompt = "Dùng tài nguyên hôm nay mà vẫn giữ được cho thế hệ sau. Ý này gần nhất với"
 time = 20
-image = "q040.svg"
+pinned = true
+image = "q009.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: tính bền vững."
+hint = "Từ này có gốc sustain = duy trì."
 guide = "**sustainability** /səˌsteɪnəˈbɪləti/: tính bền vững\nsustain = duy trì lâu dài."
-example_image = "q040-card.svg"
+example_image = "q009-card.svg"
 example_alt = "sustainability: tính bền vững"
 options = [ "sustainability", "extravagance", "displacement", "surveillance" ]
 answer = 0
 
 [[questions]]
-id = "q041"
+id = "q010"
 type = "multiple_choice"
 prompt = "**food security** nghĩa là"
 time = 20
-image = "q041.svg"
+pinned = true
+image = "q010.svg"
 image_alt = "Hình minh họa"
 hint = "Đây là mục tiêu của các tổ chức chống nạn đói."
 guide = "**food security** /ˈfuːd sɪˌkjʊərəti/: an ninh lương thực\nKhông phải \"bảo vệ đồ ăn\", mà là an ninh lương thực."
-example_image = "q041-card.svg"
+example_image = "q010-card.svg"
 example_alt = "food security: an ninh lương thực"
 options = [ "ai cũng có đủ thức ăn an toàn", "có bảo vệ ở nhà hàng", "thức ăn được khóa trong tủ", "cấm bán thức ăn nhanh" ]
 answer = 0
 
 [[questions]]
-id = "q042"
+id = "q011"
 type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **prominent**?\n\"He is a prominent scientist in the field of AI.\""
-time = 20
-image = "q042.svg"
+prompt = "**autonomous** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q011.svg"
 image_alt = "Hình minh họa"
-hint = "**prominent** = nổi bật, có tiếng."
-guide = "**prominent** /ˈprɒmɪnənt/: nổi bật, có tiếng\nprominent = nổi bật, có tiếng."
-example_image = "q042-card.svg"
-example_alt = "prominent: nổi bật, có tiếng"
-options = [ "well-known", "unknown", "lazy", "careless" ]
+hint = "auto- có trong automatic."
+guide = "**autonomous** /ɔːˈtɒnəməs/: tự động, tự chủ\nauto- = tự, như trong automatic."
+example_image = "q011-card.svg"
+example_alt = "autonomous: tự động, tự chủ"
+options = [ "tự động, tự chủ", "lỗi thời", "keo kiệt", "có đạo đức" ]
 answer = 0
 
 [[questions]]
-id = "q043"
+id = "q012"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Her exam results were ___: ten out of ten in every subject.\""
-time = 20
-image = "q043.svg"
+prompt = "**sophisticated** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q012.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: xuất sắc, nổi trội."
-guide = "**outstanding** /aʊtˈstændɪŋ/: xuất sắc, nổi trội\nToàn điểm 10 là xuất sắc."
-example_image = "q043-card.svg"
-example_alt = "outstanding: xuất sắc, nổi trội"
-options = [ "outstanding", "miserly", "obsolete", "biased" ]
+hint = "Thường dùng cho máy móc, công nghệ hiện đại."
+guide = "**sophisticated** /səˈfɪstɪkeɪtɪd/: tinh vi, phức tạp\nsophisticated trái nghĩa với simple."
+example_image = "q012-card.svg"
+example_alt = "sophisticated: tinh vi, phức tạp"
+options = [ "tinh vi, tiên tiến", "đơn giản", "cũ kỹ", "rẻ tiền" ]
 answer = 0
 
 [[questions]]
-id = "q044"
+id = "q013"
 type = "multiple_choice"
-prompt = "Từ nào **trái nghĩa** với **profound**?\n\"The book had a profound effect on me.\""
-time = 20
-image = "q044.svg"
+prompt = "**implement** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q013.svg"
 image_alt = "Hình minh họa"
-hint = "**profound** = sâu sắc, to lớn."
-guide = "**profound** /prəˈfaʊnd/: sâu sắc, to lớn\nprofound = sâu sắc, trái với slight = nhẹ, không đáng kể."
-example_image = "q044-card.svg"
-example_alt = "profound: sâu sắc, to lớn"
-options = [ "slight", "deep", "strong", "lasting" ]
+hint = "Hay đi với plan, policy, rule."
+guide = "**implement** /ˈɪmplɪment/: triển khai, thực hiện\nimplement a plan = thực hiện kế hoạch."
+example_image = "q013-card.svg"
+example_alt = "implement: triển khai, thực hiện"
+options = [ "triển khai, thực hiện", "hủy bỏ", "dự đoán", "che giấu" ]
 answer = 0
 
 [[questions]]
-id = "q045"
+id = "q014"
 type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **tremendous**?\n\"There was a tremendous amount of work to do.\""
-time = 20
-image = "q045.svg"
+prompt = "**intervention** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q014.svg"
 image_alt = "Hình minh họa"
-hint = "**tremendous** = to lớn, khổng lồ."
-guide = "**tremendous** /trɪˈmendəs/: to lớn, khổng lồ\ntremendous = to lớn, khổng lồ."
-example_image = "q045-card.svg"
-example_alt = "tremendous: to lớn, khổng lồ"
-options = [ "huge", "tiny", "usual", "boring" ]
+hint = "inter- = vào giữa: có người bước vào giữa một sự việc."
+guide = "**intervention** /ˌɪntəˈvenʃən/: sự can thiệp\ninter- = vào giữa. Đừng nhầm với invention = phát minh."
+example_image = "q014-card.svg"
+example_alt = "intervention: sự can thiệp"
+options = [ "sự can thiệp", "phát minh", "lời mời", "sự ganh tị" ]
 answer = 0
 
 [[questions]]
-id = "q046"
+id = "q015"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"This ___ guide covers everything you need to know about the exam.\""
-time = 20
-image = "q046.svg"
+prompt = "**abnormality** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q015.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: toàn diện, bao quát."
-guide = "**comprehensive** /ˌkɒmprɪˈhensɪv/: toàn diện, bao quát\n\"covers everything\" gợi ý nghĩa toàn diện. Đừng nhầm với apprehensive = lo lắng."
-example_image = "q046-card.svg"
-example_alt = "comprehensive: toàn diện, bao quát"
-options = [ "comprehensive", "miserly", "obsolete", "apprehensive" ]
+hint = "Từ này có gốc normal = bình thường, thêm ab- phía trước."
+guide = "**abnormality** /ˌæbnɔːˈmæləti/: sự bất thường\nab- + normal: không bình thường."
+example_image = "q015-card.svg"
+example_alt = "abnormality: sự bất thường"
+options = [ "sự bất thường", "sự bình đẳng", "khả năng", "sự nổi tiếng" ]
 answer = 0
 
 [[questions]]
-id = "q047"
+id = "q016"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Pagers became ___ when everyone started using mobile phones.\""
-time = 20
-image = "q047.svg"
+prompt = "**implication** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q016.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: lỗi thời, không còn được sử dụng."
-guide = "**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\nMáy nhắn tin đã lỗi thời."
-example_image = "q047-card.svg"
+hint = "imply = ngụ ý."
+guide = "**implication** /ˌɪmplɪˈkeɪʃən/: hệ quả, hàm ý\nĐừng nhầm với application = ứng dụng."
+example_image = "q016-card.svg"
+example_alt = "implication: hệ quả, hàm ý"
+options = [ "hệ quả, hàm ý", "ứng dụng", "lời xin lỗi", "sự kiên nhẫn" ]
+answer = 0
+
+[[questions]]
+id = "q017"
+type = "multiple_choice"
+prompt = "**apprehension** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q017.svg"
+image_alt = "Hình minh họa"
+hint = "Cảm giác trước một kỳ thi khó."
+guide = "**apprehension** /ˌæprɪˈhenʃən/: sự lo ngại, e ngại\nĐừng nhầm với comprehension = sự hiểu."
+example_image = "q017-card.svg"
+example_alt = "apprehension: sự lo ngại, e ngại"
+options = [ "sự lo ngại", "sự toàn diện", "sự biết ơn", "sự khen ngợi" ]
+answer = 0
+
+[[questions]]
+id = "q018"
+type = "multiple_choice"
+prompt = "**obsolete** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q018.svg"
+image_alt = "Hình minh họa"
+hint = "Băng video và máy nhắn tin đều như vậy."
+guide = "**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\nĐừng nhầm với absolute = tuyệt đối."
+example_image = "q018-card.svg"
 example_alt = "obsolete: lỗi thời, không còn được sử dụng"
-options = [ "obsolete", "prominent", "adaptive", "ethical" ]
+options = [ "lỗi thời", "hiện đại", "tuyệt đối", "nổi tiếng" ]
 answer = 0
 
 [[questions]]
-id = "q048"
+id = "q019"
 type = "multiple_choice"
-prompt = "Từ nào mang nghĩa **tiêu cực**: keo kiệt, bủn xỉn?"
-time = 20
-image = "q048.svg"
+prompt = "**comprehensive** nghĩa là gì?"
+time = 15
+pinned = true
+image = "q019.svg"
 image_alt = "Hình minh họa"
-hint = "miser = người giữ khư khư tiền của mình."
-guide = "**miserly** /ˈmaɪzəli/: keo kiệt, bủn xỉn\n**frugal** /ˈfruːɡəl/: tiết kiệm, tằn tiện\nfrugal = tiết kiệm (khen), miserly = keo kiệt (chê)."
-example_image = "q048-card.svg"
-example_alt = "miserly: keo kiệt, bủn xỉn; frugal: tiết kiệm, tằn tiện"
-options = [ "miserly", "frugal", "prudent", "economical" ]
+hint = "Một cuốn sách comprehensive nói về mọi thứ của chủ đề."
+guide = "**comprehensive** /ˌkɒmprɪˈhensɪv/: toàn diện, bao quát\nDễ hiểu là comprehensible, khác đuôi."
+example_image = "q019-card.svg"
+example_alt = "comprehensive: toàn diện, bao quát"
+options = [ "toàn diện, bao quát", "dễ hiểu", "đắt đỏ", "lo lắng" ]
 answer = 0
 
 [[questions]]
-id = "q049"
+id = "q020"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"It is ___ to save some money for emergencies.\""
-time = 20
-image = "q049.svg"
+prompt = "Từ nào nghĩa là **sự thiên vị, định kiến**?"
+time = 15
+pinned = true
+image = "q020.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: thận trọng, khôn ngoan."
-guide = "**prudent** /ˈpruːdənt/: thận trọng, khôn ngoan\nĐể dành tiền phòng khi cần là khôn ngoan, thận trọng."
-example_image = "q049-card.svg"
-example_alt = "prudent: thận trọng, khôn ngoan"
-options = [ "prudent", "extravagant", "catastrophic", "obsolete" ]
+hint = "Tính từ của từ này là biased."
+guide = "**bias** /ˈbaɪəs/: sự thiên vị, định kiến\nbe biased against somebody = có định kiến với ai."
+example_image = "q020-card.svg"
+example_alt = "bias: sự thiên vị, định kiến"
+options = [ "bias", "cancer", "virus", "surgery" ]
 answer = 0
 
 [[questions]]
-id = "q050"
+id = "q021"
 type = "multiple_choice"
-prompt = "Từ nào **trái nghĩa** với **extravagant**?\n\"He leads an extravagant lifestyle with five sports cars.\""
-time = 20
-image = "q050.svg"
+prompt = "Từ nào nghĩa là **sự giám sát, theo dõi**?"
+time = 15
+pinned = true
+image = "q021.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: hoang phí, xa hoa."
-guide = "**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nextravagant = hoang phí, trái với frugal = tiết kiệm."
-example_image = "q050-card.svg"
-example_alt = "extravagant: hoang phí, xa hoa"
-options = [ "frugal", "luxurious", "wasteful", "expensive" ]
+hint = "Từ này hay đi với camera."
+guide = "**surveillance** /sɜːˈveɪləns/: sự giám sát, theo dõi\nsurveillance camera = camera giám sát."
+example_image = "q021-card.svg"
+example_alt = "surveillance: sự giám sát, theo dõi"
+options = [ "surveillance", "sustainability", "surgery", "staple" ]
 answer = 0
 
 [[questions]]
-id = "q051"
+id = "q022"
 type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The unfair decision caused deep ___ among the workers.\""
-time = 20
-image = "q051.svg"
+prompt = "Từ nào nghĩa là **uy tín, thanh thế**?"
+time = 15
+pinned = true
+image = "q022.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: sự oán giận, bất bình."
-guide = "**resentment** /rɪˈzentmənt/: sự oán giận, bất bình\nQuyết định bất công gây ra sự oán giận."
-example_image = "q051-card.svg"
-example_alt = "resentment: sự oán giận, bất bình"
-options = [ "resentment", "sustainability", "transparency", "detection" ]
-answer = 0
-
-[[questions]]
-id = "q052"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"The university has great ___: people all over the world respect it.\""
-time = 20
-image = "q052.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: uy tín, thanh thế."
-guide = "**prestige** /preˈstiːʒ/: uy tín, thanh thế\nĐược cả thế giới kính trọng là có uy tín."
-example_image = "q052-card.svg"
+hint = "Tính từ của từ này hay tả trường đại học danh tiếng."
+guide = "**prestige** /preˈstiːʒ/: uy tín, thanh thế\na prestigious university = trường đại học danh tiếng."
+example_image = "q022-card.svg"
 example_alt = "prestige: uy tín, thanh thế"
-options = [ "prestige", "precaution", "prediction", "privacy" ]
+options = [ "prestige", "precaution", "privacy", "process" ]
 answer = 0
 
 [[questions]]
-id = "q053"
+id = "q023"
 type = "multiple_choice"
-prompt = "Rice is the ___ food of Vietnam.\nTừ nào đúng?"
-time = 20
-image = "q053.svg"
+prompt = "Từ nào nghĩa là **sự oán giận, bất bình**?"
+time = 15
+pinned = true
+image = "q023.svg"
 image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: chủ yếu, thiết yếu."
+hint = "Động từ gốc là resent."
+guide = "**resentment** /rɪˈzentmənt/: sự oán giận, bất bình\nresent (v) → resentment (n)."
+example_image = "q023-card.svg"
+example_alt = "resentment: sự oán giận, bất bình"
+options = [ "resentment", "treatment", "advancement", "displacement" ]
+answer = 0
+
+[[questions]]
+id = "q024"
+type = "multiple_choice"
+prompt = "Từ nào nghĩa là **bảo vệ**?"
+time = 15
+pinned = true
+image = "q024.svg"
+image_alt = "Hình minh họa"
+hint = "Từ này ghép từ \"an toàn\" và \"canh gác\"."
+guide = "**safeguard** /ˈseɪfɡɑːd/: bảo vệ; biện pháp bảo vệ\nsafe = an toàn, guard = canh gác."
+example_image = "q024-card.svg"
+example_alt = "safeguard: bảo vệ; biện pháp bảo vệ"
+options = [ "safeguard", "regurgitate", "emit", "astound" ]
+answer = 0
+
+[[questions]]
+id = "q025"
+type = "multiple_choice"
+prompt = "Từ nào nghĩa là **sự gián đoạn, xáo trộn**?"
+time = 15
+pinned = true
+image = "q025.svg"
+image_alt = "Hình minh họa"
+hint = "Động từ gốc là disrupt."
+guide = "**disruption** /dɪsˈrʌpʃən/: sự gián đoạn, xáo trộn\ndisrupt (v) → disruption (n)."
+example_image = "q025-card.svg"
+example_alt = "disruption: sự gián đoạn, xáo trộn"
+options = [ "disruption", "discrimination", "diagnosis", "innovation" ]
+answer = 0
+
+[[questions]]
+id = "q026"
+type = "multiple_choice"
+prompt = "Từ nào nghĩa là **chủ yếu, thiết yếu**?"
+time = 15
+pinned = true
+image = "q026.svg"
+image_alt = "Hình minh họa"
+hint = "Từ này hay đi với food."
 guide = "**staple** /ˈsteɪpəl/: chủ yếu, thiết yếu\nstaple food = lương thực chính."
-example_image = "q053-card.svg"
+example_image = "q026-card.svg"
 example_alt = "staple: chủ yếu, thiết yếu"
-options = [ "staple", "symbolic", "obsolete", "extravagant" ]
+options = [ "staple", "symbolic", "frugal", "obsolete" ]
 answer = 0
 
 [[questions]]
-id = "q054"
+id = "q027"
 type = "multiple_choice"
-prompt = "Từ nào **gần nghĩa nhất** với **astounded**?\n\"The magician's final trick astounded the audience.\""
-time = 20
-image = "q054.svg"
+prompt = "Từ nào nghĩa là **phát ra, thải ra**?"
+time = 15
+pinned = true
+image = "q027.svg"
 image_alt = "Hình minh họa"
-hint = "**astound** = làm kinh ngạc."
-guide = "**astound** /əˈstaʊnd/: làm kinh ngạc\nastound = làm kinh ngạc."
-example_image = "q054-card.svg"
-example_alt = "astound: làm kinh ngạc"
-options = [ "amazed", "bored", "insulted", "warned" ]
-answer = 0
-
-[[questions]]
-id = "q055"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"She practised so hard that she managed to ___ all the other dancers.\""
-time = 20
-image = "q055.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: vượt trội hơn, nổi bật hơn."
-guide = "**outshine** /ˌaʊtˈʃaɪn/: vượt trội hơn, nổi bật hơn\nout- + shine: tỏa sáng hơn, vượt trội hơn."
-example_image = "q055-card.svg"
-example_alt = "outshine: vượt trội hơn, nổi bật hơn"
-options = [ "outshine", "emit", "diagnose", "safeguard" ]
-answer = 0
-
-[[questions]]
-id = "q056"
-type = "multiple_choice"
-prompt = "\"Students should think for themselves, not just **regurgitate** facts.\" Từ in đậm có nghĩa là"
-time = 20
-image = "q056.svg"
-image_alt = "Hình minh họa"
-hint = "\"think for themselves\" là điều ngược lại."
-guide = "**regurgitate** /rɪˈɡɜːdʒɪteɪt/: học thuộc và nhắc lại máy móc\nregurgitate = học thuộc rồi nhắc lại mà không hiểu."
-example_image = "q056-card.svg"
-example_alt = "regurgitate: học thuộc và nhắc lại máy móc"
-options = [ "nhắc lại máy móc", "đặt câu hỏi", "tìm ra điều mới", "giải thích rõ ràng" ]
-answer = 0
-
-[[questions]]
-id = "q057"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"Old buses ___ a lot of black smoke.\""
-time = 20
-image = "q057.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: phát ra, thải ra."
-guide = "**emit** /iˈmɪt/: phát ra, thải ra\nemit smoke / gas / light = thải, phát ra."
-example_image = "q057-card.svg"
+hint = "Danh từ của từ này là emission."
+guide = "**emit** /iˈmɪt/: phát ra, thải ra\nemit (v) → emission (n)."
+example_image = "q027-card.svg"
 example_alt = "emit: phát ra, thải ra"
-options = [ "emit", "mimic", "outshine", "analyze" ]
+options = [ "emit", "mimic", "deploy", "optimize" ]
 answer = 0
 
 [[questions]]
-id = "q058"
-type = "multiple_choice"
-prompt = "Chọn từ đúng cho chỗ trống:\n\"A huge asteroid probably ___ the dinosaurs.\""
-time = 20
-image = "q058.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm nghĩa là: xóa sổ, tiêu diệt hoàn toàn."
-guide = "**wipe out** /waɪp aʊt/: xóa sổ, tiêu diệt hoàn toàn\nwipe out = xóa sổ hoàn toàn."
-example_image = "q058-card.svg"
-example_alt = "wipe out: xóa sổ, tiêu diệt hoàn toàn"
-options = [ "wiped out", "catered to", "carried on", "looked after" ]
-answer = 0
-
-[[questions]]
-id = "q059"
+id = "q028"
 type = "multiple_choice"
 prompt = "Hình nào minh họa cho **catastrophe**?"
 time = 20
-hint = "**catastrophe** = thảm họa."
+pinned = true
+hint = "Tin xấu, thiệt hại rất lớn."
 guide = "**catastrophe** /kəˈtæstrəfi/: thảm họa\nNúi lửa phun trào có thể là một thảm họa."
-example_image = "q059-card.svg"
+example_image = "q028-card.svg"
 example_alt = "catastrophe: thảm họa"
 answer = 0
 
@@ -839,13 +433,14 @@ image = "o-umbrella-on-ground.svg"
 image = "o-teddy-bear.svg"
 
 [[questions]]
-id = "q060"
+id = "q029"
 type = "multiple_choice"
 prompt = "Hình nào là **virus**?"
 time = 20
-hint = "**virus** = vi-rút."
+pinned = true
+hint = "Nhỏ đến mức mắt thường không thấy, gây bệnh cúm."
 guide = "**virus** /ˈvaɪrəs/: vi-rút\nvirus là vi-rút, số nhiều là viruses."
-example_image = "q060-card.svg"
+example_image = "q029-card.svg"
 example_alt = "virus: vi-rút"
 answer = 0
 
@@ -862,13 +457,14 @@ image = "o-balloon.svg"
 image = "o-potato.svg"
 
 [[questions]]
-id = "q061"
+id = "q030"
 type = "multiple_choice"
 prompt = "Ngành **robotics** nghiên cứu cái gì?"
 time = 20
-hint = "**robotics** = ngành robot học."
+pinned = true
+hint = "Bỏ đuôi -ics đi, bạn thấy từ gì?"
 guide = "**robotics** /rəʊˈbɒtɪks/: ngành robot học\nĐuôi -ics chỉ ngành học: robotics, physics, ethics."
-example_image = "q061-card.svg"
+example_image = "q030-card.svg"
 example_alt = "robotics: ngành robot học"
 answer = 0
 
@@ -885,13 +481,14 @@ image = "o-violin.svg"
 image = "o-hamburger.svg"
 
 [[questions]]
-id = "q062"
+id = "q031"
 type = "multiple_choice"
 prompt = "Nơi nào thuộc ngành **healthcare**?"
 time = 20
-hint = "**healthcare** = dịch vụ chăm sóc sức khỏe."
+pinned = true
+hint = "health = sức khỏe."
 guide = "**healthcare** /ˈhelθkeə/: dịch vụ chăm sóc sức khỏe\nhealth + care: chăm sóc sức khỏe."
-example_image = "q062-card.svg"
+example_image = "q031-card.svg"
 example_alt = "healthcare: dịch vụ chăm sóc sức khỏe"
 answer = 0
 
@@ -908,13 +505,14 @@ image = "o-bank.svg"
 image = "o-castle.svg"
 
 [[questions]]
-id = "q063"
+id = "q032"
 type = "multiple_choice"
 prompt = "Hình nào hợp nhất với **job opportunities**?"
 time = 20
-hint = "**job opportunities** = cơ hội việc làm."
+pinned = true
+hint = "job = công việc."
 guide = "**job opportunities** /dʒɒb ˌɒpəˈtjuːnətiz/: cơ hội việc làm\nopportunity = cơ hội, job opportunities = cơ hội việc làm."
-example_image = "q063-card.svg"
+example_image = "q032-card.svg"
 example_alt = "job opportunities: cơ hội việc làm"
 answer = 0
 
@@ -931,13 +529,14 @@ image = "o-sleeping-face.svg"
 image = "o-wrapped-gift.svg"
 
 [[questions]]
-id = "q064"
+id = "q033"
 type = "multiple_choice"
 prompt = "Hình nào hợp nhất với **climate change**?"
 time = 20
-hint = "**climate change** = biến đổi khí hậu."
+pinned = true
+hint = "climate = khí hậu."
 guide = "**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nclimate = khí hậu, khác với weather = thời tiết hằng ngày."
-example_image = "q064-card.svg"
+example_image = "q033-card.svg"
 example_alt = "climate change: biến đổi khí hậu"
 answer = 0
 
@@ -954,13 +553,14 @@ image = "o-guitar.svg"
 image = "o-necktie.svg"
 
 [[questions]]
-id = "q065"
+id = "q034"
 type = "multiple_choice"
 prompt = "**manage inventory** là quản lý cái gì?"
 time = 20
+pinned = true
 hint = "Công việc này có ở siêu thị và nhà kho."
 guide = "**manage inventory** /ˈmænɪdʒ ˈɪnvəntri/: quản lý hàng tồn kho\ninventory = hàng tồn kho."
-example_image = "q065-card.svg"
+example_image = "q034-card.svg"
 example_alt = "manage inventory: quản lý hàng tồn kho"
 answer = 0
 
@@ -977,624 +577,128 @@ image = "o-musical-notes.svg"
 image = "o-cloud-with-rain.svg"
 
 [[questions]]
-id = "q066"
+id = "q035"
 type = "true_false"
 prompt = "Người **frugal** thường mua đồ xa xỉ và tiêu tiền không cần nghĩ."
 time = 15
-image = "q066.svg"
+pinned = true
+image = "q035.svg"
 image_alt = "Hình minh họa"
 hint = "frugal gần nghĩa với economical."
 guide = "**frugal** /ˈfruːɡəl/: tiết kiệm, tằn tiện\nfrugal = tiết kiệm. Tiêu xài hoang phí là extravagant."
-example_image = "q066-card.svg"
+example_image = "q035-card.svg"
 example_alt = "frugal: tiết kiệm, tằn tiện"
 answer = false
 
 [[questions]]
-id = "q067"
+id = "q036"
 type = "true_false"
 prompt = "**deep learning** là một dạng của **machine learning**."
 time = 15
-image = "q067.svg"
+pinned = true
+image = "q036.svg"
 image_alt = "Hình minh họa"
 hint = "Cả hai đều là cách máy tự học từ dữ liệu."
 guide = "**deep learning** /ˌdiːp ˈlɜːnɪŋ/: học sâu\nHọc sâu là một nhánh của học máy, dùng mạng nơ-ron nhiều lớp."
-example_image = "q067-card.svg"
+example_image = "q036-card.svg"
 example_alt = "deep learning: học sâu"
 answer = true
 
 [[questions]]
-id = "q068"
-type = "true_false"
-prompt = "**cancer** là tên của một **disease**."
-time = 15
-image = "q068.svg"
-image_alt = "Hình minh họa"
-hint = "**cancer** = ung thư."
-guide = "**cancer** /ˈkænsə/: ung thư\n**disease** /dɪˈziːz/: bệnh tật\nUng thư là một loại bệnh."
-example_image = "q068-card.svg"
-example_alt = "cancer: ung thư; disease: bệnh tật"
-answer = true
-
-[[questions]]
-id = "q069"
+id = "q037"
 type = "true_false"
 prompt = "\"The money was shared **equitably**\" nghĩa là tiền được chia công bằng."
 time = 15
-image = "q069.svg"
+pinned = true
+image = "q037.svg"
 image_alt = "Hình minh họa"
 hint = "Cùng gốc với equal."
 guide = "**equitably** /ˈekwɪtəbli/: một cách công bằng\nequitably (adv) = một cách công bằng."
-example_image = "q069-card.svg"
+example_image = "q037-card.svg"
 example_alt = "equitably: một cách công bằng"
 answer = true
 
 [[questions]]
-id = "q070"
+id = "q038"
 type = "true_false"
 prompt = "**precaution** là việc làm **sau khi** tai nạn đã xảy ra."
 time = 15
-image = "q070.svg"
+pinned = true
+image = "q038.svg"
 image_alt = "Hình minh họa"
 hint = "Tiền tố pre- có trong prepare, preview."
 guide = "**precaution** /prɪˈkɔːʃən/: biện pháp phòng ngừa\npre- = trước. Precaution là biện pháp phòng ngừa từ trước."
-example_image = "q070-card.svg"
+example_image = "q038-card.svg"
 example_alt = "precaution: biện pháp phòng ngừa"
 answer = false
 
 [[questions]]
-id = "q071"
-type = "true_false"
-prompt = "**human intelligence** và **artificial intelligence** có cùng nghĩa."
-time = 15
-image = "q071.svg"
-image_alt = "Hình minh họa"
-hint = "**human intelligence** = trí thông minh của con người."
-guide = "**human intelligence** /ˈhjuːmən ɪnˈtelɪdʒəns/: trí thông minh của con người\n**artificial intelligence** /ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/: trí tuệ nhân tạo\nMột bên là trí thông minh của con người, một bên là trí tuệ nhân tạo."
-example_image = "q071-card.svg"
-example_alt = "human intelligence: trí thông minh của con người; artificial intelligence: trí tuệ nhân tạo"
-answer = false
-
-[[questions]]
-id = "q072"
-type = "true_false"
-prompt = "Trong **autonomous driving**, xe tự chạy mà không cần người lái liên tục."
-time = 15
-image = "q072.svg"
-image_alt = "Hình minh họa"
-hint = "**autonomous driving** = việc lái xe tự động."
-guide = "**autonomous driving** /ɔːˈtɒnəməs ˈdraɪvɪŋ/: việc lái xe tự động\nautonomous = tự động, tự chủ."
-example_image = "q072-card.svg"
-example_alt = "autonomous driving: việc lái xe tự động"
-answer = true
-
-[[questions]]
-id = "q073"
+id = "q039"
 type = "true_false"
 prompt = "**data storage** là việc **thu thập** dữ liệu."
 time = 15
-image = "q073.svg"
+pinned = true
+image = "q039.svg"
 image_alt = "Hình minh họa"
 hint = "store = cất giữ, cửa hàng. storage cùng gốc."
 guide = "**data storage** /ˈdeɪtə ˈstɔːrɪdʒ/: việc lưu trữ dữ liệu\n**data collection** /ˈdeɪtə kəˈlekʃən/: việc thu thập dữ liệu\nstorage = lưu trữ. Thu thập là data collection."
-example_image = "q073-card.svg"
+example_image = "q039-card.svg"
 example_alt = "data storage: việc lưu trữ dữ liệu; data collection: việc thu thập dữ liệu"
 answer = false
 
 [[questions]]
-id = "q074"
+id = "q040"
 type = "true_false"
 prompt = "**increase productivity** nghĩa là làm được nhiều việc hơn trong cùng thời gian."
 time = 15
-image = "q074.svg"
+pinned = true
+image = "q040.svg"
 image_alt = "Hình minh họa"
-hint = "**increase productivity** = tăng năng suất."
+hint = "productivity cùng gốc với produce, product."
 guide = "**increase productivity** /ɪnˈkriːs ˌprɒdʌkˈtɪvəti/: tăng năng suất\nproductivity = năng suất."
-example_image = "q074-card.svg"
+example_image = "q040-card.svg"
 example_alt = "increase productivity: tăng năng suất"
 answer = true
 
 [[questions]]
-id = "q075"
-type = "true_false"
-prompt = "Điện thoại mở khóa bằng khuôn mặt có dùng **image recognition**."
-time = 15
-image = "q075.svg"
-image_alt = "Hình minh họa"
-hint = "**image recognition** = nhận dạng hình ảnh."
-guide = "**image recognition** /ˈɪmɪdʒ ˌrekəɡˈnɪʃən/: nhận dạng hình ảnh\nimage recognition = nhận dạng hình ảnh."
-example_image = "q075-card.svg"
-example_alt = "image recognition: nhận dạng hình ảnh"
-answer = true
-
-[[questions]]
-id = "q076"
-type = "true_false"
-prompt = "**significant** và **unimportant** gần nghĩa với nhau."
-time = 15
-image = "q076.svg"
-image_alt = "Hình minh họa"
-hint = "sign = dấu hiệu đáng chú ý."
-guide = "**significant** /sɪɡˈnɪfɪkənt/: đáng kể, quan trọng\nsignificant = đáng kể, quan trọng, trái với unimportant."
-example_image = "q076-card.svg"
-example_alt = "significant: đáng kể, quan trọng"
-answer = false
-
-[[questions]]
-id = "q077"
-type = "true_false"
-prompt = "**rule-based systems** làm theo các quy tắc đã được viết sẵn."
-time = 15
-image = "q077.svg"
-image_alt = "Hình minh họa"
-hint = "**rule-based systems** = các hệ thống dựa trên quy tắc."
-guide = "**rule-based systems** /ˈruːl beɪst ˈsɪstəmz/: các hệ thống dựa trên quy tắc\n**predefined rules** /ˌpriːdɪˈfaɪnd ruːlz/: các quy tắc được xác định trước\nrule-based = dựa trên quy tắc (predefined rules)."
-example_image = "q077-card.svg"
-example_alt = "rule-based systems: các hệ thống dựa trên quy tắc; predefined rules: các quy tắc được xác định trước"
-answer = true
-
-[[questions]]
-id = "q078"
+id = "q041"
 type = "true_false"
 prompt = "**job displacement** là khi người lao động mất việc vì bị thay thế, ví dụ bởi máy móc."
 time = 15
-image = "q078.svg"
+pinned = true
+image = "q041.svg"
 image_alt = "Hình minh họa"
-hint = "**job displacement** = sự thay thế lao động."
+hint = "displace = đẩy ra khỏi chỗ cũ."
 guide = "**job displacement** /dʒɒb dɪsˈpleɪsmənt/: sự thay thế lao động\n**displacement** /dɪsˈpleɪsmənt/: sự thay thế, dịch chuyển\ndisplacement = sự thay thế, dịch chuyển."
-example_image = "q078-card.svg"
+example_image = "q041-card.svg"
 example_alt = "job displacement: sự thay thế lao động; displacement: sự thay thế, dịch chuyển"
 answer = true
 
 [[questions]]
-id = "q079"
+id = "q042"
 type = "true_false"
 prompt = "**economic inequality** nghĩa là mọi người có thu nhập bằng nhau."
 time = 15
-image = "q079.svg"
+pinned = true
+image = "q042.svg"
 image_alt = "Hình minh họa"
 hint = "Tiền tố in- nghĩa là \"không\"."
 guide = "**economic inequality** /ˌiːkəˈnɒmɪk ˌɪnɪˈkwɒləti/: bất bình đẳng kinh tế\ninequality = bất bình đẳng, tức là không bằng nhau."
-example_image = "q079-card.svg"
+example_image = "q042-card.svg"
 example_alt = "economic inequality: bất bình đẳng kinh tế"
 answer = false
 
 [[questions]]
-id = "q080"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q080.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: chẩn đoán bệnh."
-guide = "**diagnose diseases** /ˈdaɪəɡnəʊz dɪˈziːzɪz/: chẩn đoán bệnh\ndiagnose diseases = chẩn đoán bệnh."
-example_image = "q080-card.svg"
-example_alt = "diagnose diseases: chẩn đoán bệnh"
-text = "Doctors use AI to d___ diseases earlier."
-answers = [ [ "iagnose", "diagnose", "etect", "detect", "iscover", "discover" ] ]
-
-[[questions]]
-id = "q081"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q081.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: bệnh tật."
-guide = "**disease** /dɪˈziːz/: bệnh tật\nSốt rét là một căn bệnh nguy hiểm."
-example_image = "q081-card.svg"
-example_alt = "disease: bệnh tật"
-text = "Malaria is a dangerous d___ spread by mosquitoes."
-answers = [ [ "isease", "disease" ] ]
-
-[[questions]]
-id = "q082"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q082.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: ứng dụng."
-guide = "**application** /ˌæplɪˈkeɪʃən/: ứng dụng\napp là dạng rút gọn của application."
-example_image = "q082-card.svg"
-example_alt = "application: ứng dụng"
-text = "You can download this a___ to your phone for free."
-answers = [ [ "pplication", "application", "pp", "app" ] ]
-
-[[questions]]
-id = "q083"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q083.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: xử lý."
-guide = "**process** /ˈprəʊses/: xử lý\n**data processing** /ˈdeɪtə ˈprəʊsesɪŋ/: xử lý dữ liệu\nprocess data = xử lý dữ liệu."
-example_image = "q083-card.svg"
-example_alt = "process: xử lý; data processing: xử lý dữ liệu"
-text = "Computers can p___ millions of numbers in a second."
-answers = [ [ "rocess", "process" ] ]
-
-[[questions]]
-id = "q084"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q084.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: dữ liệu cá nhân."
-guide = "**personal data** /ˈpɜːsənəl ˈdeɪtə/: dữ liệu cá nhân\npersonal data = dữ liệu cá nhân."
-example_image = "q084-card.svg"
-example_alt = "personal data: dữ liệu cá nhân"
-text = "Never share your p___ data, such as your password, with strangers."
-answers = [ [ "ersonal", "personal", "rivate", "private" ] ]
-
-[[questions]]
-id = "q085"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q085.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: biến đổi khí hậu."
-guide = "**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nclimate change = biến đổi khí hậu."
-example_image = "q085-card.svg"
-example_alt = "climate change: biến đổi khí hậu"
-text = "C___ change is making summers hotter all over the world."
-answers = [ [ "limate", "climate" ] ]
-
-[[questions]]
-id = "q086"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q086.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: dự đoán hành vi mua sắm."
-guide = "**predict purchasing behavior** /prɪˈdɪkt ˈpɜːtʃəsɪŋ bɪˈheɪvjə/: dự đoán hành vi mua sắm\npre- (trước) + dict (nói) = dự đoán."
-example_image = "q086-card.svg"
-example_alt = "predict purchasing behavior: dự đoán hành vi mua sắm"
-text = "Online shops p___ what you will buy next."
-answers = [ [ "redict", "predict" ] ]
-
-[[questions]]
-id = "q087"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q087.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: phát hiện gian lận."
-guide = "**detect fraud** /dɪˈtekt frɔːd/: phát hiện gian lận\nfraud = gian lận, lừa đảo."
-example_image = "q087-card.svg"
-example_alt = "detect fraud: phát hiện gian lận"
-text = "Banks use AI to detect f___, such as payments made with stolen credit cards."
-answers = [ [ "raud", "fraud" ] ]
-
-[[questions]]
-id = "q088"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q088.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: cải thiện dịch vụ khách hàng."
-guide = "**improve customer service** /ɪmˈpruːv ˈkʌstəmə ˈsɜːvɪs/: cải thiện dịch vụ khách hàng\ncustomer service = dịch vụ khách hàng."
-example_image = "q088-card.svg"
-example_alt = "improve customer service: cải thiện dịch vụ khách hàng"
-text = "The shop hired more staff to improve customer s___."
-answers = [ [ "ervice", "service", "upport", "support", "atisfaction", "satisfaction" ] ]
-
-[[questions]]
-id = "q089"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q089.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: mối quan ngại."
-guide = "**concern** /kənˈsɜːn/: mối quan ngại\n**ethical concerns** /ˈeθɪkəl kənˈsɜːnz/: những quan ngại về đạo đức\nexpress concern about = bày tỏ lo ngại về."
-example_image = "q089-card.svg"
-example_alt = "concern: mối quan ngại; ethical concerns: những quan ngại về đạo đức"
-text = "Parents expressed c___ about the safety of the playground."
-answers = [ [ "oncern", "concern", "oncerns", "concerns" ] ]
-
-[[questions]]
-id = "q090"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q090.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: triển khai, thực hiện."
-guide = "**implement** /ˈɪmplɪment/: triển khai, thực hiện\nimplement rules = thực hiện, áp dụng quy định."
-example_image = "q090-card.svg"
-example_alt = "implement: triển khai, thực hiện"
-text = "The school will i___ the new rules from next Monday."
-answers = [ [ "mplement", "implement", "ntroduce", "introduce", "mpose", "impose" ] ]
-
-[[questions]]
-id = "q091"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q091.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: sự tiến bộ, bước tiến."
-guide = "**advancement** /ədˈvɑːnsmənt/: sự tiến bộ, bước tiến\n**technological advancements** /ˌteknəˈlɒdʒɪkəl ədˈvɑːnsmənts/: những tiến bộ công nghệ\nĐộng từ là have nên cần danh từ số nhiều: advancements."
-example_image = "q091-card.svg"
-example_alt = "advancement: sự tiến bộ, bước tiến; technological advancements: những tiến bộ công nghệ"
-text = "Technological a___ have made our lives easier."
-answers = [ [ "dvancements", "advancements", "dvances", "advances", "chievements", "achievements" ] ]
-
-[[questions]]
-id = "q092"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q092.svg"
-image_alt = "Hình minh họa"
-hint = "Cụm hoặc từ trong bài: xử lý ngôn ngữ tự nhiên."
-guide = "**natural language processing** /ˈnætʃrəl ˈlæŋɡwɪdʒ ˈprəʊsesɪŋ/: xử lý ngôn ngữ tự nhiên\nnatural language = ngôn ngữ tự nhiên của con người."
-example_image = "q092-card.svg"
-example_alt = "natural language processing: xử lý ngôn ngữ tự nhiên"
-text = "Natural l___ processing helps computers understand what we say."
-answers = [ [ "anguage", "language" ] ]
-
-[[questions]]
-id = "q093"
-type = "fill_blank"
-prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
-time = 35
-image = "q093.svg"
-image_alt = "Hình minh họa"
-hint = "Từ cần tìm là động từ, nghĩa là: bảo vệ."
-guide = "**safeguard** /ˈseɪfɡɑːd/: bảo vệ; biện pháp bảo vệ\n**safeguard individual privacy** /ˈseɪfɡɑːd ˌɪndɪˈvɪdʒuəl ˈprɪvəsi/: bảo vệ quyền riêng tư cá nhân\nsafeguard something from = bảo vệ khỏi."
-example_image = "q093-card.svg"
-example_alt = "safeguard: bảo vệ; biện pháp bảo vệ; safeguard individual privacy: bảo vệ quyền riêng tư cá nhân"
-text = "Strong passwords s___ your accounts from hackers."
-answers = [ [ "afeguard", "safeguard", "ecure", "secure", "hield", "shield", "ave", "save" ] ]
-
-[[questions]]
-id = "q094"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q094.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: cách mạng hóa ngành chăm sóc sức khỏe."
-guide = "**revolutionize healthcare** /ˌrevəˈluːʃənaɪz ˈhelθkeə/: cách mạng hóa ngành chăm sóc sức khỏe\n**early detection of diseases** /ˈɜːli dɪˈtekʃən əv dɪˈziːzɪz/: phát hiện bệnh sớm\nrevolutionize = cách mạng hóa, early detection = phát hiện sớm."
-example_image = "q094-card.svg"
-example_alt = "revolutionize healthcare: cách mạng hóa ngành chăm sóc sức khỏe; early detection of diseases: phát hiện bệnh sớm"
-text = "AI could ___ healthcare through the early ___ of diseases."
-
-[[questions.blanks]]
-options = [ "resent", "emit", "revolutionize" ]
-answer = 2
-
-[[questions.blanks]]
-options = [ "disruption", "detection", "discrimination" ]
-answer = 1
-
-[[questions]]
-id = "q095"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q095.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: trải nghiệm học tập được cá nhân hóa."
-guide = "**personalized learning experiences** /ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ɪkˈspɪəriənsɪz/: trải nghiệm học tập được cá nhân hóa\n**cater to individual student needs** /ˈkeɪtə tə ˌɪndɪˈvɪdʒuəl ˈstjuːdənt niːdz/: đáp ứng nhu cầu riêng của từng học sinh\ncater to = đáp ứng, phục vụ nhu cầu của."
-example_image = "q095-card.svg"
-example_alt = "personalized learning experiences: trải nghiệm học tập được cá nhân hóa; cater to individual student needs: đáp ứng nhu cầu riêng của từng học sinh"
-text = "Good apps cater ___ individual student needs and offer ___ learning experiences."
-
-[[questions.blanks]]
-options = [ "with", "to", "on" ]
-answer = 1
-
-[[questions.blanks]]
-options = [ "obsolete", "personalized", "biased" ]
-answer = 1
-
-[[questions]]
-id = "q096"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q096.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: các vấn đề về quyền riêng tư."
-guide = "**privacy issues** /ˈprɪvəsi ˈɪʃuːz/: các vấn đề về quyền riêng tư\n**data collection** /ˈdeɪtə kəˈlekʃən/: việc thu thập dữ liệu\ndata collection và privacy issues đều là danh từ + danh từ."
-example_image = "q096-card.svg"
-example_alt = "privacy issues: các vấn đề về quyền riêng tư; data collection: việc thu thập dữ liệu"
-text = "Data ___ by social networks raises serious ___ issues."
-
-[[questions.blanks]]
-options = [ "collect", "collective", "collection" ]
-answer = 2
-
-[[questions.blanks]]
-options = [ "privacy", "privately", "privatize" ]
-answer = 0
-
-[[questions]]
-id = "q097"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q097.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: sự quản lý chặt chẽ, hiệu quả."
-guide = "**robust regulation** /rəʊˈbʌst ˌreɡjuˈleɪʃən/: sự quản lý chặt chẽ, hiệu quả\n**responsible AI development** /rɪˈspɒnsəbl ˌeɪˈaɪ dɪˈveləpmənt/: phát triển AI có trách nhiệm\nrobust regulation = quản lý chặt chẽ. Sau \"is\" cần tính từ: responsible."
-example_image = "q097-card.svg"
-example_alt = "robust regulation: sự quản lý chặt chẽ, hiệu quả; responsible AI development: phát triển AI có trách nhiệm"
-text = "We need ___ regulation to make sure AI development is ___."
-
-[[questions.blanks]]
-options = [ "fragile", "miserly", "robust" ]
-answer = 2
-
-[[questions.blanks]]
-options = [ "responsible", "responsibility", "responsibly" ]
-answer = 0
-
-[[questions]]
-id = "q098"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q098.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: tối ưu hóa chiến lược định giá."
-guide = "**optimize pricing strategies** /ˈɒptɪmaɪz ˈpraɪsɪŋ ˈstrætədʒiz/: tối ưu hóa chiến lược định giá\n**increase productivity** /ɪnˈkriːs ˌprɒdʌkˈtɪvəti/: tăng năng suất\noptimize pricing strategies = tối ưu chiến lược giá."
-example_image = "q098-card.svg"
-example_alt = "optimize pricing strategies: tối ưu hóa chiến lược định giá; increase productivity: tăng năng suất"
-text = "The company uses data to ___ pricing strategies and ___ productivity."
-
-[[questions.blanks]]
-options = [ "optimize", "diagnose", "wipe out" ]
-answer = 0
-
-[[questions.blanks]]
-options = [ "astound", "emit", "increase" ]
-answer = 2
-
-[[questions]]
-id = "q099"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q099.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: giải quyết các thách thức toàn cầu."
-guide = "**tackle global challenges** /ˈtækl ˈɡləʊbəl ˈtʃælɪndʒɪz/: giải quyết các thách thức toàn cầu\n**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\ntackle = giải quyết. Luôn nói climate change, không nói weather change."
-example_image = "q099-card.svg"
-example_alt = "tackle global challenges: giải quyết các thách thức toàn cầu; climate change: biến đổi khí hậu"
-text = "Countries must work together to ___ global challenges such as ___ change."
-
-[[questions.blanks]]
-options = [ "regurgitate", "tackle", "mimic" ]
-answer = 1
-
-[[questions.blanks]]
-options = [ "climate", "season", "weather" ]
-answer = 0
-
-[[questions]]
-id = "q100"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q100.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: phân tích hình ảnh y khoa."
-guide = "**analyze medical images** /ˈænəlaɪz ˈmedɪkəl ˈɪmɪdʒɪz/: phân tích hình ảnh y khoa\n**detect abnormalities** /dɪˈtekt ˌæbnɔːˈmælətiz/: phát hiện những bất thường\nSau \"can\" cần động từ nguyên mẫu: analyze, detect."
-example_image = "q100-card.svg"
-example_alt = "analyze medical images: phân tích hình ảnh y khoa; detect abnormalities: phát hiện những bất thường"
-text = "The software can ___ medical images and ___ abnormalities that doctors may miss."
-
-[[questions.blanks]]
-options = [ "analyze", "analytical", "analysis" ]
-answer = 0
-
-[[questions.blanks]]
-options = [ "detect", "detective", "detection" ]
-answer = 0
-
-[[questions]]
-id = "q101"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q101.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: việc ra quyết định thiên vị."
-guide = "**biased decision-making** /ˈbaɪəst dɪˈsɪʒən ˌmeɪkɪŋ/: việc ra quyết định thiên vị\n**discriminatory outcomes** /dɪˈskrɪmɪnətəri ˈaʊtkʌmz/: những kết quả mang tính phân biệt đối xử\nDữ liệu không công bằng → quyết định thiên vị, kết quả phân biệt đối xử."
-example_image = "q101-card.svg"
-example_alt = "biased decision-making: việc ra quyết định thiên vị; discriminatory outcomes: những kết quả mang tính phân biệt đối xử"
-text = "If the data is unfair, AI may make ___ decisions and lead to ___ outcomes."
-
-[[questions.blanks]]
-options = [ "biased", "unbiased", "prudent" ]
-answer = 0
-
-[[questions.blanks]]
-options = [ "sustainable", "equal", "discriminatory" ]
-answer = 2
-
-[[questions]]
-id = "q102"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q102.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: sự xáo trộn kinh tế."
-guide = "**economic disruption** /ˌiːkəˈnɒmɪk dɪsˈrʌpʃən/: sự xáo trộn kinh tế\n**create new job opportunities** /kriˈeɪt njuː dʒɒb ˌɒpəˈtjuːnətiz/: tạo ra cơ hội việc làm mới\n\"but\" báo hiệu hai ý trái ngược: xáo trộn và cơ hội mới."
-example_image = "q102-card.svg"
-example_alt = "economic disruption: sự xáo trộn kinh tế; create new job opportunities: tạo ra cơ hội việc làm mới"
-text = "New technology can cause economic ___, but it can also ___ new job opportunities."
-
-[[questions.blanks]]
-options = [ "autonomy", "surgery", "disruption" ]
-answer = 2
-
-[[questions.blanks]]
-options = [ "store", "create", "emit" ]
-answer = 1
-
-[[questions]]
-id = "q103"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q103.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: nâng cao chất lượng cuộc sống hằng ngày."
-guide = "**enhance daily lives** /ɪnˈhɑːns ˈdeɪli laɪvz/: nâng cao chất lượng cuộc sống hằng ngày\n**improve human life** /ɪmˈpruːv ˈhjuːmən laɪf/: cải thiện cuộc sống con người\nenhance = nâng cao. Sau \"make them more\" cần tính từ."
-example_image = "q103-card.svg"
-example_alt = "enhance daily lives: nâng cao chất lượng cuộc sống hằng ngày; improve human life: cải thiện cuộc sống con người"
-text = "Smart devices ___ our daily lives by making them more ___."
-
-[[questions.blanks]]
-options = [ "enhance", "wipe out", "outshine" ]
-answer = 0
-
-[[questions.blanks]]
-options = [ "comfort", "comfortably", "comfortable" ]
-answer = 2
-
-[[questions]]
-id = "q104"
-type = "dropdown"
-prompt = "Chọn từ đúng cho từng chỗ trống."
-time = 35
-image = "q104.svg"
-image_alt = "Hình minh họa"
-hint = "Câu này nói về: quản lý rủi ro."
-guide = "**manage risks** /ˈmænɪdʒ rɪsks/: quản lý rủi ro\n**precaution** /prɪˈkɔːʃən/: biện pháp phòng ngừa\nmanage risks = quản lý rủi ro, take precautions = phòng ngừa."
-example_image = "q104-card.svg"
-example_alt = "manage risks: quản lý rủi ro; precaution: biện pháp phòng ngừa"
-text = "To ___ risks at work, everyone must take safety ___."
-
-[[questions.blanks]]
-options = [ "manage", "admire", "generate" ]
-answer = 0
-
-[[questions.blanks]]
-options = [ "surgeries", "precautions", "resentments" ]
-answer = 1
-
-[[questions]]
-id = "q105"
+id = "q043"
 type = "match"
 prompt = "Nối từ với nghĩa."
 time = 45
-image = "q105.svg"
+pinned = true
+image = "q043.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**algorithm** /ˈælɡərɪðəm/: thuật toán\n**chatbot** /ˈtʃætbɒt/: chương trình trò chuyện tự động\n**application** /ˌæplɪˈkeɪʃən/: ứng dụng\n**innovation** /ˌɪnəˈveɪʃən/: sự đổi mới, sáng tạo\nBốn từ về công nghệ."
-example_image = "q105-card.svg"
+example_image = "q043-card.svg"
 example_alt = "algorithm: thuật toán; chatbot: chương trình trò chuyện tự động; application: ứng dụng; innovation: sự đổi mới, sáng tạo"
 
 [[questions.pairs]]
@@ -1614,15 +718,16 @@ left = "innovation"
 right = "sự đổi mới, sáng tạo"
 
 [[questions]]
-id = "q106"
+id = "q044"
 type = "match"
 prompt = "Nối từ với nghĩa."
 time = 45
-image = "q106.svg"
+pinned = true
+image = "q044.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**surgery** /ˈsɜːdʒəri/: phẫu thuật\n**treatment** /ˈtriːtmənt/: sự điều trị\n**diagnosis** /ˌdaɪəɡˈnəʊsɪs/: sự chẩn đoán\n**virus** /ˈvaɪrəs/: vi-rút\nBốn từ về y tế."
-example_image = "q106-card.svg"
+example_image = "q044-card.svg"
 example_alt = "surgery: phẫu thuật; treatment: sự điều trị; diagnosis: sự chẩn đoán; virus: vi-rút"
 
 [[questions.pairs]]
@@ -1642,15 +747,16 @@ left = "virus"
 right = "vi-rút"
 
 [[questions]]
-id = "q107"
+id = "q045"
 type = "match"
 prompt = "Nối từ với nghĩa."
 time = 45
-image = "q107.svg"
+pinned = true
+image = "q045.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**privacy** /ˈprɪvəsi/: quyền riêng tư\n**transparency** /trænsˈpærənsi/: tính minh bạch\n**responsibility** /rɪˌspɒnsəˈbɪləti/: trách nhiệm\n**inequality** /ˌɪnɪˈkwɒləti/: sự bất bình đẳng\nBốn từ về xã hội."
-example_image = "q107-card.svg"
+example_image = "q045-card.svg"
 example_alt = "privacy: quyền riêng tư; transparency: tính minh bạch; responsibility: trách nhiệm; inequality: sự bất bình đẳng"
 
 [[questions.pairs]]
@@ -1670,15 +776,16 @@ left = "inequality"
 right = "sự bất bình đẳng"
 
 [[questions]]
-id = "q108"
+id = "q046"
 type = "match"
 prompt = "Nối động từ với nghĩa."
 time = 45
-image = "q108.svg"
+pinned = true
+image = "q046.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**generate** /ˈdʒenəreɪt/: tạo ra, sản sinh\n**analyze** /ˈænəlaɪz/: phân tích\n**optimize** /ˈɒptɪmaɪz/: tối ưu hóa\n**replicate** /ˈreplɪkeɪt/: tái tạo, mô phỏng\nBốn động từ hay gặp trong bài đọc."
-example_image = "q108-card.svg"
+example_image = "q046-card.svg"
 example_alt = "generate: tạo ra, sản sinh; analyze: phân tích; optimize: tối ưu hóa; replicate: tái tạo, mô phỏng"
 
 [[questions.pairs]]
@@ -1698,15 +805,16 @@ left = "replicate"
 right = "tái tạo, mô phỏng"
 
 [[questions]]
-id = "q109"
+id = "q047"
 type = "match"
 prompt = "Nối tính từ với nghĩa."
 time = 45
-image = "q109.svg"
+pinned = true
+image = "q047.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**frugal** /ˈfruːɡəl/: tiết kiệm, tằn tiện\n**miserly** /ˈmaɪzəli/: keo kiệt, bủn xỉn\n**prudent** /ˈpruːdənt/: thận trọng, khôn ngoan\n**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nBốn tính từ về cách dùng tiền. Phân biệt frugal (khen) và miserly (chê)."
-example_image = "q109-card.svg"
+example_image = "q047-card.svg"
 example_alt = "frugal: tiết kiệm, tằn tiện; miserly: keo kiệt, bủn xỉn; prudent: thận trọng, khôn ngoan; extravagant: hoang phí, xa hoa"
 
 [[questions.pairs]]
@@ -1726,15 +834,16 @@ left = "extravagant"
 right = "hoang phí, xa hoa"
 
 [[questions]]
-id = "q110"
+id = "q048"
 type = "match"
 prompt = "Nối cụm từ với nghĩa."
 time = 45
-image = "q110.svg"
+pinned = true
+image = "q048.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**data analysis** /ˈdeɪtə əˈnæləsɪs/: phân tích dữ liệu\n**data processing** /ˈdeɪtə ˈprəʊsesɪŋ/: xử lý dữ liệu\n**data storage** /ˈdeɪtə ˈstɔːrɪdʒ/: việc lưu trữ dữ liệu\n**data collection** /ˈdeɪtə kəˈlekʃən/: việc thu thập dữ liệu\nChú ý: analysis = phân tích, processing = xử lý, storage = lưu trữ, collection = thu thập."
-example_image = "q110-card.svg"
+example_image = "q048-card.svg"
 example_alt = "data analysis: phân tích dữ liệu; data processing: xử lý dữ liệu; data storage: việc lưu trữ dữ liệu; data collection: việc thu thập dữ liệu"
 
 [[questions.pairs]]
@@ -1754,71 +863,16 @@ left = "data collection"
 right = "việc thu thập dữ liệu"
 
 [[questions]]
-id = "q111"
-type = "match"
-prompt = "Nối hai nửa thành cụm từ đúng."
-time = 45
-image = "q111.svg"
-image_alt = "Hình minh họa"
-hint = "Nghĩ tới: phương tiện tự hành, mạng nơ-ron, an ninh lương thực, biến đổi khí hậu."
-guide = "**autonomous vehicles** /ɔːˈtɒnəməs ˈvɪəklz/: phương tiện tự hành\n**neural network** /ˈnjʊərəl ˈnetwɜːk/: mạng nơ-ron\n**food security** /ˈfuːd sɪˌkjʊərəti/: an ninh lương thực\n**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nHọc theo cụm nhớ lâu hơn học từng từ."
-example_image = "q111-card.svg"
-example_alt = "autonomous vehicles: phương tiện tự hành; neural network: mạng nơ-ron; food security: an ninh lương thực; climate change: biến đổi khí hậu"
-
-[[questions.pairs]]
-left = "autonomous"
-right = "vehicles"
-
-[[questions.pairs]]
-left = "neural"
-right = "network"
-
-[[questions.pairs]]
-left = "food"
-right = "security"
-
-[[questions.pairs]]
-left = "climate"
-right = "change"
-
-[[questions]]
-id = "q112"
-type = "match"
-prompt = "Nối động từ với danh từ đi cùng."
-time = 45
-image = "q112.svg"
-image_alt = "Hình minh họa"
-hint = "Nghĩ tới: phát hiện gian lận, quản lý hàng tồn kho, thải khói, chẩn đoán bệnh."
-guide = "**detect fraud** /dɪˈtekt frɔːd/: phát hiện gian lận\n**manage inventory** /ˈmænɪdʒ ˈɪnvəntri/: quản lý hàng tồn kho\n**emit** /iˈmɪt/: phát ra, thải ra\n**diagnose diseases** /ˈdaɪəɡnəʊz dɪˈziːzɪz/: chẩn đoán bệnh\nMỗi động từ đi với một danh từ quen thuộc."
-example_image = "q112-card.svg"
-example_alt = "detect fraud: phát hiện gian lận; manage inventory: quản lý hàng tồn kho; emit: phát ra, thải ra; diagnose diseases: chẩn đoán bệnh"
-
-[[questions.pairs]]
-left = "detect"
-right = "fraud"
-
-[[questions.pairs]]
-left = "manage"
-right = "inventory"
-
-[[questions.pairs]]
-left = "emit"
-right = "smoke"
-
-[[questions.pairs]]
-left = "diagnose"
-right = "diseases"
-
-[[questions]]
-id = "q113"
+id = "q049"
 type = "match"
 prompt = "Nối cụm từ với nghĩa."
 time = 45
-image = "q113.svg"
+pinned = true
+image = "q049.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**pattern recognition** /ˈpætən ˌrekəɡˈnɪʃən/: nhận dạng mẫu\n**large datasets** /lɑːdʒ ˈdeɪtəsets/: các tập dữ liệu lớn\n**logical statements** /ˈlɒdʒɪkəl ˈsteɪtmənts/: các mệnh đề logic\n**predefined rules** /ˌpriːdɪˈfaɪnd ruːlz/: các quy tắc được xác định trước\nBốn cụm từ về cách máy tính làm việc."
-example_image = "q113-card.svg"
+example_image = "q049-card.svg"
 example_alt = "pattern recognition: nhận dạng mẫu; large datasets: các tập dữ liệu lớn; logical statements: các mệnh đề logic; predefined rules: các quy tắc được xác định trước"
 
 [[questions.pairs]]
@@ -1838,15 +892,16 @@ left = "predefined rules"
 right = "các quy tắc được xác định trước"
 
 [[questions]]
-id = "q114"
+id = "q050"
 type = "match"
 prompt = "Nối cụm từ với nghĩa."
 time = 45
-image = "q114.svg"
+pinned = true
+image = "q050.svg"
 image_alt = "Hình minh họa"
 hint = "Nối những cặp bạn chắc chắn trước, các cặp còn lại sẽ dễ hơn."
 guide = "**ethical issues** /ˈeθɪkəl ˈɪʃuːz/: các vấn đề đạo đức\n**loss of privacy** /lɒs əv ˈprɪvəsi/: sự mất quyền riêng tư\n**human oversight** /ˈhjuːmən ˈəʊvəsaɪt/: sự giám sát của con người\n**economic disruption** /ˌiːkəˈnɒmɪk dɪsˈrʌpʃən/: sự xáo trộn kinh tế\nBốn cụm từ hay gặp khi nói về mặt trái của AI."
-example_image = "q114-card.svg"
+example_image = "q050-card.svg"
 example_alt = "ethical issues: các vấn đề đạo đức; loss of privacy: sự mất quyền riêng tư; human oversight: sự giám sát của con người; economic disruption: sự xáo trộn kinh tế"
 
 [[questions.pairs]]
@@ -1866,15 +921,1696 @@ left = "economic disruption"
 right = "sự xáo trộn kinh tế"
 
 [[questions]]
+id = "q051"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The video app uses a clever ___ to decide which clip you see next.\""
+time = 20
+image = "q051.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: thuật toán."
+guide = "**algorithm** /ˈælɡərɪðəm/: thuật toán\nỨng dụng dùng thuật toán để chọn video tiếp theo."
+example_image = "q051-card.svg"
+example_alt = "algorithm: thuật toán"
+options = [ "algorithm", "surgery", "catastrophe", "staple" ]
+answer = 0
+
+[[questions]]
+id = "q052"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The app is ___: it changes the difficulty to match each learner.\""
+time = 20
+image = "q052.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: có khả năng thích ứng."
+guide = "**adaptive** /əˈdæptɪv/: có khả năng thích ứng\nỨng dụng thay đổi theo người học, tức là có khả năng thích ứng."
+example_image = "q052-card.svg"
+example_alt = "adaptive: có khả năng thích ứng"
+options = [ "adaptive", "predefined", "obsolete", "extravagant" ]
+answer = 0
+
+[[questions]]
+id = "q053"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"Without quick medical ___, the patient could have died.\""
+time = 20
+image = "q053.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự can thiệp."
+guide = "**intervention** /ˌɪntəˈvenʃən/: sự can thiệp\nCần sự can thiệp y tế kịp thời."
+example_image = "q053-card.svg"
+example_alt = "intervention: sự can thiệp"
+options = [ "intervention", "prestige", "inventory", "resentment" ]
+answer = 0
+
+[[questions]]
+id = "q054"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The company will ___ the new system in all its offices next month.\""
+time = 20
+image = "q054.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: triển khai, đưa vào sử dụng."
+guide = "**deploy** /dɪˈplɔɪ/: triển khai, đưa vào sử dụng\ndeploy a system = đưa hệ thống vào sử dụng."
+example_image = "q054-card.svg"
+example_alt = "deploy: triển khai, đưa vào sử dụng"
+options = [ "deploy", "astound", "resent", "diagnose" ]
+answer = 0
+
+[[questions]]
+id = "q055"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The doctor made a ___ after looking at the test results.\""
+time = 20
+image = "q055.svg"
+image_alt = "Hình minh họa"
+hint = "Sau mạo từ \"a\" cần loại từ gì?"
+guide = "**diagnosis** /ˌdaɪəɡˈnəʊsɪs/: sự chẩn đoán\n**diagnose** /ˈdaɪəɡnəʊz/: chẩn đoán bệnh\nSau \"a\" cần danh từ: make a diagnosis. Động từ là diagnose."
+example_image = "q055-card.svg"
+example_alt = "diagnosis: sự chẩn đoán; diagnose: chẩn đoán bệnh"
+options = [ "diagnosis", "diagnose", "diagnosed", "diagnosing" ]
+answer = 0
+
+[[questions]]
+id = "q056"
+type = "multiple_choice"
+prompt = "Danh từ của động từ **detect** là"
+time = 20
+image = "q056.svg"
+image_alt = "Hình minh họa"
+hint = "Đuôi danh từ hay gặp nhất: action, education."
+guide = "**detection** /dɪˈtekʃən/: sự phát hiện\ndetection = sự phát hiện. Detective là thám tử, còn detectable là tính từ."
+example_image = "q056-card.svg"
+example_alt = "detection: sự phát hiện"
+options = [ "detection", "detective", "detecting", "detectable" ]
+answer = 0
+
+[[questions]]
+id = "q057"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"Is it ___ to test cosmetics on animals?\""
+time = 20
+image = "q057.svg"
+image_alt = "Hình minh họa"
+hint = "Sau \"Is it\" cần loại từ gì?"
+guide = "**ethical** /ˈeθɪkəl/: thuộc về đạo đức\n**ethics** /ˈeθɪks/: đạo đức học, các nguyên tắc đạo đức\nSau \"is it\" cần tính từ: ethical. Ethics là danh từ."
+example_image = "q057-card.svg"
+example_alt = "ethical: thuộc về đạo đức; ethics: đạo đức học, các nguyên tắc đạo đức"
+options = [ "ethical", "ethics", "ethically", "ethic" ]
+answer = 0
+
+[[questions]]
+id = "q058"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"After careful ___, she turned down the job offer.\""
+time = 20
+image = "q058.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự cân nhắc, xem xét."
+guide = "**consideration** /kənˌsɪdəˈreɪʃən/: sự cân nhắc, xem xét\nafter careful consideration = sau khi cân nhắc kỹ."
+example_image = "q058-card.svg"
+example_alt = "consideration: sự cân nhắc, xem xét"
+options = [ "consideration", "discrimination", "displacement", "disruption" ]
+answer = 0
+
+[[questions]]
+id = "q059"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"Teenagers often want more ___ so that they can make their own choices.\""
+time = 20
+image = "q059.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: quyền tự chủ, tính tự chủ."
+guide = "**autonomy** /ɔːˈtɒnəmi/: quyền tự chủ, tính tự chủ\nautonomy = quyền tự quyết. Tính từ là autonomous."
+example_image = "q059-card.svg"
+example_alt = "autonomy: quyền tự chủ, tính tự chủ"
+options = [ "autonomy", "cancer", "catastrophe", "bias" ]
+answer = 0
+
+[[questions]]
+id = "q060"
+type = "multiple_choice"
+prompt = "Từ nào **trái nghĩa** với **transparency**?\n\"The public demanded transparency about how the money was spent.\""
+time = 20
+image = "q060.svg"
+image_alt = "Hình minh họa"
+hint = "**transparency** = tính minh bạch."
+guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\ntransparency = minh bạch, trái với secrecy = sự giấu giếm."
+example_image = "q060-card.svg"
+example_alt = "transparency: tính minh bạch"
+options = [ "secrecy", "honesty", "openness", "clarity" ]
+answer = 0
+
+[[questions]]
+id = "q061"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"Paying women less than men for the same job is a form of ___.\""
+time = 20
+image = "q061.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự phân biệt đối xử."
+guide = "**discrimination** /dɪˌskrɪmɪˈneɪʃən/: sự phân biệt đối xử\nCùng việc mà lương khác nhau vì giới tính là phân biệt đối xử."
+example_image = "q061-card.svg"
+example_alt = "discrimination: sự phân biệt đối xử"
+options = [ "discrimination", "innovation", "precaution", "transparency" ]
+answer = 0
+
+[[questions]]
+id = "q062"
+type = "multiple_choice"
+prompt = "Từ nào **gần nghĩa nhất** với **apprehension**?\n\"She waited for the exam results with apprehension.\""
+time = 20
+image = "q062.svg"
+image_alt = "Hình minh họa"
+hint = "**apprehension** = sự lo ngại, e ngại."
+guide = "**apprehension** /ˌæprɪˈhenʃən/: sự lo ngại, e ngại\napprehension = lo ngại điều sắp xảy ra."
+example_image = "q062-card.svg"
+example_alt = "apprehension: sự lo ngại, e ngại"
+options = [ "anxiety", "excitement", "anger", "boredom" ]
+answer = 0
+
+[[questions]]
+id = "q063"
+type = "multiple_choice"
+prompt = "Từ nào **gần nghĩa nhất** với **prominent**?\n\"He is a prominent scientist in the field of AI.\""
+time = 20
+image = "q063.svg"
+image_alt = "Hình minh họa"
+hint = "**prominent** = nổi bật, có tiếng."
+guide = "**prominent** /ˈprɒmɪnənt/: nổi bật, có tiếng\nprominent = nổi bật, có tiếng."
+example_image = "q063-card.svg"
+example_alt = "prominent: nổi bật, có tiếng"
+options = [ "well-known", "unknown", "lazy", "careless" ]
+answer = 0
+
+[[questions]]
+id = "q064"
+type = "multiple_choice"
+prompt = "Từ nào **trái nghĩa** với **profound**?\n\"The book had a profound effect on me.\""
+time = 20
+image = "q064.svg"
+image_alt = "Hình minh họa"
+hint = "**profound** = sâu sắc, to lớn."
+guide = "**profound** /prəˈfaʊnd/: sâu sắc, to lớn\nprofound = sâu sắc, trái với slight = nhẹ, không đáng kể."
+example_image = "q064-card.svg"
+example_alt = "profound: sâu sắc, to lớn"
+options = [ "slight", "deep", "strong", "lasting" ]
+answer = 0
+
+[[questions]]
+id = "q065"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"This ___ guide covers everything you need to know about the exam.\""
+time = 20
+image = "q065.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: toàn diện, bao quát."
+guide = "**comprehensive** /ˌkɒmprɪˈhensɪv/: toàn diện, bao quát\n\"covers everything\" gợi ý nghĩa toàn diện. Đừng nhầm với apprehensive = lo lắng."
+example_image = "q065-card.svg"
+example_alt = "comprehensive: toàn diện, bao quát"
+options = [ "comprehensive", "miserly", "obsolete", "apprehensive" ]
+answer = 0
+
+[[questions]]
+id = "q066"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"It is ___ to save some money for emergencies.\""
+time = 20
+image = "q066.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: thận trọng, khôn ngoan."
+guide = "**prudent** /ˈpruːdənt/: thận trọng, khôn ngoan\nĐể dành tiền phòng khi cần là khôn ngoan, thận trọng."
+example_image = "q066-card.svg"
+example_alt = "prudent: thận trọng, khôn ngoan"
+options = [ "prudent", "extravagant", "catastrophic", "obsolete" ]
+answer = 0
+
+[[questions]]
+id = "q067"
+type = "multiple_choice"
+prompt = "Từ nào **trái nghĩa** với **extravagant**?\n\"He leads an extravagant lifestyle with five sports cars.\""
+time = 20
+image = "q067.svg"
+image_alt = "Hình minh họa"
+hint = "**extravagant** = hoang phí, xa hoa. Tìm từ có nghĩa ngược lại."
+guide = "**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nextravagant = hoang phí, trái với frugal = tiết kiệm."
+example_image = "q067-card.svg"
+example_alt = "extravagant: hoang phí, xa hoa"
+options = [ "frugal", "luxurious", "wasteful", "expensive" ]
+answer = 0
+
+[[questions]]
+id = "q068"
+type = "multiple_choice"
+prompt = "\"Students should think for themselves, not just **regurgitate** facts.\" Từ in đậm có nghĩa là"
+time = 20
+image = "q068.svg"
+image_alt = "Hình minh họa"
+hint = "\"think for themselves\" là điều ngược lại."
+guide = "**regurgitate** /rɪˈɡɜːdʒɪteɪt/: học thuộc và nhắc lại máy móc\nregurgitate = học thuộc rồi nhắc lại mà không hiểu."
+example_image = "q068-card.svg"
+example_alt = "regurgitate: học thuộc và nhắc lại máy móc"
+options = [ "nhắc lại máy móc", "đặt câu hỏi", "tìm ra điều mới", "giải thích rõ ràng" ]
+answer = 0
+
+[[questions]]
+id = "q069"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q069.svg"
+image_alt = "Hình minh họa"
+hint = "Đứng trước danh từ, cần loại từ gì?"
+guide = "**innovation** /ˌɪnəˈveɪʃən/: sự đổi mới, sáng tạo\nTrước danh từ products cần tính từ: innovative."
+example_image = "q069-card.svg"
+example_alt = "innovation: sự đổi mới, sáng tạo"
+text = "The company is famous for its ___ products. (INNOVATE)"
+answers = [ [ "innovative" ] ]
+
+[[questions]]
+id = "q070"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q070.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: quyền riêng tư."
+guide = "**privacy** /ˈprɪvəsi/: quyền riêng tư\nthe ___ of: cần danh từ. private (adj) → privacy (n)."
+example_image = "q070-card.svg"
+example_alt = "privacy: quyền riêng tư"
+text = "The website must protect the ___ of its users. (PRIVATE)"
+answers = [ [ "privacy" ] ]
+
+[[questions]]
+id = "q071"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q071.svg"
+image_alt = "Hình minh họa"
+hint = "Cấu trúc: be ___ for. Sau be cần loại từ gì?"
+guide = "**responsibility** /rɪˌspɒnsəˈbɪləti/: trách nhiệm\nbe responsible for = là nguyên nhân của, chịu trách nhiệm về."
+example_image = "q071-card.svg"
+example_alt = "responsibility: trách nhiệm"
+text = "Smoking is ___ for most cases of lung cancer. (RESPONSIBILITY)"
+answers = [ [ "responsible" ] ]
+
+[[questions]]
+id = "q072"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q072.svg"
+image_alt = "Hình minh họa"
+hint = "Sau tính từ careful cần loại từ gì?"
+guide = "**data analysis** /ˈdeɪtə əˈnæləsɪs/: phân tích dữ liệu\n**analyze** /ˈænəlaɪz/: phân tích\nSau tính từ careful cần danh từ: analysis."
+example_image = "q072-card.svg"
+example_alt = "data analysis: phân tích dữ liệu; analyze: phân tích"
+text = "Her careful ___ of the data took three weeks. (ANALYZE)"
+answers = [ [ "analysis" ] ]
+
+[[questions]]
+id = "q073"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q073.svg"
+image_alt = "Hình minh họa"
+hint = "Giữa the và of cần loại từ gì?"
+guide = "**implement** /ˈɪmplɪment/: triển khai, thực hiện\nThe ___ of: cần danh từ. implement (v) → implementation (n)."
+example_image = "q073-card.svg"
+example_alt = "implement: triển khai, thực hiện"
+text = "The ___ of the plan will begin in May. (IMPLEMENT)"
+answers = [ [ "implementation" ] ]
+
+[[questions]]
+id = "q074"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q074.svg"
+image_alt = "Hình minh họa"
+hint = "Đứng trước danh từ, cần loại từ gì?"
+guide = "**catastrophe** /kəˈtæstrəfi/: thảm họa\nTrước danh từ effect cần tính từ: catastrophic."
+example_image = "q074-card.svg"
+example_alt = "catastrophe: thảm họa"
+text = "The volcano had a ___ effect on the island. (CATASTROPHE)"
+answers = [ [ "catastrophic" ] ]
+
+[[questions]]
+id = "q075"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q075.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: sự bất bình đẳng."
+guide = "**inequality** /ˌɪnɪˈkwɒləti/: sự bất bình đẳng\nNghĩa của câu là \"bất bình đẳng\", nên thêm in- : inequality."
+example_image = "q075-card.svg"
+example_alt = "inequality: sự bất bình đẳng"
+text = "Many people protest against the growing ___ between rich and poor. (EQUAL)"
+answers = [ [ "inequality", "inequalities" ] ]
+
+[[questions]]
+id = "q076"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q076.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: sự phát hiện."
+guide = "**detection** /dɪˈtekʃən/: sự phát hiện\nSau tính từ early cần danh từ: detection."
+example_image = "q076-card.svg"
+example_alt = "detection: sự phát hiện"
+text = "The new test allows the early ___ of cancer. (DETECT)"
+answers = [ [ "detection" ] ]
+
+[[questions]]
+id = "q077"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q077.svg"
+image_alt = "Hình minh họa"
+hint = "Đứng trước danh từ, cần loại từ gì?"
+guide = "**sustainability** /səˌsteɪnəˈbɪləti/: tính bền vững\nTrước danh từ source cần tính từ: sustainable = bền vững."
+example_image = "q077-card.svg"
+example_alt = "sustainability: tính bền vững"
+text = "Solar power is a ___ source of energy. (SUSTAIN)"
+answers = [ [ "sustainable" ] ]
+
+[[questions]]
+id = "q078"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q078.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: đáng kể, quan trọng."
+guide = "**significant** /sɪɡˈnɪfɪkənt/: đáng kể, quan trọng\nĐứng trước so sánh hơn better cần trạng từ: significantly."
+example_image = "q078-card.svg"
+example_alt = "significant: đáng kể, quan trọng"
+text = "Her English is ___ better than last year. (SIGNIFICANT)"
+answers = [ [ "significantly" ] ]
+
+[[questions]]
+id = "q079"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q079.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: đáng chú ý, phi thường."
+guide = "**remarkable** /rɪˈmɑːkəbl/: đáng chú ý, phi thường\nTrước danh từ recovery cần tính từ: remarkable."
+example_image = "q079-card.svg"
+example_alt = "remarkable: đáng chú ý, phi thường"
+text = "She made a ___ recovery after the accident. (REMARK)"
+answers = [ [ "remarkable" ] ]
+
+[[questions]]
+id = "q080"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q080.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: sự điều trị."
+guide = "**treatment** /ˈtriːtmənt/: sự điều trị\nSau động từ received cần danh từ: treatment."
+example_image = "q080-card.svg"
+example_alt = "treatment: sự điều trị"
+text = "The patient received ___ for two months. (TREAT)"
+answers = [ [ "treatment", "treatments" ] ]
+
+[[questions]]
+id = "q081"
+type = "fill_blank"
+prompt = "Viết dạng đúng của từ trong ngoặc."
+time = 35
+image = "q081.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: trải nghiệm học tập được cá nhân hóa."
+guide = "**personalized learning experiences** /ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ɪkˈspɪəriənsɪz/: trải nghiệm học tập được cá nhân hóa\npersonalized = được làm riêng cho từng người."
+example_image = "q081-card.svg"
+example_alt = "personalized learning experiences: trải nghiệm học tập được cá nhân hóa"
+text = "The app gives each student a ___ study plan. (PERSON)"
+answers = [ [ "personalized", "personalised", "personal" ] ]
+
+[[questions]]
+id = "q082"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The robot can work ___, without any human help.\""
+time = 20
+image = "q082.svg"
+image_alt = "Hình minh họa"
+hint = "Từ này bổ nghĩa cho động từ work. Cần loại từ gì?"
+guide = "**autonomous** /ɔːˈtɒnəməs/: tự động, tự chủ\nBổ nghĩa cho động từ work cần trạng từ: autonomously."
+example_image = "q082-card.svg"
+example_alt = "autonomous: tự động, tự chủ"
+options = [ "autonomously", "autonomous", "autonomy" ]
+answer = 0
+
+[[questions]]
+id = "q083"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"A judge must never be ___.\""
+time = 20
+image = "q083.svg"
+image_alt = "Hình minh họa"
+hint = "Sau động từ be, cần từ tả tính chất của người. Đó là loại từ gì?"
+guide = "**bias** /ˈbaɪəs/: sự thiên vị, định kiến\nbe biased = có thiên vị. Ở đây cần tính từ."
+example_image = "q083-card.svg"
+example_alt = "bias: sự thiên vị, định kiến"
+options = [ "biased", "bias", "biases" ]
+answer = 0
+
+[[questions]]
+id = "q084"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"He looked ___ before the job interview.\""
+time = 20
+image = "q084.svg"
+image_alt = "Hình minh họa"
+hint = "look (trông có vẻ) đi với loại từ gì?"
+guide = "**apprehension** /ˌæprɪˈhenʃən/: sự lo ngại, e ngại\nlook + tính từ: look apprehensive = trông lo lắng."
+example_image = "q084-card.svg"
+example_alt = "apprehension: sự lo ngại, e ngại"
+options = [ "apprehensive", "apprehension", "apprehensively" ]
+answer = 0
+
+[[questions]]
+id = "q085"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The government plans to ___ the use of AI in schools.\""
+time = 20
+image = "q085.svg"
+image_alt = "Hình minh họa"
+hint = "Sau plan to cần loại từ gì?"
+guide = "**regulation** /ˌreɡjuˈleɪʃən/: sự quản lý, quy định\nplan to + động từ: regulate = quản lý bằng quy định."
+example_image = "q085-card.svg"
+example_alt = "regulation: sự quản lý, quy định"
+options = [ "regulate", "regulation", "regulatory" ]
+answer = 0
+
+[[questions]]
+id = "q086"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The voting process must be open and ___.\""
+time = 20
+image = "q086.svg"
+image_alt = "Hình minh họa"
+hint = "open là tính từ. Từ nối với nó bằng and cũng cùng loại."
+guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\nopen and ___: hai tính từ đi song song."
+example_image = "q086-card.svg"
+example_alt = "transparency: tính minh bạch"
+options = [ "transparent", "transparency", "transparently" ]
+answer = 0
+
+[[questions]]
+id = "q087"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"It is illegal to ___ against people because of their age.\""
+time = 20
+image = "q087.svg"
+image_alt = "Hình minh họa"
+hint = "Sau It is illegal to cần loại từ gì?"
+guide = "**discrimination** /dɪˌskrɪmɪˈneɪʃən/: sự phân biệt đối xử\nIt is illegal to + động từ. discriminate against = phân biệt đối xử với."
+example_image = "q087-card.svg"
+example_alt = "discrimination: sự phân biệt đối xử"
+options = [ "discriminate", "discrimination", "discriminatory" ]
+answer = 0
+
+[[questions]]
+id = "q088"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"My grandmother lives ___ and saves most of her pension.\""
+time = 20
+image = "q088.svg"
+image_alt = "Hình minh họa"
+hint = "Từ này bổ nghĩa cho động từ live. Cần loại từ gì?"
+guide = "**frugal** /ˈfruːɡəl/: tiết kiệm, tằn tiện\nBổ nghĩa cho động từ live cần trạng từ: frugally."
+example_image = "q088-card.svg"
+example_alt = "frugal: tiết kiệm, tằn tiện"
+options = [ "frugally", "frugal", "frugality" ]
+answer = 0
+
+[[questions]]
+id = "q089"
+type = "multiple_choice"
+prompt = "Danh từ chỉ **sự tối ưu hóa** là"
+time = 20
+image = "q089.svg"
+image_alt = "Hình minh họa"
+hint = "**optimize** = tối ưu hóa."
+guide = "**optimize** /ˈɒptɪmaɪz/: tối ưu hóa\noptimize (v) → optimization (n), optimal (adj)."
+example_image = "q089-card.svg"
+example_alt = "optimize: tối ưu hóa"
+options = [ "optimization", "optimal", "optimally" ]
+answer = 0
+
+[[questions]]
+id = "q090"
+type = "multiple_choice"
+prompt = "Chọn từ đúng cho chỗ trống:\n\"The factory now makes ___ flowers from plastic.\""
+time = 20
+image = "q090.svg"
+image_alt = "Hình minh họa"
+hint = "Đứng trước danh từ flowers, cần loại từ gì?"
+guide = "**artificial intelligence** /ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/: trí tuệ nhân tạo\nTrước danh từ flowers cần tính từ: artificial."
+example_image = "q090-card.svg"
+example_alt = "artificial intelligence: trí tuệ nhân tạo"
+options = [ "artificial", "artificially", "artificiality" ]
+answer = 0
+
+[[questions]]
+id = "q091"
+type = "quiz_audio"
+prompt = "Nghe rồi chọn từ bạn nghe được."
+time = 25
+audio = "say-prudent.mp3"
+hint = "Từ cần tìm nghĩa là: thận trọng, khôn ngoan."
+guide = "**prudent** /ˈpruːdənt/: thận trọng, khôn ngoan\nTrọng âm rơi vào âm đầu: PRU-dent."
+example_image = "q091-card.svg"
+example_alt = "prudent: thận trọng, khôn ngoan"
+options = [ "prudent", "prominent", "profound", "president" ]
+answer = 0
+
+[[questions]]
+id = "q092"
+type = "quiz_audio"
+prompt = "Nghe rồi chọn từ bạn nghe được."
+time = 25
+audio = "say-emit.mp3"
+hint = "Từ cần tìm nghĩa là: phát ra, thải ra."
+guide = "**emit** /iˈmɪt/: phát ra, thải ra\nTrọng âm rơi vào âm hai: e-MIT."
+example_image = "q092-card.svg"
+example_alt = "emit: phát ra, thải ra"
+options = [ "emit", "admire", "limit", "permit" ]
+answer = 0
+
+[[questions]]
+id = "q093"
+type = "quiz_audio"
+prompt = "Nghe rồi chọn từ bạn nghe được."
+time = 25
+audio = "say-ethics.mp3"
+hint = "Từ cần tìm nghĩa là: đạo đức học, các nguyên tắc đạo đức."
+guide = "**ethics** /ˈeθɪks/: đạo đức học, các nguyên tắc đạo đức\nChữ th đọc là /θ/, đặt lưỡi giữa hai răng."
+example_image = "q093-card.svg"
+example_alt = "ethics: đạo đức học, các nguyên tắc đạo đức"
+options = [ "ethics", "athletics", "physics", "effects" ]
+answer = 0
+
+[[questions]]
+id = "q094"
+type = "quiz_audio"
+prompt = "Nghe rồi chọn từ bạn nghe được."
+time = 25
+audio = "say-surveillance.mp3"
+hint = "Từ cần tìm nghĩa là: sự giám sát, theo dõi."
+guide = "**surveillance** /sɜːˈveɪləns/: sự giám sát, theo dõi\nTrọng âm rơi vào âm hai: sur-VEIL-lance."
+example_image = "q094-card.svg"
+example_alt = "surveillance: sự giám sát, theo dõi"
+options = [ "surveillance", "surgery", "survival", "service" ]
+answer = 0
+
+[[questions]]
+id = "q095"
+type = "quiz_audio"
+prompt = "Nghe câu. Tuần sau người anh trai sẽ"
+time = 25
+audio = "say-my-brother-is-going-to-have-surgery-on-h.mp3"
+hint = "Bài nghe có từ surgery."
+guide = "**surgery** /ˈsɜːdʒəri/: phẫu thuật\nCâu trong bài nghe: My brother is going to have surgery on his knee next week."
+example_image = "q095-card.svg"
+example_alt = "surgery: phẫu thuật"
+options = [ "được phẫu thuật", "đi khám răng", "chạy thi", "làm bác sĩ" ]
+answer = 0
+
+[[questions]]
+id = "q096"
+type = "quiz_audio"
+prompt = "Nghe câu. Máy nhắn tin bây giờ thế nào?"
+time = 25
+audio = "say-smartphones-have-made-pagers-obsolete.mp3"
+hint = "Bài nghe có từ obsolete."
+guide = "**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\nCâu trong bài nghe: Smartphones have made pagers obsolete."
+example_image = "q096-card.svg"
+example_alt = "obsolete: lỗi thời, không còn được sử dụng"
+options = [ "lỗi thời", "đắt hơn", "phổ biến hơn", "bị cấm" ]
+answer = 0
+
+[[questions]]
+id = "q097"
+type = "quiz_audio"
+prompt = "Nghe câu. Người chú là người thế nào?"
+time = 25
+audio = "say-my-uncle-is-so-miserly-that-he-never-buy.mp3"
+hint = "Bài nghe có từ miserly."
+guide = "**miserly** /ˈmaɪzəli/: keo kiệt, bủn xỉn\nCâu trong bài nghe: My uncle is so miserly that he never buys anyone a cup of tea."
+example_image = "q097-card.svg"
+example_alt = "miserly: keo kiệt, bủn xỉn"
+options = [ "keo kiệt", "hào phóng", "vui tính", "nóng nảy" ]
+answer = 0
+
+[[questions]]
+id = "q098"
+type = "quiz_audio"
+prompt = "Nghe câu. Điều gì đã xảy ra với ngôi làng?"
+time = 25
+audio = "say-the-flood-wiped-out-the-whole-village.mp3"
+hint = "Bài nghe có cụm wiped out."
+guide = "**wipe out** /waɪp aʊt/: xóa sổ, tiêu diệt hoàn toàn\nCâu trong bài nghe: The flood wiped out the whole village."
+example_image = "q098-card.svg"
+example_alt = "wipe out: xóa sổ, tiêu diệt hoàn toàn"
+options = [ "bị xóa sổ", "được xây lại", "bị mất điện", "được cứu kịp thời" ]
+answer = 0
+
+[[questions]]
+id = "q099"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **sự đổi mới**."
+time = 45
+image = "q099.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **in**"
+guide = "**innovation** /ˌɪnəˈveɪʃən/: sự đổi mới, sáng tạo\nTrọng âm: in-no-VA-tion."
+example_image = "q099-card.svg"
+example_alt = "innovation: sự đổi mới, sáng tạo"
+items = [ "in", "no", "va", "tion" ]
+
+[[questions]]
+id = "q100"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **thuật toán**."
+time = 45
+image = "q100.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **al**"
+guide = "**algorithm** /ˈælɡərɪðəm/: thuật toán\nTrọng âm: AL-go-rithm."
+example_image = "q100-card.svg"
+example_alt = "algorithm: thuật toán"
+items = [ "al", "go", "rithm" ]
+
+[[questions]]
+id = "q101"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **thảm họa**."
+time = 45
+image = "q101.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **ca**"
+guide = "**catastrophe** /kəˈtæstrəfi/: thảm họa\nTrọng âm: ca-TAS-tro-phe. Chữ e cuối có đọc: /fi/."
+example_image = "q101-card.svg"
+example_alt = "catastrophe: thảm họa"
+items = [ "ca", "tas", "tro", "phe" ]
+
+[[questions]]
+id = "q102"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **trách nhiệm**."
+time = 45
+image = "q102.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **re**"
+guide = "**responsibility** /rɪˌspɒnsəˈbɪləti/: trách nhiệm\nTrọng âm: re-spon-si-BIL-i-ty."
+example_image = "q102-card.svg"
+example_alt = "responsibility: trách nhiệm"
+items = [ "re", "spon", "si", "bil", "i", "ty" ]
+
+[[questions]]
+id = "q103"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **hoang phí**."
+time = 45
+image = "q103.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **ex**"
+guide = "**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nTrọng âm: ex-TRAV-a-gant."
+example_image = "q103-card.svg"
+example_alt = "extravagant: hoang phí, xa hoa"
+items = [ "ex", "trav", "a", "gant" ]
+
+[[questions]]
+id = "q104"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **tính minh bạch**."
+time = 45
+image = "q104.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **trans**"
+guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\nTrọng âm: trans-PAR-en-cy."
+example_image = "q104-card.svg"
+example_alt = "transparency: tính minh bạch"
+items = [ "trans", "par", "en", "cy" ]
+
+[[questions]]
+id = "q105"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **sự phân biệt đối xử**."
+time = 45
+image = "q105.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **dis**"
+guide = "**discrimination** /dɪˌskrɪmɪˈneɪʃən/: sự phân biệt đối xử\nTrọng âm: dis-crim-i-NA-tion."
+example_image = "q105-card.svg"
+example_alt = "discrimination: sự phân biệt đối xử"
+items = [ "dis", "crim", "i", "na", "tion" ]
+
+[[questions]]
+id = "q106"
+type = "reorder"
+prompt = "Ghép các âm tiết thành từ có nghĩa là **toàn diện**."
+time = 45
+image = "q106.svg"
+image_alt = "Hình minh họa"
+hint = "Bắt đầu bằng: **com**"
+guide = "**comprehensive** /ˌkɒmprɪˈhensɪv/: toàn diện, bao quát\nTrọng âm: com-pre-HEN-sive."
+example_image = "q106-card.svg"
+example_alt = "comprehensive: toàn diện, bao quát"
+items = [ "com", "pre", "hen", "sive" ]
+
+[[questions]]
+id = "q107"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q107.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: vượt trội hơn, nổi bật hơn."
+guide = "**outshine** /ˌaʊtˈʃaɪn/: vượt trội hơn, nổi bật hơn\nMột ngôi sao sáng hơn hẳn các ngôi sao khác."
+example_image = "q107-card.svg"
+example_alt = "outshine: vượt trội hơn, nổi bật hơn"
+options = [ "outshine", "emit", "regurgitate", "cater" ]
+answer = 0
+
+[[questions]]
+id = "q108"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q108.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: xóa sổ, tiêu diệt hoàn toàn."
+guide = "**wipe out** /waɪp aʊt/: xóa sổ, tiêu diệt hoàn toàn\nThiên thạch xóa sổ khủng long."
+example_image = "q108-card.svg"
+example_alt = "wipe out: xóa sổ, tiêu diệt hoàn toàn"
+options = [ "wipe out", "outshine", "replicate", "optimize" ]
+answer = 0
+
+[[questions]]
+id = "q109"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q109.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự thay thế lao động."
+guide = "**job displacement** /dʒɒb dɪsˈpleɪsmənt/: sự thay thế lao động\nRobot chiếm chỗ của người lao động."
+example_image = "q109-card.svg"
+example_alt = "job displacement: sự thay thế lao động"
+options = [ "job displacement", "job opportunities", "customer service", "food security" ]
+answer = 0
+
+[[questions]]
+id = "q110"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q110.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: tái tạo, mô phỏng."
+guide = "**replicate** /ˈreplɪkeɪt/: tái tạo, mô phỏng\nMột con cừu được nhân ra thành ba con giống hệt nhau."
+example_image = "q110-card.svg"
+example_alt = "replicate: tái tạo, mô phỏng"
+options = [ "replicate", "diagnose", "deploy", "wipe out" ]
+answer = 0
+
+[[questions]]
+id = "q111"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q111.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: tính minh bạch."
+guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\nChiếc hộp trở nên trong suốt, ai cũng thấy tiền và giấy tờ bên trong."
+example_image = "q111-card.svg"
+example_alt = "transparency: tính minh bạch"
+options = [ "transparency", "displacement", "resentment", "catastrophe" ]
+answer = 0
+
+[[questions]]
+id = "q112"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q112.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự phát hiện."
+guide = "**detection** /dɪˈtekʃən/: sự phát hiện\nKính lúp tìm ra tế bào lạ giữa các tế bào bình thường."
+example_image = "q112-card.svg"
+example_alt = "detection: sự phát hiện"
+options = [ "detection", "treatment", "innovation", "autonomy" ]
+answer = 0
+
+[[questions]]
+id = "q113"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q113.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: bất bình đẳng kinh tế."
+guide = "**economic inequality** /ˌiːkəˈnɒmɪk ˌɪnɪˈkwɒləti/: bất bình đẳng kinh tế\nMột người có cả đống tiền, người kia chỉ có một đồng."
+example_image = "q113-card.svg"
+example_alt = "economic inequality: bất bình đẳng kinh tế"
+options = [ "economic inequality", "increase productivity", "data storage", "climate change" ]
+answer = 0
+
+[[questions]]
+id = "q114"
+type = "multiple_choice"
+prompt = "Xem hình động. Người này sống thế nào?"
+time = 25
+image = "q114.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: hoang phí, xa hoa."
+guide = "**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nMua hết món này đến món khác, tiền bay đi."
+example_image = "q114-card.svg"
+example_alt = "extravagant: hoang phí, xa hoa"
+options = [ "extravagant", "frugal", "miserly", "prudent" ]
+answer = 0
+
+[[questions]]
 id = "q115"
+type = "multiple_choice"
+prompt = "Xem hình động. Chiếc khóa bảo vệ điều gì?"
+time = 25
+image = "q115.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: quyền riêng tư."
+guide = "**privacy** /ˈprɪvəsi/: quyền riêng tư\nCó người nhìn trộm tin nhắn, màn hình được khóa lại."
+example_image = "q115-card.svg"
+example_alt = "privacy: quyền riêng tư"
+options = [ "privacy", "prestige", "surgery", "inequality" ]
+answer = 0
+
+[[questions]]
+id = "q116"
+type = "multiple_choice"
+prompt = "Xem hình động. Hành động của cảnh sát gọi là gì?"
+time = 25
+image = "q116.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự can thiệp."
+guide = "**intervention** /ˌɪntəˈvenʃən/: sự can thiệp\nCảnh sát bước vào can hai người đang cãi nhau."
+example_image = "q116-card.svg"
+example_alt = "intervention: sự can thiệp"
+options = [ "intervention", "invention", "discrimination", "application" ]
+answer = 0
+
+[[questions]]
+id = "q117"
+type = "multiple_choice"
+prompt = "Xem hình động, đoán từ."
+time = 25
+image = "q117.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự gián đoạn, xáo trộn."
+guide = "**disruption** /dɪsˈrʌpʃən/: sự gián đoạn, xáo trộn\nĐường ray bị hỏng, tàu phải dừng lại chờ."
+example_image = "q117-card.svg"
+example_alt = "disruption: sự gián đoạn, xáo trộn"
+options = [ "disruption", "advancement", "consideration", "prestige" ]
+answer = 0
+
+[[questions]]
+id = "q118"
+type = "multiple_choice"
+prompt = "Xem hình động. Con vẹt đang làm gì?"
+time = 25
+image = "q118.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: bắt chước, mô phỏng."
+guide = "**mimic** /ˈmɪmɪk/: bắt chước, mô phỏng\nCon vẹt nói lại đúng câu vừa nghe."
+example_image = "q118-card.svg"
+example_alt = "mimic: bắt chước, mô phỏng"
+options = [ "mimic", "analyze", "emit", "safeguard" ]
+answer = 0
+
+[[questions]]
+id = "q119"
+type = "multiple_choice"
+prompt = "Xem hình động. Tua-bin gió làm gì với điện?"
+time = 25
+image = "q119.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: tạo ra, sản sinh."
+guide = "**generate** /ˈdʒenəreɪt/: tạo ra, sản sinh\nGió làm quay tua-bin, tạo ra điện cho ngôi nhà."
+example_image = "q119-card.svg"
+example_alt = "generate: tạo ra, sản sinh"
+options = [ "generate", "regurgitate", "diagnose", "wipe out" ]
+answer = 0
+
+[[questions]]
+id = "q120"
+type = "multiple_choice"
+prompt = "Xem hình động. Người trao cúp mắc lỗi gì?"
+time = 25
+image = "q120.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự thiên vị, định kiến."
+guide = "**bias** /ˈbaɪəs/: sự thiên vị, định kiến\nHai người bằng điểm nhưng người trao cúp chọn người mình thích."
+example_image = "q120-card.svg"
+example_alt = "bias: sự thiên vị, định kiến"
+options = [ "bias", "fairness", "autonomy", "sustainability" ]
+answer = 0
+
+[[questions]]
+id = "q121"
+type = "multiple_choice"
+prompt = "Nhìn ảnh, chọn từ hợp nhất."
+time = 20
+image = "surgery.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: phẫu thuật."
+guide = "**surgery** /ˈsɜːdʒəri/: phẫu thuật\nCác bác sĩ đang phẫu thuật.\nẢnh: Tyler Frew MD (CC BY-SA 4.0), Wikimedia Commons."
+example_image = "q121-card.svg"
+example_alt = "surgery: phẫu thuật"
+options = [ "surgery", "surveillance", "catastrophe", "privacy" ]
+answer = 0
+
+[[questions]]
+id = "q122"
+type = "multiple_choice"
+prompt = "Nhìn ảnh, chọn từ hợp nhất."
+time = 20
+image = "cameras.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: sự giám sát, theo dõi."
+guide = "**surveillance** /sɜːˈveɪləns/: sự giám sát, theo dõi\nBa camera giám sát trên góc tường.\nẢnh: Hustvedt (CC BY-SA 3.0), Wikimedia Commons."
+example_image = "q122-card.svg"
+example_alt = "surveillance: sự giám sát, theo dõi"
+options = [ "surveillance", "treatment", "innovation", "prestige" ]
+answer = 0
+
+[[questions]]
+id = "q123"
+type = "multiple_choice"
+prompt = "Trong ảnh là một chiếc xe không cần người lái. Loại xe này gọi là"
+time = 20
+image = "car.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: phương tiện tự hành."
+guide = "**autonomous vehicles** /ɔːˈtɒnəməs ˈvɪəklz/: phương tiện tự hành\nXe tự lái của Waymo. autonomous vehicle = xe tự hành.\nẢnh: Grendelkhan (CC BY-SA 4.0), Wikimedia Commons."
+example_image = "q123-card.svg"
+example_alt = "autonomous vehicles: phương tiện tự hành"
+options = [ "autonomous vehicles", "food security", "rule-based systems", "data collection" ]
+answer = 0
+
+[[questions]]
+id = "q124"
+type = "multiple_choice"
+prompt = "Đây là cừu Dolly, được nhân bản từ một con cừu khác. Động từ nào hợp nhất?"
+time = 20
+image = "dolly.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: tái tạo, mô phỏng."
+guide = "**replicate** /ˈreplɪkeɪt/: tái tạo, mô phỏng\nDolly là con cừu nhân bản đầu tiên từ tế bào trưởng thành.\nẢnh: Sgerbic (CC BY-SA 4.0), Wikimedia Commons."
+example_image = "q124-card.svg"
+example_alt = "replicate: tái tạo, mô phỏng"
+options = [ "replicate", "wipe out", "outshine", "astound" ]
+answer = 0
+
+[[questions]]
+id = "q125"
+type = "multiple_choice"
+prompt = "Rice is a ___ food in Vietnam."
+time = 20
+image = "rice.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: chủ yếu, thiết yếu."
+guide = "**staple** /ˈsteɪpəl/: chủ yếu, thiết yếu\nCơm là lương thực chính: a staple food.\nẢnh: Anna Frodesiak (CC0), Wikimedia Commons."
+example_image = "q125-card.svg"
+example_alt = "staple: chủ yếu, thiết yếu"
+options = [ "staple", "obsolete", "symbolic", "extravagant" ]
+answer = 0
+
+[[questions]]
+id = "q126"
+type = "multiple_choice"
+prompt = "Factories like this one ___ a lot of smoke."
+time = 20
+image = "chimney.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: phát ra, thải ra."
+guide = "**emit** /iˈmɪt/: phát ra, thải ra\nFactories emit smoke = nhà máy thải khói.\nẢnh: Pöllö (CC BY 3.0), Wikimedia Commons."
+example_image = "q126-card.svg"
+example_alt = "emit: phát ra, thải ra"
+options = [ "emit", "mimic", "deploy", "diagnose" ]
+answer = 0
+
+[[questions]]
+id = "q127"
+type = "multiple_choice"
+prompt = "Người làm việc ở nơi này phải làm gì?"
+time = 20
+image = "warehouse.jpg"
+image_alt = "Hình minh họa"
+hint = "Công việc này có ở siêu thị và nhà kho."
+guide = "**manage inventory** /ˈmænɪdʒ ˈɪnvəntri/: quản lý hàng tồn kho\nTrong kho hàng, người ta quản lý hàng tồn kho.\nẢnh: Shixart1985 (CC BY 2.0), Wikimedia Commons."
+example_image = "q127-card.svg"
+example_alt = "manage inventory: quản lý hàng tồn kho"
+options = [ "manage inventory", "detect fraud", "diagnose diseases", "revolutionize healthcare" ]
+answer = 0
+
+[[questions]]
+id = "q128"
+type = "multiple_choice"
+prompt = "Đất nứt nẻ vì hạn hán. Ảnh này hợp nhất với"
+time = 20
+image = "drought.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: biến đổi khí hậu."
+guide = "**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nHạn hán làm đất nứt nẻ, một hậu quả của biến đổi khí hậu.\nẢnh: Atmospheric Research, CSIRO (CC BY 3.0), Wikimedia Commons."
+example_image = "q128-card.svg"
+example_alt = "climate change: biến đổi khí hậu"
+options = [ "climate change", "image recognition", "customer service", "human oversight" ]
+answer = 0
+
+[[questions]]
+id = "q129"
+type = "multiple_choice"
+prompt = "Wearing this at work is a safety ___."
+time = 20
+image = "helmet.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: biện pháp phòng ngừa."
+guide = "**precaution** /prɪˈkɔːʃən/: biện pháp phòng ngừa\nĐội mũ bảo hộ là một biện pháp phòng ngừa.\nẢnh: OldCrow at German Wikipedia (CC BY-SA 3.0), Wikimedia Commons."
+example_image = "q129-card.svg"
+example_alt = "precaution: biện pháp phòng ngừa"
+options = [ "precaution", "discrimination", "apprehension", "innovation" ]
+answer = 0
+
+[[questions]]
+id = "q130"
+type = "multiple_choice"
+prompt = "Ngành nào tạo ra nhân vật trong ảnh?"
+time = 20
+image = "robot.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: ngành robot học."
+guide = "**robotics** /rəʊˈbɒtɪks/: ngành robot học\nASIMO là robot của Honda.\nẢnh: Morio (CC BY-SA 3.0), Wikimedia Commons."
+example_image = "q130-card.svg"
+example_alt = "robotics: ngành robot học"
+options = [ "robotics", "ethics", "surgery", "privacy" ]
+answer = 0
+
+[[questions]]
+id = "q131"
+type = "multiple_choice"
+prompt = "Nhìn ảnh, chọn từ hợp nhất."
+time = 20
+image = "virus.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: vi-rút."
+guide = "**virus** /ˈvaɪrəs/: vi-rút\nĐây là SARS-CoV-2 dưới kính hiển vi điện tử, đã được tô màu.\nẢnh: NIAID-RML (CC BY 2.0), Wikimedia Commons."
+example_image = "q131-card.svg"
+example_alt = "virus: vi-rút"
+options = [ "virus", "algorithm", "chatbot", "staple" ]
+answer = 0
+
+[[questions]]
+id = "q132"
+type = "multiple_choice"
+prompt = "Hầu như không còn ai dùng những thứ này. Chúng đã trở nên"
+time = 20
+image = "floppy.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: lỗi thời, không còn được sử dụng."
+guide = "**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\nĐĩa mềm đã lỗi thời.\nẢnh: George Chernilevsky (Public domain), Wikimedia Commons."
+example_image = "q132-card.svg"
+example_alt = "obsolete: lỗi thời, không còn được sử dụng"
+options = [ "obsolete", "adaptive", "autonomous", "ethical" ]
+answer = 0
+
+[[questions]]
+id = "q133"
+type = "multiple_choice"
+prompt = "Nhìn ảnh, chọn từ hợp nhất."
+time = 20
+image = "xray.jpg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm nghĩa là: hình ảnh y khoa."
+guide = "**medical image** /ˈmedɪkəl ˈɪmɪdʒ/: hình ảnh y khoa\nẢnh chụp X-quang phổi là một hình ảnh y khoa.\nẢnh: Mikael Häggström (CC0), Wikimedia Commons."
+example_image = "q133-card.svg"
+example_alt = "medical image: hình ảnh y khoa"
+options = [ "medical image", "neural network", "personal data", "food security" ]
+answer = 0
+
+[[questions]]
+id = "q134"
+type = "multiple_choice"
+prompt = "The volcano ___ hot gas and smoke."
+time = 25
+video = "volcano.mp4"
+hint = "Từ cần tìm nghĩa là: phát ra, thải ra."
+guide = "**emit** /iˈmɪt/: phát ra, thải ra\nemit = phun ra, thải ra.\nVideo: Giles Laurent (CC BY-SA 4.0), Wikimedia Commons."
+example_image = "q134-card.svg"
+example_alt = "emit: phát ra, thải ra"
+options = [ "emits", "optimizes", "replicates", "safeguards" ]
+answer = 0
+
+[[questions]]
+id = "q135"
+type = "multiple_choice"
+prompt = "This robot was built to ___ the way a dog walks."
+time = 25
+video = "robot-dog.mp4"
+hint = "Từ cần tìm nghĩa là: bắt chước, mô phỏng."
+guide = "**mimic** /ˈmɪmɪk/: bắt chước, mô phỏng\nRobot bắt chước dáng đi của chó thật.\nVideo: 4n robot.webm (Public domain), Wikimedia Commons."
+example_image = "q135-card.svg"
+example_alt = "mimic: bắt chước, mô phỏng"
+options = [ "mimic", "wipe out", "generate", "diagnose" ]
+answer = 0
+
+[[questions]]
+id = "q136"
+type = "multiple_choice"
+prompt = "Tàu con thoi rời bệ phóng. Video này hợp nhất với"
+time = 25
+video = "shuttle.mp4"
+hint = "Từ cần tìm nghĩa là: những bước đột phá công nghệ."
+guide = "**technological breakthroughs** /ˌteknəˈlɒdʒɪkəl ˈbreɪkθruːz/: những bước đột phá công nghệ\nTàu con thoi của NASA là một bước đột phá công nghệ.\nVideo: NASA (Public domain), Wikimedia Commons."
+example_image = "q136-card.svg"
+example_alt = "technological breakthroughs: những bước đột phá công nghệ"
+options = [ "technological breakthroughs", "economic inequality", "privacy issues", "patient outcomes" ]
+answer = 0
+
+[[questions]]
+id = "q137"
+type = "multiple_choice"
+prompt = "\"Học vẹt\" in English: students just ___ facts without understanding them."
+time = 25
+video = "parrot.mp4"
+hint = "Từ cần tìm nghĩa là: học thuộc và nhắc lại máy móc."
+guide = "**regurgitate** /rɪˈɡɜːdʒɪteɪt/: học thuộc và nhắc lại máy móc\n\"Học vẹt\" là học thuộc rồi nhắc lại mà không hiểu.\nVideo: Podknox (CC BY 2.0), Wikimedia Commons."
+example_image = "q137-card.svg"
+example_alt = "regurgitate: học thuộc và nhắc lại máy móc"
+options = [ "regurgitate", "analyze", "implement", "outshine" ]
+answer = 0
+
+[[questions]]
+id = "q138"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q138.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: chẩn đoán bệnh."
+guide = "**diagnose diseases** /ˈdaɪəɡnəʊz dɪˈziːzɪz/: chẩn đoán bệnh\ndiagnose diseases = chẩn đoán bệnh."
+example_image = "q138-card.svg"
+example_alt = "diagnose diseases: chẩn đoán bệnh"
+text = "Doctors use AI to d___ diseases earlier."
+answers = [ [ "iagnose", "diagnose", "etect", "detect", "iscover", "discover" ] ]
+
+[[questions]]
+id = "q139"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q139.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: bệnh tật."
+guide = "**disease** /dɪˈziːz/: bệnh tật\nSốt rét là một căn bệnh nguy hiểm."
+example_image = "q139-card.svg"
+example_alt = "disease: bệnh tật"
+text = "Malaria is a dangerous d___ spread by mosquitoes."
+answers = [ [ "isease", "disease" ] ]
+
+[[questions]]
+id = "q140"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q140.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: ứng dụng."
+guide = "**application** /ˌæplɪˈkeɪʃən/: ứng dụng\napp là dạng rút gọn của application."
+example_image = "q140-card.svg"
+example_alt = "application: ứng dụng"
+text = "You can download this a___ to your phone for free."
+answers = [ [ "pplication", "application", "pp", "app" ] ]
+
+[[questions]]
+id = "q141"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q141.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: xử lý."
+guide = "**process** /ˈprəʊses/: xử lý\n**data processing** /ˈdeɪtə ˈprəʊsesɪŋ/: xử lý dữ liệu\nprocess data = xử lý dữ liệu."
+example_image = "q141-card.svg"
+example_alt = "process: xử lý; data processing: xử lý dữ liệu"
+text = "Computers can p___ huge amounts of data in a second."
+answers = [ [ "rocess", "process" ] ]
+
+[[questions]]
+id = "q142"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q142.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: dữ liệu cá nhân."
+guide = "**personal data** /ˈpɜːsənəl ˈdeɪtə/: dữ liệu cá nhân\npersonal data = dữ liệu cá nhân."
+example_image = "q142-card.svg"
+example_alt = "personal data: dữ liệu cá nhân"
+text = "Never share your p___ data, such as your password, with strangers."
+answers = [ [ "ersonal", "personal", "rivate", "private" ] ]
+
+[[questions]]
+id = "q143"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q143.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: biến đổi khí hậu."
+guide = "**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nclimate change = biến đổi khí hậu."
+example_image = "q143-card.svg"
+example_alt = "climate change: biến đổi khí hậu"
+text = "C___ change is making summers hotter all over the world."
+answers = [ [ "limate", "climate" ] ]
+
+[[questions]]
+id = "q144"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q144.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: dự đoán hành vi mua sắm."
+guide = "**predict purchasing behavior** /prɪˈdɪkt ˈpɜːtʃəsɪŋ bɪˈheɪvjə/: dự đoán hành vi mua sắm\npre- (trước) + dict (nói) = dự đoán."
+example_image = "q144-card.svg"
+example_alt = "predict purchasing behavior: dự đoán hành vi mua sắm"
+text = "Online shops p___ what you will buy next."
+answers = [ [ "redict", "predict" ] ]
+
+[[questions]]
+id = "q145"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q145.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: phát hiện gian lận."
+guide = "**detect fraud** /dɪˈtekt frɔːd/: phát hiện gian lận\nfraud = gian lận, lừa đảo."
+example_image = "q145-card.svg"
+example_alt = "detect fraud: phát hiện gian lận"
+text = "Banks use AI to detect f___, such as payments made with stolen credit cards."
+answers = [ [ "raud", "fraud" ] ]
+
+[[questions]]
+id = "q146"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q146.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: cải thiện dịch vụ khách hàng."
+guide = "**improve customer service** /ɪmˈpruːv ˈkʌstəmə ˈsɜːvɪs/: cải thiện dịch vụ khách hàng\ncustomer service = dịch vụ khách hàng."
+example_image = "q146-card.svg"
+example_alt = "improve customer service: cải thiện dịch vụ khách hàng"
+text = "The shop hired more staff to improve customer s___."
+answers = [ [ "ervice", "service", "upport", "support", "atisfaction", "satisfaction" ] ]
+
+[[questions]]
+id = "q147"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q147.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: mối quan ngại."
+guide = "**concern** /kənˈsɜːn/: mối quan ngại\n**ethical concerns** /ˈeθɪkəl kənˈsɜːnz/: những quan ngại về đạo đức\nexpress concern about = bày tỏ lo ngại về."
+example_image = "q147-card.svg"
+example_alt = "concern: mối quan ngại; ethical concerns: những quan ngại về đạo đức"
+text = "Parents expressed c___ about the safety of the playground."
+answers = [ [ "oncern", "concern", "oncerns", "concerns" ] ]
+
+[[questions]]
+id = "q148"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q148.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: triển khai, thực hiện."
+guide = "**implement** /ˈɪmplɪment/: triển khai, thực hiện\nimplement rules = thực hiện, áp dụng quy định."
+example_image = "q148-card.svg"
+example_alt = "implement: triển khai, thực hiện"
+text = "The school will i___ the new rules from next Monday."
+answers = [ [ "mplement", "implement", "ntroduce", "introduce", "mpose", "impose" ] ]
+
+[[questions]]
+id = "q149"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q149.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: sự tiến bộ, bước tiến."
+guide = "**advancement** /ədˈvɑːnsmənt/: sự tiến bộ, bước tiến\n**technological advancements** /ˌteknəˈlɒdʒɪkəl ədˈvɑːnsmənts/: những tiến bộ công nghệ\nĐộng từ là have nên cần danh từ số nhiều: advancements."
+example_image = "q149-card.svg"
+example_alt = "advancement: sự tiến bộ, bước tiến; technological advancements: những tiến bộ công nghệ"
+text = "Technological a___ have made our lives easier."
+answers = [ [ "dvancements", "advancements", "dvances", "advances", "chievements", "achievements" ] ]
+
+[[questions]]
+id = "q150"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q150.svg"
+image_alt = "Hình minh họa"
+hint = "Cụm hoặc từ trong bài: xử lý ngôn ngữ tự nhiên."
+guide = "**natural language processing** /ˈnætʃrəl ˈlæŋɡwɪdʒ ˈprəʊsesɪŋ/: xử lý ngôn ngữ tự nhiên\nnatural language = ngôn ngữ tự nhiên của con người."
+example_image = "q150-card.svg"
+example_alt = "natural language processing: xử lý ngôn ngữ tự nhiên"
+text = "Natural l___ processing helps computers understand what we say."
+answers = [ [ "anguage", "language" ] ]
+
+[[questions]]
+id = "q151"
+type = "fill_blank"
+prompt = "Gõ từ còn thiếu. Chữ cái đầu đã cho sẵn."
+time = 35
+image = "q151.svg"
+image_alt = "Hình minh họa"
+hint = "Từ cần tìm là động từ, nghĩa là: bảo vệ."
+guide = "**safeguard** /ˈseɪfɡɑːd/: bảo vệ; biện pháp bảo vệ\n**safeguard individual privacy** /ˈseɪfɡɑːd ˌɪndɪˈvɪdʒuəl ˈprɪvəsi/: bảo vệ quyền riêng tư cá nhân\nsafeguard something from = bảo vệ khỏi."
+example_image = "q151-card.svg"
+example_alt = "safeguard: bảo vệ; biện pháp bảo vệ; safeguard individual privacy: bảo vệ quyền riêng tư cá nhân"
+text = "Strong passwords s___ your accounts from hackers."
+answers = [ [ "afeguard", "safeguard", "ecure", "secure", "hield", "shield", "ave", "save" ] ]
+
+[[questions]]
+id = "q152"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q152.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: cách mạng hóa ngành chăm sóc sức khỏe."
+guide = "**revolutionize healthcare** /ˌrevəˈluːʃənaɪz ˈhelθkeə/: cách mạng hóa ngành chăm sóc sức khỏe\n**early detection of diseases** /ˈɜːli dɪˈtekʃən əv dɪˈziːzɪz/: phát hiện bệnh sớm\nrevolutionize = cách mạng hóa, early detection = phát hiện sớm."
+example_image = "q152-card.svg"
+example_alt = "revolutionize healthcare: cách mạng hóa ngành chăm sóc sức khỏe; early detection of diseases: phát hiện bệnh sớm"
+text = "AI could ___ healthcare through the early ___ of diseases."
+
+[[questions.blanks]]
+options = [ "resent", "emit", "revolutionize" ]
+answer = 2
+
+[[questions.blanks]]
+options = [ "disruption", "detection", "discrimination" ]
+answer = 1
+
+[[questions]]
+id = "q153"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q153.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: trải nghiệm học tập được cá nhân hóa."
+guide = "**personalized learning experiences** /ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ɪkˈspɪəriənsɪz/: trải nghiệm học tập được cá nhân hóa\n**cater to individual student needs** /ˈkeɪtə tə ˌɪndɪˈvɪdʒuəl ˈstjuːdənt niːdz/: đáp ứng nhu cầu riêng của từng học sinh\ncater to = đáp ứng, phục vụ nhu cầu của."
+example_image = "q153-card.svg"
+example_alt = "personalized learning experiences: trải nghiệm học tập được cá nhân hóa; cater to individual student needs: đáp ứng nhu cầu riêng của từng học sinh"
+text = "Good apps cater ___ individual student needs and offer ___ learning experiences."
+
+[[questions.blanks]]
+options = [ "to", "with", "on" ]
+answer = 0
+
+[[questions.blanks]]
+options = [ "personalized", "biased", "obsolete" ]
+answer = 0
+
+[[questions]]
+id = "q154"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q154.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: các vấn đề về quyền riêng tư."
+guide = "**privacy issues** /ˈprɪvəsi ˈɪʃuːz/: các vấn đề về quyền riêng tư\n**data collection** /ˈdeɪtə kəˈlekʃən/: việc thu thập dữ liệu\ndata collection và privacy issues đều là danh từ + danh từ."
+example_image = "q154-card.svg"
+example_alt = "privacy issues: các vấn đề về quyền riêng tư; data collection: việc thu thập dữ liệu"
+text = "Data ___ by social networks raises serious ___ issues."
+
+[[questions.blanks]]
+options = [ "collective", "collect", "collection" ]
+answer = 2
+
+[[questions.blanks]]
+options = [ "privately", "privacy", "privatize" ]
+answer = 1
+
+[[questions]]
+id = "q155"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q155.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: sự quản lý chặt chẽ, hiệu quả."
+guide = "**robust regulation** /rəʊˈbʌst ˌreɡjuˈleɪʃən/: sự quản lý chặt chẽ, hiệu quả\n**responsible AI development** /rɪˈspɒnsəbl ˌeɪˈaɪ dɪˈveləpmənt/: phát triển AI có trách nhiệm\nrobust regulation = quản lý chặt chẽ. Sau \"is\" cần tính từ: responsible."
+example_image = "q155-card.svg"
+example_alt = "robust regulation: sự quản lý chặt chẽ, hiệu quả; responsible AI development: phát triển AI có trách nhiệm"
+text = "We need ___ regulation to make sure AI development is ___."
+
+[[questions.blanks]]
+options = [ "miserly", "robust", "fragile" ]
+answer = 1
+
+[[questions.blanks]]
+options = [ "responsibly", "responsible", "responsibility" ]
+answer = 1
+
+[[questions]]
+id = "q156"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q156.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: tối ưu hóa chiến lược định giá."
+guide = "**optimize pricing strategies** /ˈɒptɪmaɪz ˈpraɪsɪŋ ˈstrætədʒiz/: tối ưu hóa chiến lược định giá\n**increase productivity** /ɪnˈkriːs ˌprɒdʌkˈtɪvəti/: tăng năng suất\noptimize pricing strategies = tối ưu chiến lược giá."
+example_image = "q156-card.svg"
+example_alt = "optimize pricing strategies: tối ưu hóa chiến lược định giá; increase productivity: tăng năng suất"
+text = "The company uses data to ___ pricing strategies and ___ productivity."
+
+[[questions.blanks]]
+options = [ "wipe out", "diagnose", "optimize" ]
+answer = 2
+
+[[questions.blanks]]
+options = [ "astound", "emit", "increase" ]
+answer = 2
+
+[[questions]]
+id = "q157"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q157.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: giải quyết các thách thức toàn cầu."
+guide = "**tackle global challenges** /ˈtækl ˈɡləʊbəl ˈtʃælɪndʒɪz/: giải quyết các thách thức toàn cầu\n**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\ntackle = giải quyết. Luôn nói climate change, không nói weather change."
+example_image = "q157-card.svg"
+example_alt = "tackle global challenges: giải quyết các thách thức toàn cầu; climate change: biến đổi khí hậu"
+text = "Countries must work together to ___ global challenges such as ___ change."
+
+[[questions.blanks]]
+options = [ "regurgitate", "tackle", "mimic" ]
+answer = 1
+
+[[questions.blanks]]
+options = [ "weather", "season", "climate" ]
+answer = 2
+
+[[questions]]
+id = "q158"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q158.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: phân tích hình ảnh y khoa."
+guide = "**analyze medical images** /ˈænəlaɪz ˈmedɪkəl ˈɪmɪdʒɪz/: phân tích hình ảnh y khoa\n**detect abnormalities** /dɪˈtekt ˌæbnɔːˈmælətiz/: phát hiện những bất thường\nSau \"can\" cần động từ nguyên mẫu: analyze, detect."
+example_image = "q158-card.svg"
+example_alt = "analyze medical images: phân tích hình ảnh y khoa; detect abnormalities: phát hiện những bất thường"
+text = "The software can ___ medical images and ___ abnormalities that doctors may miss."
+
+[[questions.blanks]]
+options = [ "analyze", "analysis", "analytical" ]
+answer = 0
+
+[[questions.blanks]]
+options = [ "detect", "detective", "detection" ]
+answer = 0
+
+[[questions]]
+id = "q159"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q159.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: việc ra quyết định thiên vị."
+guide = "**biased decision-making** /ˈbaɪəst dɪˈsɪʒən ˌmeɪkɪŋ/: việc ra quyết định thiên vị\n**discriminatory outcomes** /dɪˈskrɪmɪnətəri ˈaʊtkʌmz/: những kết quả mang tính phân biệt đối xử\nDữ liệu không công bằng → quyết định thiên vị, kết quả phân biệt đối xử."
+example_image = "q159-card.svg"
+example_alt = "biased decision-making: việc ra quyết định thiên vị; discriminatory outcomes: những kết quả mang tính phân biệt đối xử"
+text = "If the data is unfair, AI may make ___ decisions and lead to ___ outcomes."
+
+[[questions.blanks]]
+options = [ "prudent", "biased", "unbiased" ]
+answer = 1
+
+[[questions.blanks]]
+options = [ "discriminatory", "equal", "sustainable" ]
+answer = 0
+
+[[questions]]
+id = "q160"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q160.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: sự xáo trộn kinh tế."
+guide = "**economic disruption** /ˌiːkəˈnɒmɪk dɪsˈrʌpʃən/: sự xáo trộn kinh tế\n**create new job opportunities** /kriˈeɪt njuː dʒɒb ˌɒpəˈtjuːnətiz/: tạo ra cơ hội việc làm mới\n\"but\" báo hiệu hai ý trái ngược: xáo trộn và cơ hội mới."
+example_image = "q160-card.svg"
+example_alt = "economic disruption: sự xáo trộn kinh tế; create new job opportunities: tạo ra cơ hội việc làm mới"
+text = "New technology can cause economic ___, but it can also ___ new job opportunities."
+
+[[questions.blanks]]
+options = [ "autonomy", "disruption", "surgery" ]
+answer = 1
+
+[[questions.blanks]]
+options = [ "store", "emit", "create" ]
+answer = 2
+
+[[questions]]
+id = "q161"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q161.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: nâng cao chất lượng cuộc sống hằng ngày."
+guide = "**enhance daily lives** /ɪnˈhɑːns ˈdeɪli laɪvz/: nâng cao chất lượng cuộc sống hằng ngày\n**improve human life** /ɪmˈpruːv ˈhjuːmən laɪf/: cải thiện cuộc sống con người\nenhance = nâng cao. Sau \"make them more\" cần tính từ."
+example_image = "q161-card.svg"
+example_alt = "enhance daily lives: nâng cao chất lượng cuộc sống hằng ngày; improve human life: cải thiện cuộc sống con người"
+text = "Smart devices ___ our daily lives by making them more ___."
+
+[[questions.blanks]]
+options = [ "wipe out", "outshine", "enhance" ]
+answer = 2
+
+[[questions.blanks]]
+options = [ "comfortably", "comfortable", "comfort" ]
+answer = 1
+
+[[questions]]
+id = "q162"
+type = "dropdown"
+prompt = "Chọn từ đúng cho từng chỗ trống."
+time = 35
+image = "q162.svg"
+image_alt = "Hình minh họa"
+hint = "Câu này nói về: quản lý rủi ro."
+guide = "**manage risks** /ˈmænɪdʒ rɪsks/: quản lý rủi ro\n**precaution** /prɪˈkɔːʃən/: biện pháp phòng ngừa\nmanage risks = quản lý rủi ro, take precautions = phòng ngừa."
+example_image = "q162-card.svg"
+example_alt = "manage risks: quản lý rủi ro; precaution: biện pháp phòng ngừa"
+text = "To ___ risks at work, everyone must take safety ___."
+
+[[questions.blanks]]
+options = [ "generate", "manage", "admire" ]
+answer = 1
+
+[[questions.blanks]]
+options = [ "surgeries", "resentments", "precautions" ]
+answer = 2
+
+[[questions]]
+id = "q163"
+type = "match"
+prompt = "Nối hai nửa thành cụm từ đúng."
+time = 45
+image = "q163.svg"
+image_alt = "Hình minh họa"
+hint = "Nghĩ tới: phương tiện tự hành, mạng nơ-ron, an ninh lương thực, biến đổi khí hậu."
+guide = "**autonomous vehicles** /ɔːˈtɒnəməs ˈvɪəklz/: phương tiện tự hành\n**neural network** /ˈnjʊərəl ˈnetwɜːk/: mạng nơ-ron\n**food security** /ˈfuːd sɪˌkjʊərəti/: an ninh lương thực\n**climate change** /ˈklaɪmət tʃeɪndʒ/: biến đổi khí hậu\nHọc theo cụm nhớ lâu hơn học từng từ."
+example_image = "q163-card.svg"
+example_alt = "autonomous vehicles: phương tiện tự hành; neural network: mạng nơ-ron; food security: an ninh lương thực; climate change: biến đổi khí hậu"
+
+[[questions.pairs]]
+left = "autonomous"
+right = "vehicles"
+
+[[questions.pairs]]
+left = "neural"
+right = "network"
+
+[[questions.pairs]]
+left = "food"
+right = "security"
+
+[[questions.pairs]]
+left = "climate"
+right = "change"
+
+[[questions]]
+id = "q164"
+type = "match"
+prompt = "Nối động từ với danh từ đi cùng."
+time = 45
+image = "q164.svg"
+image_alt = "Hình minh họa"
+hint = "Nghĩ tới: phát hiện gian lận, quản lý hàng tồn kho, thải khói, chẩn đoán bệnh."
+guide = "**detect fraud** /dɪˈtekt frɔːd/: phát hiện gian lận\n**manage inventory** /ˈmænɪdʒ ˈɪnvəntri/: quản lý hàng tồn kho\n**emit** /iˈmɪt/: phát ra, thải ra\n**diagnose diseases** /ˈdaɪəɡnəʊz dɪˈziːzɪz/: chẩn đoán bệnh\nMỗi động từ đi với một danh từ quen thuộc."
+example_image = "q164-card.svg"
+example_alt = "detect fraud: phát hiện gian lận; manage inventory: quản lý hàng tồn kho; emit: phát ra, thải ra; diagnose diseases: chẩn đoán bệnh"
+
+[[questions.pairs]]
+left = "detect"
+right = "fraud"
+
+[[questions.pairs]]
+left = "manage"
+right = "inventory"
+
+[[questions.pairs]]
+left = "emit"
+right = "smoke"
+
+[[questions.pairs]]
+left = "diagnose"
+right = "diseases"
+
+[[questions]]
+id = "q165"
 type = "match"
 prompt = "Nối từ với từ **gần nghĩa**."
 time = 45
-image = "q115.svg"
+image = "q165.svg"
 image_alt = "Hình minh họa"
 hint = "**tremendous** = to lớn, khổng lồ."
 guide = "**tremendous** /trɪˈmendəs/: to lớn, khổng lồ\n**prominent** /ˈprɒmɪnənt/: nổi bật, có tiếng\n**astound** /əˈstaʊnd/: làm kinh ngạc\n**bias** /ˈbaɪəs/: sự thiên vị, định kiến\nBốn cặp gần nghĩa."
-example_image = "q115-card.svg"
+example_image = "q165-card.svg"
 example_alt = "tremendous: to lớn, khổng lồ; prominent: nổi bật, có tiếng; astound: làm kinh ngạc; bias: sự thiên vị, định kiến"
 
 [[questions.pairs]]
@@ -1894,15 +2630,15 @@ left = "bias"
 right = "prejudice"
 
 [[questions]]
-id = "q116"
+id = "q166"
 type = "match"
 prompt = "Nối từ với từ **trái nghĩa**."
 time = 45
-image = "q116.svg"
+image = "q166.svg"
 image_alt = "Hình minh họa"
 hint = "**frugal** = tiết kiệm, tằn tiện."
 guide = "**frugal** /ˈfruːɡəl/: tiết kiệm, tằn tiện\n**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\n**transparency** /trænsˈpærənsi/: tính minh bạch\n**inequality** /ˌɪnɪˈkwɒləti/: sự bất bình đẳng\nBốn cặp trái nghĩa."
-example_image = "q116-card.svg"
+example_image = "q166-card.svg"
 example_alt = "frugal: tiết kiệm, tằn tiện; obsolete: lỗi thời, không còn được sử dụng; transparency: tính minh bạch; inequality: sự bất bình đẳng"
 
 [[questions.pairs]]
@@ -1922,150 +2658,150 @@ left = "inequality"
 right = "equality"
 
 [[questions]]
-id = "q117"
+id = "q167"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q117.svg"
+image = "q167.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: dự đoán kết quả điều trị của bệnh nhân."
 guide = "**predict patient outcomes** /prɪˈdɪkt ˈpeɪʃənt ˈaʊtkʌmz/: dự đoán kết quả điều trị của bệnh nhân\n**personalize treatments** /ˈpɜːsənəlaɪz ˈtriːtmənts/: cá nhân hóa phương pháp điều trị\npredict patient outcomes = dự đoán kết quả điều trị, personalize treatments = cá nhân hóa điều trị."
-example_image = "q117-card.svg"
+example_image = "q167-card.svg"
 example_alt = "predict patient outcomes: dự đoán kết quả điều trị của bệnh nhân; personalize treatments: cá nhân hóa phương pháp điều trị"
 text = "AI helps doctors ___ patient outcomes and ___ treatments."
 answers = [ "predict", "personalize" ]
 distractors = [ "emit", "outshine" ]
 
 [[questions]]
-id = "q118"
+id = "q168"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q118.svg"
+image = "q168.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: cải thiện kết quả học tập."
 guide = "**improve learning outcomes** /ɪmˈpruːv ˈlɜːnɪŋ ˈaʊtkʌmz/: cải thiện kết quả học tập\n**improve educational outcomes** /ɪmˈpruːv ˌedʒuˈkeɪʃənəl ˈaʊtkʌmz/: nâng cao kết quả giáo dục\nimprove learning outcomes = cải thiện kết quả học tập."
-example_image = "q118-card.svg"
+example_image = "q168-card.svg"
 example_alt = "improve learning outcomes: cải thiện kết quả học tập; improve educational outcomes: nâng cao kết quả giáo dục"
 text = "Smaller classes can ___ learning ___."
 answers = [ "improve", "outcomes" ]
 distractors = [ "displace", "virus" ]
 
 [[questions]]
-id = "q119"
+id = "q169"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q119.svg"
+image = "q169.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: mạng nơ-ron nhân tạo."
 guide = "**artificial neural networks** /ˌɑːtɪˈfɪʃəl ˈnjʊərəl ˈnetwɜːks/: mạng nơ-ron nhân tạo\n**human intelligence** /ˈhjuːmən ɪnˈtelɪdʒəns/: trí thông minh của con người\nMạng nơ-ron nhân tạo mô phỏng não người."
-example_image = "q119-card.svg"
+example_image = "q169-card.svg"
 example_alt = "artificial neural networks: mạng nơ-ron nhân tạo; human intelligence: trí thông minh của con người"
 text = "___ neural networks try to copy the human ___."
 answers = [ "Artificial", "brain" ]
 distractors = [ "Medical", "inventory" ]
 
 [[questions]]
-id = "q120"
+id = "q170"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q120.svg"
+image = "q170.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: lượng dữ liệu khổng lồ."
 guide = "**vast amounts of data** /vɑːst əˈmaʊnts əv ˈdeɪtə/: lượng dữ liệu khổng lồ\n**machine learning algorithms** /məˈʃiːn ˈlɜːnɪŋ ˈælɡərɪðəmz/: các thuật toán học máy\nvast amounts of data = lượng dữ liệu khổng lồ."
-example_image = "q120-card.svg"
+example_image = "q170-card.svg"
 example_alt = "vast amounts of data: lượng dữ liệu khổng lồ; machine learning algorithms: các thuật toán học máy"
 text = "Machine learning ___ need vast ___ of data."
 answers = [ "algorithms", "amounts" ]
 distractors = [ "surgery", "privacy" ]
 
 [[questions]]
-id = "q121"
+id = "q171"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q121.svg"
+image = "q171.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: giải quyết các quan ngại về đạo đức."
 guide = "**address ethical concerns** /əˈdres ˈeθɪkəl kənˈsɜːnz/: giải quyết các quan ngại về đạo đức\n**human responsibility** /ˈhjuːmən rɪˌspɒnsəˈbɪləti/: trách nhiệm của con người\naddress concerns = giải quyết các lo ngại. Address ở đây là động từ."
-example_image = "q121-card.svg"
+example_image = "q171-card.svg"
 example_alt = "address ethical concerns: giải quyết các quan ngại về đạo đức; human responsibility: trách nhiệm của con người"
 text = "Governments must ___ ethical ___ before AI is used in schools."
 answers = [ "address", "concerns" ]
 distractors = [ "mimic", "viruses" ]
 
 [[questions]]
-id = "q122"
+id = "q172"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q122.svg"
+image = "q172.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: bảo vệ quyền riêng tư cá nhân."
 guide = "**safeguard individual privacy** /ˈseɪfɡɑːd ˌɪndɪˈvɪdʒuəl ˈprɪvəsi/: bảo vệ quyền riêng tư cá nhân\n**personal data** /ˈpɜːsənəl ˈdeɪtə/: dữ liệu cá nhân\nsafeguard individual privacy = bảo vệ quyền riêng tư cá nhân."
-example_image = "q122-card.svg"
+example_image = "q172-card.svg"
 example_alt = "safeguard individual privacy: bảo vệ quyền riêng tư cá nhân; personal data: dữ liệu cá nhân"
 text = "The new law ___ individual ___ by protecting personal data."
 answers = [ "safeguards", "privacy" ]
 distractors = [ "emits", "fraud" ]
 
 [[questions]]
-id = "q123"
+id = "q173"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q123.svg"
+image = "q173.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: hệ thống ra quyết định."
 guide = "**decision-making systems** /dɪˈsɪʒən ˌmeɪkɪŋ ˈsɪstəmz/: hệ thống ra quyết định\n**sophisticated algorithms** /səˈfɪstɪkeɪtɪd ˈælɡərɪðəmz/: các thuật toán tinh vi\n**sophisticated** /səˈfɪstɪkeɪtɪd/: tinh vi, phức tạp\ndecision-making = ra quyết định. Sophisticated = tinh vi."
-example_image = "q123-card.svg"
+example_image = "q173-card.svg"
 example_alt = "decision-making systems: hệ thống ra quyết định; sophisticated algorithms: các thuật toán tinh vi; sophisticated: tinh vi, phức tạp"
 text = "Decision-___ systems are based on ___ algorithms."
 answers = [ "making", "sophisticated" ]
 distractors = [ "doing", "miserly" ]
 
 [[questions]]
-id = "q124"
+id = "q174"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q124.svg"
+image = "q174.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: giải quyết những thách thức phức tạp."
 guide = "**address complex challenges** /əˈdres ˈkɒmpleks ˈtʃælɪndʒɪz/: giải quyết những thách thức phức tạp\n**improve human life** /ɪmˈpruːv ˈhjuːmən laɪf/: cải thiện cuộc sống con người\naddress complex challenges = giải quyết những thách thức phức tạp."
-example_image = "q124-card.svg"
+example_image = "q174-card.svg"
 example_alt = "address complex challenges: giải quyết những thách thức phức tạp; improve human life: cải thiện cuộc sống con người"
 text = "AI can address ___ challenges and improve human ___."
 answers = [ "complex", "life" ]
 distractors = [ "staple", "fraud" ]
 
 [[questions]]
-id = "q125"
+id = "q175"
 type = "drag_drop"
 prompt = "Kéo từ vào chỗ trống."
 time = 40
-image = "q125.svg"
+image = "q175.svg"
 image_alt = "Hình minh họa"
 hint = "Câu này nói về: những bước đột phá công nghệ."
 guide = "**technological breakthroughs** /ˌteknəˈlɒdʒɪkəl ˈbreɪkθruːz/: những bước đột phá công nghệ\n**breakthrough** /ˈbreɪkθruː/: bước đột phá\nbreakthrough = bước đột phá."
-example_image = "q125-card.svg"
+example_image = "q175-card.svg"
 example_alt = "technological breakthroughs: những bước đột phá công nghệ; breakthrough: bước đột phá"
 text = "Technological ___ have changed the way we ___ with each other."
 answers = [ "breakthroughs", "communicate" ]
 distractors = [ "patients", "diagnose" ]
 
 [[questions]]
-id = "q126"
+id = "q176"
 type = "categorize"
 prompt = "Xếp từ vào đúng nhóm."
 time = 45
-image = "q126.svg"
+image = "q176.svg"
 image_alt = "Hình minh họa"
 hint = "**algorithm** = thuật toán."
 guide = "**algorithm** /ˈælɡərɪðəm/: thuật toán\n**chatbot** /ˈtʃætbɒt/: chương trình trò chuyện tự động\n**robotics** /rəʊˈbɒtɪks/: ngành robot học\n**surgery** /ˈsɜːdʒəri/: phẫu thuật\n**cancer** /ˈkænsə/: ung thư\n**treatment** /ˈtriːtmənt/: sự điều trị\nBa từ công nghệ và ba từ y tế."
-example_image = "q126-card.svg"
+example_image = "q176-card.svg"
 example_alt = "algorithm: thuật toán; chatbot: chương trình trò chuyện tự động; robotics: ngành robot học; surgery: phẫu thuật; cancer: ung thư; treatment: sự điều trị"
 categories = [ "Công nghệ", "Y tế" ]
 
@@ -2094,15 +2830,15 @@ text = "treatment"
 category = 1
 
 [[questions]]
-id = "q127"
+id = "q177"
 type = "categorize"
 prompt = "Từ nào thường mang nghĩa **khen**, từ nào **chê**?"
 time = 45
-image = "q127.svg"
+image = "q177.svg"
 image_alt = "Hình minh họa"
 hint = "**outstanding** = xuất sắc, nổi trội."
 guide = "**outstanding** /aʊtˈstændɪŋ/: xuất sắc, nổi trội\n**remarkable** /rɪˈmɑːkəbl/: đáng chú ý, phi thường\n**prudent** /ˈpruːdənt/: thận trọng, khôn ngoan\n**miserly** /ˈmaɪzəli/: keo kiệt, bủn xỉn\n**obsolete** /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng\n**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nmiserly = keo kiệt, obsolete = lỗi thời, extravagant = hoang phí."
-example_image = "q127-card.svg"
+example_image = "q177-card.svg"
 example_alt = "outstanding: xuất sắc, nổi trội; remarkable: đáng chú ý, phi thường; prudent: thận trọng, khôn ngoan; miserly: keo kiệt, bủn xỉn; obsolete: lỗi thời, không còn được sử dụng; extravagant: hoang phí, xa hoa"
 categories = [ "Khen", "Chê" ]
 
@@ -2131,15 +2867,15 @@ text = "extravagant"
 category = 1
 
 [[questions]]
-id = "q128"
+id = "q178"
 type = "categorize"
 prompt = "Danh từ hay động từ?"
 time = 45
-image = "q128.svg"
+image = "q178.svg"
 image_alt = "Hình minh họa"
 hint = "**innovation** = sự đổi mới, sáng tạo."
 guide = "**innovation** /ˌɪnəˈveɪʃən/: sự đổi mới, sáng tạo\n**diagnosis** /ˌdaɪəɡˈnəʊsɪs/: sự chẩn đoán\n**transparency** /trænsˈpærənsi/: tính minh bạch\n**generate** /ˈdʒenəreɪt/: tạo ra, sản sinh\n**analyze** /ˈænəlaɪz/: phân tích\n**emit** /iˈmɪt/: phát ra, thải ra\nĐuôi -tion, -sis, -ency thường là danh từ."
-example_image = "q128-card.svg"
+example_image = "q178-card.svg"
 example_alt = "innovation: sự đổi mới, sáng tạo; diagnosis: sự chẩn đoán; transparency: tính minh bạch; generate: tạo ra, sản sinh; analyze: phân tích; emit: phát ra, thải ra"
 categories = [ "Danh từ", "Động từ" ]
 
@@ -2168,15 +2904,15 @@ text = "emit"
 category = 1
 
 [[questions]]
-id = "q129"
+id = "q179"
 type = "categorize"
 prompt = "Tính từ hay danh từ?"
 time = 45
-image = "q129.svg"
+image = "q179.svg"
 image_alt = "Hình minh họa"
 hint = "**ethical** = thuộc về đạo đức."
 guide = "**ethical** /ˈeθɪkəl/: thuộc về đạo đức\n**adaptive** /əˈdæptɪv/: có khả năng thích ứng\n**symbolic** /sɪmˈbɒlɪk/: mang tính biểu tượng\n**autonomy** /ɔːˈtɒnəmi/: quyền tự chủ, tính tự chủ\n**privacy** /ˈprɪvəsi/: quyền riêng tư\n**prestige** /preˈstiːʒ/: uy tín, thanh thế\nĐuôi -al, -ive, -ic thường là tính từ."
-example_image = "q129-card.svg"
+example_image = "q179-card.svg"
 example_alt = "ethical: thuộc về đạo đức; adaptive: có khả năng thích ứng; symbolic: mang tính biểu tượng; autonomy: quyền tự chủ, tính tự chủ; privacy: quyền riêng tư; prestige: uy tín, thanh thế"
 categories = [ "Tính từ", "Danh từ" ]
 
@@ -2205,15 +2941,15 @@ text = "prestige"
 category = 1
 
 [[questions]]
-id = "q130"
+id = "q180"
 type = "categorize"
 prompt = "Khi nói về AI, đâu là **lợi ích**, đâu là **tác hại**?"
 time = 45
-image = "q130.svg"
+image = "q180.svg"
 image_alt = "Hình minh họa"
 hint = "**job opportunities** = cơ hội việc làm."
 guide = "**job opportunities** /dʒɒb ˌɒpəˈtjuːnətiz/: cơ hội việc làm\n**improve human life** /ɪmˈpruːv ˈhjuːmən laɪf/: cải thiện cuộc sống con người\n**early detection of diseases** /ˈɜːli dɪˈtekʃən əv dɪˈziːzɪz/: phát hiện bệnh sớm\n**job displacement** /dʒɒb dɪsˈpleɪsmənt/: sự thay thế lao động\n**loss of privacy** /lɒs əv ˈprɪvəsi/: sự mất quyền riêng tư\n**discriminatory outcomes** /dɪˈskrɪmɪnətəri ˈaʊtkʌmz/: những kết quả mang tính phân biệt đối xử\nBài viết về AI thường có cả hai mặt."
-example_image = "q130-card.svg"
+example_image = "q180-card.svg"
 example_alt = "job opportunities: cơ hội việc làm; improve human life: cải thiện cuộc sống con người; early detection of diseases: phát hiện bệnh sớm; job displacement: sự thay thế lao động; loss of privacy: sự mất quyền riêng tư; discriminatory outcomes: những kết quả mang tính phân biệt đối xử"
 categories = [ "Lợi ích", "Tác hại" ]
 
@@ -2226,7 +2962,7 @@ text = "early detection of diseases"
 category = 0
 
 [[questions.items]]
-text = "better human life"
+text = "better quality of life"
 category = 0
 
 [[questions.items]]
@@ -2242,15 +2978,15 @@ text = "discriminatory outcomes"
 category = 1
 
 [[questions]]
-id = "q131"
+id = "q181"
 type = "categorize"
 prompt = "**Lớn** hay **nhỏ**?"
 time = 45
-image = "q131.svg"
+image = "q181.svg"
 image_alt = "Hình minh họa"
 hint = "**tremendous** = to lớn, khổng lồ."
 guide = "**tremendous** /trɪˈmendəs/: to lớn, khổng lồ\n**substantial** /səbˈstænʃəl/: đáng kể, lớn lao\n**significant** /sɪɡˈnɪfɪkənt/: đáng kể, quan trọng\nBa từ học thuật để nói \"lớn\": tremendous, substantial, significant."
-example_image = "q131-card.svg"
+example_image = "q181-card.svg"
 example_alt = "tremendous: to lớn, khổng lồ; substantial: đáng kể, lớn lao; significant: đáng kể, quan trọng"
 categories = [ "Lớn, đáng kể", "Nhỏ, không đáng kể" ]
 
@@ -2279,261 +3015,261 @@ text = "minor"
 category = 1
 
 [[questions]]
-id = "q132"
+id = "q182"
 type = "hot_text"
 prompt = "Chạm vào từ có nghĩa là **hoang phí**."
 time = 30
-image = "q132.svg"
+image = "q182.svg"
 image_alt = "Hình minh họa"
 hint = "Người này sống trái ngược với cha mẹ tiết kiệm của mình."
 guide = "**extravagant** /ɪkˈstrævəɡənt/: hoang phí, xa hoa\nextravagant = hoang phí. frugal = tiết kiệm, prudent = thận trọng."
-example_image = "q132-card.svg"
+example_image = "q182-card.svg"
 example_alt = "extravagant: hoang phí, xa hoa"
 text = "His [[extravagant]] lifestyle [[astounded]] his [[frugal]] and [[prudent]] parents."
 answer = [ 0 ]
 
 [[questions]]
-id = "q133"
+id = "q183"
 type = "hot_text"
 prompt = "Chạm vào từ có nghĩa là **những bất thường**."
 time = 30
-image = "q133.svg"
+image = "q183.svg"
 image_alt = "Hình minh họa"
 hint = "Từ này có gốc normal = bình thường."
 guide = "**detect abnormalities** /dɪˈtekt ˌæbnɔːˈmælətiz/: phát hiện những bất thường\n**medical image** /ˈmedɪkəl ˈɪmɪdʒ/: hình ảnh y khoa\nabnormality → số nhiều abnormalities."
-example_image = "q133-card.svg"
+example_image = "q183-card.svg"
 example_alt = "detect abnormalities: phát hiện những bất thường; medical image: hình ảnh y khoa"
 text = "The new [[software]] can find [[abnormalities]] in medical [[images]] within [[seconds]]."
 answer = [ 1 ]
 
 [[questions]]
-id = "q134"
+id = "q184"
 type = "hot_text"
 prompt = "Chạm vào từ **dùng sai**."
 time = 30
-image = "q134.svg"
+image = "q184.svg"
 image_alt = "Hình minh họa"
 hint = "Từ liên quan: **ethical** = thuộc về đạo đức."
 guide = "**ethical** /ˈeθɪkəl/: thuộc về đạo đức\nTrước danh từ problems cần tính từ: ethical problems. ethically là trạng từ."
-example_image = "q134-card.svg"
+example_image = "q184-card.svg"
 example_alt = "ethical: thuộc về đạo đức"
 text = "Scientists [[discussed]] the [[ethically]] problems of [[using]] robots in [[war]]."
 answer = [ 1 ]
 
 [[questions]]
-id = "q135"
+id = "q185"
 type = "hot_text"
 prompt = "Chạm vào từ **dùng sai**."
 time = 30
-image = "q135.svg"
+image = "q185.svg"
 image_alt = "Hình minh họa"
 hint = "Từ liên quan: **diagnose** = chẩn đoán bệnh."
 guide = "**diagnose** /ˈdaɪəɡnəʊz/: chẩn đoán bệnh\nSau \"will\" cần động từ: diagnose."
-example_image = "q135-card.svg"
+example_image = "q185-card.svg"
 example_alt = "diagnose: chẩn đoán bệnh"
 text = "The [[doctor]] will [[diagnosis]] the [[illness]] after the [[test]]."
 answer = [ 1 ]
 
 [[questions]]
-id = "q136"
+id = "q186"
 type = "hot_text"
 prompt = "Chạm vào từ **dùng sai**."
 time = 30
-image = "q136.svg"
+image = "q186.svg"
 image_alt = "Hình minh họa"
 hint = "Động từ cater đi với giới từ nào?"
 guide = "**cater to individual student needs** /ˈkeɪtə tə ˌɪndɪˈvɪdʒuəl ˈstjuːdənt niːdz/: đáp ứng nhu cầu riêng của từng học sinh\nĐúng là cater to (hoặc cater for)."
-example_image = "q136-card.svg"
+example_image = "q186-card.svg"
 example_alt = "cater to individual student needs: đáp ứng nhu cầu riêng của từng học sinh"
 text = "This [[course]] caters [[with]] the needs of [[each]] [[student]]."
 answer = [ 1 ]
 
 [[questions]]
-id = "q137"
+id = "q187"
 type = "hot_text"
-prompt = "Chạm vào **2 danh từ** có nghĩa là **minh bạch** và **trách nhiệm**."
+prompt = "Chạm vào **2 danh từ** có nghĩa là **tính minh bạch** và **trách nhiệm**."
 time = 30
-image = "q137.svg"
+image = "q187.svg"
 image_alt = "Hình minh họa"
 hint = "Một từ có gốc transparent = trong suốt, từ kia có gốc responsible."
 guide = "**transparency** /trænsˈpærənsi/: tính minh bạch\n**responsibility** /rɪˌspɒnsəˈbɪləti/: trách nhiệm\ntransparency = tính minh bạch, responsibility = trách nhiệm."
-example_image = "q137-card.svg"
+example_image = "q187-card.svg"
 example_alt = "transparency: tính minh bạch; responsibility: trách nhiệm"
 text = "Good leaders show [[transparency]], [[courage]], [[responsibility]] and [[kindness]]."
 answer = [ 0, 2 ]
 
 [[questions]]
-id = "q138"
+id = "q188"
 type = "hot_text"
 prompt = "Chạm vào **2 động từ** có nghĩa là **thải ra** và **xóa sổ**."
 time = 30
-image = "q138.svg"
+image = "q188.svg"
 image_alt = "Hình minh họa"
 hint = "Một từ đi với khí, khói, ánh sáng. Từ kia là cụm động từ gồm 2 chữ."
 guide = "**emit** /iˈmɪt/: phát ra, thải ra\n**wipe out** /waɪp aʊt/: xóa sổ, tiêu diệt hoàn toàn\nemit = thải ra, wipe out = xóa sổ hoàn toàn."
-example_image = "q138-card.svg"
+example_image = "q188-card.svg"
 example_alt = "emit: phát ra, thải ra; wipe out: xóa sổ, tiêu diệt hoàn toàn"
-text = "Factories that [[emit]] toxic gas may [[wipe out]] rare animals and [[pollute]] rivers that people [[protect]]."
+text = "Factories that [[emit]] toxic gas may [[wipe out]] rare animals, [[pollute]] rivers and [[harm]] people."
 answer = [ 0, 1 ]
 
 [[questions]]
-id = "q139"
+id = "q189"
 type = "multi_select"
 prompt = "Chọn **2 từ** có thể dùng để khen một thành tích."
 time = 30
-image = "q139.svg"
+image = "q189.svg"
 image_alt = "Hình minh họa"
 hint = "Hai từ còn lại nghĩa là \"lỗi thời\" và \"thiên vị\"."
 guide = "**outstanding** /aʊtˈstændɪŋ/: xuất sắc, nổi trội\n**remarkable** /rɪˈmɑːkəbl/: đáng chú ý, phi thường\noutstanding = xuất sắc, remarkable = phi thường."
-example_image = "q139-card.svg"
+example_image = "q189-card.svg"
 example_alt = "outstanding: xuất sắc, nổi trội; remarkable: đáng chú ý, phi thường"
 options = [ "outstanding", "remarkable", "obsolete", "biased" ]
 answer = [ 0, 1 ]
 
 [[questions]]
-id = "q140"
+id = "q190"
 type = "multi_select"
 prompt = "Chọn **3 từ** về y tế."
 time = 30
-image = "q140.svg"
+image = "q190.svg"
 image_alt = "Hình minh họa"
 hint = "**healthcare** = dịch vụ chăm sóc sức khỏe."
 guide = "**healthcare** /ˈhelθkeə/: dịch vụ chăm sóc sức khỏe\n**patient outcome** /ˈpeɪʃənt ˈaʊtkʌm/: kết quả điều trị của bệnh nhân\npatient outcome = kết quả điều trị của bệnh nhân."
-example_image = "q140-card.svg"
+example_image = "q190-card.svg"
 example_alt = "healthcare: dịch vụ chăm sóc sức khỏe; patient outcome: kết quả điều trị của bệnh nhân"
 options = [ "diagnosis", "patient outcome", "surgery", "inventory", "algorithm" ]
 answer = [ 0, 1, 2 ]
 
 [[questions]]
-id = "q141"
+id = "q191"
 type = "multi_select"
 prompt = "Chọn **3 cụm từ** về trí tuệ nhân tạo."
 time = 30
-image = "q141.svg"
+image = "q191.svg"
 image_alt = "Hình minh họa"
 hint = "Hai cụm còn lại nói về lương thực."
 guide = "**deep learning** /ˌdiːp ˈlɜːnɪŋ/: học sâu\n**neural network** /ˈnjʊərəl ˈnetwɜːk/: mạng nơ-ron\n**natural language processing** /ˈnætʃrəl ˈlæŋɡwɪdʒ ˈprəʊsesɪŋ/: xử lý ngôn ngữ tự nhiên\nHai cụm còn lại nói về lương thực."
-example_image = "q141-card.svg"
+example_image = "q191-card.svg"
 example_alt = "deep learning: học sâu; neural network: mạng nơ-ron; natural language processing: xử lý ngôn ngữ tự nhiên"
 options = [ "deep learning", "neural network", "natural language processing", "staple food", "food security" ]
 answer = [ 0, 1, 2 ]
 
 [[questions]]
-id = "q142"
+id = "q192"
 type = "multi_select"
 prompt = "Chọn **3 từ** chỉ sự **không công bằng**."
 time = 30
-image = "q142.svg"
+image = "q192.svg"
 image_alt = "Hình minh họa"
 hint = "Hai từ còn lại nghĩa là \"minh bạch\" và \"bền vững\"."
 guide = "**discrimination** /dɪˌskrɪmɪˈneɪʃən/: sự phân biệt đối xử\n**bias** /ˈbaɪəs/: sự thiên vị, định kiến\n**inequality** /ˌɪnɪˈkwɒləti/: sự bất bình đẳng\ntransparency = minh bạch, sustainability = bền vững."
-example_image = "q142-card.svg"
+example_image = "q192-card.svg"
 example_alt = "discrimination: sự phân biệt đối xử; bias: sự thiên vị, định kiến; inequality: sự bất bình đẳng"
 options = [ "discrimination", "bias", "inequality", "transparency", "sustainability" ]
 answer = [ 0, 1, 2 ]
 
 [[questions]]
-id = "q143"
+id = "q193"
 type = "multi_select"
 prompt = "Động từ **address** (giải quyết) đi được với những danh từ nào? Chọn **2**."
 time = 30
-image = "q143.svg"
+image = "q193.svg"
 image_alt = "Hình minh họa"
 hint = "Những thứ cần giải quyết thường là vấn đề hoặc khó khăn."
 guide = "**address ethical concerns** /əˈdres ˈeθɪkəl kənˈsɜːnz/: giải quyết các quan ngại về đạo đức\n**address complex challenges** /əˈdres ˈkɒmpleks ˈtʃælɪndʒɪz/: giải quyết những thách thức phức tạp\naddress concerns / challenges / issues / problems."
-example_image = "q143-card.svg"
+example_image = "q193-card.svg"
 example_alt = "address ethical concerns: giải quyết các quan ngại về đạo đức; address complex challenges: giải quyết những thách thức phức tạp"
 options = [ "concerns", "challenges", "rice", "surgery" ]
 answer = [ 0, 1 ]
 
 [[questions]]
-id = "q144"
+id = "q194"
 type = "multi_select"
 prompt = "**medical** ghép được với những từ nào? Chọn **2**."
 time = 30
-image = "q144.svg"
+image = "q194.svg"
 image_alt = "Hình minh họa"
 hint = "Nghĩ tới hồ sơ bệnh án và phim chụp X-quang."
 guide = "**medical data** /ˈmedɪkəl ˈdeɪtə/: dữ liệu y tế\n**medical image** /ˈmedɪkəl ˈɪmɪdʒ/: hình ảnh y khoa\nmedical data = dữ liệu y tế, medical images = hình ảnh y khoa."
-example_image = "q144-card.svg"
+example_image = "q194-card.svg"
 example_alt = "medical data: dữ liệu y tế; medical image: hình ảnh y khoa"
 options = [ "data", "images", "climate", "pricing strategies" ]
 answer = [ 0, 1 ]
 
 [[questions]]
-id = "q145"
+id = "q195"
 type = "reorder"
 prompt = "Sắp xếp thành câu đúng."
 time = 45
-image = "q145.svg"
+image = "q195.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **AI**"
 guide = "**revolutionize healthcare** /ˌrevəˈluːʃənaɪz ˈhelθkeə/: cách mạng hóa ngành chăm sóc sức khỏe\nhave the potential to do something = có tiềm năng làm gì."
-example_image = "q145-card.svg"
+example_image = "q195-card.svg"
 example_alt = "revolutionize healthcare: cách mạng hóa ngành chăm sóc sức khỏe"
 items = [ "AI", "has the potential", "to revolutionize", "healthcare." ]
 
 [[questions]]
-id = "q146"
+id = "q196"
 type = "reorder"
 prompt = "Sắp xếp thành câu đúng."
 time = 45
-image = "q146.svg"
+image = "q196.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **Ethical considerations**"
 guide = "**ethical considerations** /ˈeθɪkəl kənˌsɪdəˈreɪʃənz/: những cân nhắc về đạo đức\nmust be + V3: phải được giải quyết."
-example_image = "q146-card.svg"
+example_image = "q196-card.svg"
 example_alt = "ethical considerations: những cân nhắc về đạo đức"
-items = [ "Ethical considerations", "must be addressed", "before", "AI", "is used widely." ]
+items = [ "Ethical considerations", "must be addressed", "before", "AI", "is widely used." ]
 
 [[questions]]
-id = "q147"
+id = "q197"
 type = "reorder"
 prompt = "Sắp xếp thành câu đúng."
 time = 45
-image = "q147.svg"
+image = "q197.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **Personalized**"
 guide = "**personalized learning experiences** /ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ɪkˈspɪəriənsɪz/: trải nghiệm học tập được cá nhân hóa\nhelp somebody do something = giúp ai làm gì."
-example_image = "q147-card.svg"
+example_image = "q197-card.svg"
 example_alt = "personalized learning experiences: trải nghiệm học tập được cá nhân hóa"
 items = [ "Personalized", "learning experiences", "can help", "students", "learn faster." ]
 
 [[questions]]
-id = "q148"
+id = "q198"
 type = "reorder"
 prompt = "Sắp xếp thành câu đúng."
 time = 45
-image = "q148.svg"
+image = "q198.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **New technology**"
 guide = "**create new job opportunities** /kriˈeɪt njuː dʒɒb ˌɒpəˈtjuːnətiz/: tạo ra cơ hội việc làm mới\ncreate job opportunities = tạo ra cơ hội việc làm."
-example_image = "q148-card.svg"
+example_image = "q198-card.svg"
 example_alt = "create new job opportunities: tạo ra cơ hội việc làm mới"
 items = [ "New technology", "will create", "many", "new job", "opportunities." ]
 
 [[questions]]
-id = "q149"
+id = "q199"
 type = "reorder"
 prompt = "Xếp từ **nhỏ nhất** đến **lớn nhất**."
 time = 45
-image = "q149.svg"
+image = "q199.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **tiny**"
 guide = "**tremendous** /trɪˈmendəs/: to lớn, khổng lồ\ntremendous mạnh hơn big rất nhiều."
-example_image = "q149-card.svg"
+example_image = "q199-card.svg"
 example_alt = "tremendous: to lớn, khổng lồ"
 items = [ "tiny", "small", "big", "tremendous" ]
 
 [[questions]]
-id = "q150"
+id = "q200"
 type = "reorder"
 prompt = "Khi bị ốm, các bước diễn ra theo thứ tự nào?"
 time = 45
-image = "q150.svg"
+image = "q200.svg"
 image_alt = "Hình minh họa"
 hint = "Bắt đầu bằng: **feel sick**"
 guide = "**diagnosis** /ˌdaɪəɡˈnəʊsɪs/: sự chẩn đoán\n**treatment** /ˈtriːtmənt/: sự điều trị\ndiagnosis = chẩn đoán đi trước treatment = điều trị."
-example_image = "q150-card.svg"
+example_image = "q200-card.svg"
 example_alt = "diagnosis: sự chẩn đoán; treatment: sự điều trị"
 items = [ "feel sick", "see a doctor", "get a diagnosis", "receive treatment", "recover" ]

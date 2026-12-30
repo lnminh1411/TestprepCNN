@@ -6,14 +6,15 @@ import { leave, resize, roll } from '../lib/motion.js';
 import { play as sound } from '../lib/sound.js';
 import { burst } from '../fun/confetti.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
-import { answerQuestion, boxDue, BOXES, DROPS, held, orderOf, ROUND } from '../game/live.js';
+import { answerQuestion, boxDue, BOXES, DROPS, held, mayAnswer, orderOf, ROUND, shielded } from '../game/live.js';
 import { quake, stealWheel, toast, twist } from './fx.js';
 import { ranking } from './ranking.js';
+import { roundCard } from './round.js';
 
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 const times = (id) => `×${BOXES[id].times.toLocaleString('vi')}`;
 const boxFace = (id, gained) => (id === 'power'
-  ? [gained ? icon(ALL_POWERUPS[gained].icon, 'filled') : icon('wand', 'filled'), h('span text-lg', null, gained ? `+1 ${ALL_POWERUPS[gained].name}` : '+1 powerup')]
+  ? [icon(ALL_POWERUPS[gained].icon, 'filled'), h('span text-lg', null, `+1 ${ALL_POWERUPS[gained].name}`)]
   : id === 'x1' ? h('span text-lg', null, 'Không đổi gì') : h('span text-3xl font-bold', null, times(id)));
 
 /** What happens to a player who is stolen from or shaken. Returns when the shaking is over. */
@@ -24,6 +25,11 @@ export async function suffer({ kind, data }) {
   } else if (kind === 'shake') {
     toast('phone_vibrate', 'bad', `${data.from} rung màn hình của bạn!`);
     await quake();
+  } else if (kind === 'blocked') {
+    toast('shield_checkmark', 'ok', `Khiên đã chặn: ${DROPS[data.kind].name}`);
+    sound('powerup');
+  } else if (kind === 'skip') {
+    toast('fast_forward', 'ok', 'Vòng kết thúc, các câu còn lại được bỏ qua.');
   } else if (DROPS[kind]) {
     const name = ALL_POWERUPS[data.power]?.name;
     toast(DROPS[kind].icon, DROPS[kind].good ? 'ok' : 'bad', {
@@ -48,7 +54,16 @@ export function liveGame(link, test, room, lobby) {
     power: same ? kept.power ?? null : null, supersonicLeft: kept.supersonicLeft ?? 0,
   };
   const rank = h('span inline-flex items-center gap-1 tabular-nums text-text-2', { title: 'Hạng của bạn' });
+  const shield = h('span inline-flex items-center gap-1 font-semibold tabular-nums text-ok', { title: 'Khiên đang bật' });
+  const drawShield = () => {
+    const state = link.me()?.state, on = Boolean(state) && shielded(state, link.now());
+    shield.hidden = !on;
+    if (on) shield.replaceChildren(icon('shield_checkmark', 'filled'), `${Math.ceil((state.shield - link.now()) / 1000)}s`);
+  };
+  const ticking = setInterval(drawShield, 500);
   const top = ranking({ total, limit: 8 });
+  let jump = () => {}, reached = mine.state.i, atGate = false, warned = 0; // reached: the question this page knows of
+  let onGate = null;
   let redraw = () => {}, pauses = 0, busy = false, table = null;
 
   function hand(state) {
@@ -59,7 +74,10 @@ export function liveGame(link, test, room, lobby) {
   function sync() {
     const { score, state } = link.me();
     Object.assign(s, { i: state.i, score, streak: state.streak, held: hand(state) });
+    reached = state.i;
+    drawShield();
   }
+  const opened = () => mayAnswer(link.me().state, link.last().round.n);
   sync();
 
   const paused = async (run) => {
@@ -76,6 +94,18 @@ export function liveGame(link, test, room, lobby) {
     pause(!last.open);
     const me = link.me();
     if (!me) return;
+    onGate?.();
+    drawShield();
+    if (!atGate && me.state.i > reached) { // the class skipped the rest of the round, or this player went on in another tab
+      s.power = null;
+      reached = me.state.i;
+      return jump();
+    }
+    const { n, voting, finished, players } = last.round;
+    if (voting && warned !== n && me.state.i < n * ROUND) {
+      warned = n;
+      toast('fast_forward', 'bad', `${finished}/${players} bạn đã xong và đang vote skip. Nhanh lên!`);
+    }
     const mine = hand(me.state);
     if (me.score !== s.score || mine.join() !== s.held.join()) { Object.assign(s, { score: me.score, held: mine }); redraw(); }
   };
@@ -97,11 +127,37 @@ export function liveGame(link, test, room, lobby) {
     if (!yes && offline) { offline.remove(); offline = null; }
   };
 
+  /** Shows the class's progress on top of the column until the next round opens, then counts down. */
+  async function gate(column) {
+    const card = roundCard(link, total);
+    const slot = h('div');
+    column.prepend(slot);
+    card.update();
+    resize(slot, () => slot.replaceChildren(h('div rise', null, card.el)));
+    scrollTo({ top: 0, behavior: 'smooth' });
+    await new Promise((go) => {
+      onGate = () => { if (opened()) go(); else card.update(); };
+      onGate();
+    });
+    onGate = null;
+    const number = h('p text-6xl font-black tabular-nums');
+    slot.replaceChildren(h('section card vote p-5 text-center', { role: 'status' }, h('h2', null, `Vòng ${link.me().state.i / ROUND + 1} bắt đầu`), number));
+    for (const n of [3, 2, 1]) {
+      number.replaceChildren(h('span pop inline-block', null, n));
+      sound('click');
+      await wait(800);
+    }
+  }
+  const atStop = async (run) => {
+    atGate = true;
+    try { await run(); } finally { atGate = false; table = null; onGate = null; }
+  };
+
   return {
-    session: s, lobby, rank, sync,
+    session: s, lobby, rank: h('span inline-flex items-center gap-3', null, rank, shield), sync,
     panel: h('div mt-4 hidden w-72 lg:block', null, h('h3 mb-2', null, 'Bảng xếp hạng'), top.el),
     get paused() { return pauses > 0; },
-    watch(draw) { redraw = draw; link.on.change(); },
+    watch(draw, skip) { redraw = draw; jump = skip; link.on.change(); },
     keep() {
       Object.assign(kept, { at: s.i, power: s.power, supersonicLeft: s.supersonicLeft });
       link.store();
@@ -110,6 +166,7 @@ export function liveGame(link, test, room, lobby) {
       const { score, state } = link.me();
       const body = { i: state.i, share, ms: Math.round(ms), power: s.power, supersonic };
       const r = answerQuestion(state, score, q, body);
+      reached = r.state.i;
       link.answer(body);
       return { points: r.points, score: r.score, streak: r.state.streak };
     },
@@ -129,7 +186,8 @@ export function liveGame(link, test, room, lobby) {
           redraw();
           if (!reply) return 'Mất mạng nên chưa dùng được. Thử lại sau nhé.';
           if (!reply.act) return null;
-          if (reply.act.none) return id === 'steal' ? 'Chưa ai có điểm để cướp. Bạn vẫn giữ powerup này.' : 'Chưa có ai khác đang chơi. Bạn vẫn giữ powerup này.';
+          if (reply.act.none) return id === 'steal' ? 'Chưa cướp được ai: chưa ai có điểm hoặc ai cũng có khiên. Bạn vẫn giữ powerup này.' : 'Chưa có ai để rung. Bạn vẫn giữ powerup này.';
+          if (id === 'shield') return 'Khiên đã bật.';
           if (id === 'steal') { await stealWheel(reply.act); return `Đã cướp ${reply.act.percent}% điểm của ${reply.act.to}.`; }
           return `Màn hình của ${reply.act.to} đang rung.`;
         });
@@ -138,8 +196,20 @@ export function liveGame(link, test, room, lobby) {
       }
     },
 
-    /** The three boxes after every 10 questions. Resolves when the player goes on. */
-    async checkpoint(stage, dock) {
+    waiting: () => link.me().state.i < total && !opened(),
+    /** Done with the round, but the class is not. After a reload, otherwise checkpoint() shows the same card. */
+    waitRound: (stage, dock) => atStop(async () => {
+      table = ranking({ total, limit: 10 });
+      table.update(link.last().rows);
+      const column = h('div rise mx-auto my-auto flex w-full max-w-2xl flex-col gap-5', null, table.el);
+      stage.replaceChildren(column);
+      resize(dock, () => dock.replaceChildren());
+      await gate(column);
+      await leave(column, { translate: '-24px 0' });
+    }),
+
+    /** The three boxes after every 10 questions. Resolves when the next round starts. */
+    checkpoint: (stage, dock) => atStop(async () => {
       const { state, score } = link.me();
       const round = state.box + 1, rounds = total / ROUND;
       const title = h('h1 text-center outline-none', { tabindex: '-1' }, 'Chọn 1 trong 3 hộp');
@@ -167,32 +237,33 @@ export function liveGame(link, test, room, lobby) {
       wobble.cancel();
       if (!reply?.me) return;
       sync();
-      const { opened } = link.last().me.state;
-      const result = opened.boxes[opened.choice];
+      const { opened: box } = link.last().me.state;
+      if (box?.round !== round) return; // this round's box is gone, the class was a round ahead
+      const result = box.boxes[box.choice];
       const good = BOXES[result].times > 1 || result === 'power';
-      const show = (n) => {
-        boxes[n].replaceChildren(h('span pop flex flex-col items-center gap-2 text-center', null, boxFace(opened.boxes[n], n === opened.choice ? opened.gained : null)));
-        boxes[n].classList.add(n !== opened.choice ? 'is-dim' : good ? 'is-right' : BOXES[result].times < 1 ? 'is-wrong' : 'is-selected');
-      };
-      show(opened.choice);
+      // The other two stay a secret.
+      boxes.forEach((b, n) => { if (n !== box.choice) b.classList.add('is-dim'); });
+      const mine = boxes[box.choice];
+      mine.replaceChildren(h('span pop flex flex-col items-center gap-2 text-center', null, boxFace(result, box.gained)));
+      mine.classList.add(good ? 'is-right' : BOXES[result].times < 1 ? 'is-wrong' : 'is-selected');
       sound(good ? 'streak' : BOXES[result].times < 1 ? 'wrong' : 'click');
       if (good) burst('streak');
-      line.textContent = result === 'power' ? `Thêm powerup ${ALL_POWERUPS[opened.gained].name}, giữ được qua các vòng sau.` : result === 'x1' ? 'Hộp này không có gì.' : `Tổng điểm ${times(result)}.`;
-      roll(opened.before, opened.after, (n) => { number.textContent = `${points(n)} điểm`; }, 900);
+      line.textContent = result === 'power' ? `Thêm powerup ${ALL_POWERUPS[box.gained].name}, giữ được qua các vòng sau.` : result === 'x1' ? 'Hộp này không có gì.' : `Tổng điểm ${times(result)}.`;
+      roll(box.before, box.after, (n) => { number.textContent = `${points(n)} điểm`; }, 900);
       redraw();
       await wait(900);
-      [0, 1, 2].filter((n) => n !== opened.choice).forEach(show);
       if (s.held.length) resize(news, () => news.replaceChildren(h('div rise card p-4', null, h('p mb-3 font-semibold', null, `${s.held.length} powerup cho vòng sau`),
         h('ul grid gap-2 sm:grid-cols-2', null, s.held.map((id) => h('li flex items-center gap-3', null, icon(ALL_POWERUPS[id].icon), h('span', null, h('strong', null, ALL_POWERUPS[id].name), h('br'), h('span caption', null, ALL_POWERUPS[id].text))))))));
-      await new Promise((go) => {
+      if (round < rounds && !opened()) await gate(stage.firstChild);
+      else await new Promise((go) => {
         const next = h('button btn btn-accent min-h-12 min-w-32 text-base', { type: 'button', onclick: go }, round < rounds ? `Vòng ${round + 1}` : 'Xem kết quả', icon('chevron_right'));
         resize(dock, () => dock.replaceChildren(h('div fade mx-auto flex max-w-6xl justify-end p-3', null, next)));
         next.focus({ preventScroll: true });
       });
-      table = null;
       await leave(stage.firstChild, { translate: '-24px 0' });
-    },
+    }),
     close() {
+      clearInterval(ticking);
       this.keep();
       offline?.remove();
       cover?.remove();

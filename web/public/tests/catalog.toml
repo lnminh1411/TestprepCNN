@@ -8,7 +8,7 @@ title = "Live Quiz"
 
 [sections.live]
 title = "Từ vựng: Practice Test 6"
-questions = 150
+questions = 200
 test = "live-tu-vung-6"
 # SHA-256 of the key of the test room, #/live/<key>.
 preview = "af73dd16c5483166fe5f743f353c06c8bb94157f4124f9b50fd4c38ae0fdaa40"

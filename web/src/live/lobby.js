@@ -12,12 +12,15 @@ import { hostDesk } from './host.js';
 import { connect } from './link.js';
 import { suffer } from './game.js';
 import { ranking } from './ranking.js';
+import { roundCard } from './round.js';
 
 /** Waiting room, start button, live ranking and final result in one page. Works on a projector too: open it and leave it. */
 export function lobby(root, live, room, base) {
   const link = connect(room, () => null);
   const top = ranking({ total: live.questions });
   const actions = h('div mt-5');
+  const card = roundCard(link, live.questions); // who has finished the game still votes in the last round
+  const vote = h('div mt-5', { hidden: true }, card.el);
   const count = h('span caption');
   let shown = null, result = null, waited = false;
 
@@ -68,6 +71,8 @@ export function lobby(root, live, room, base) {
     top.update(last.rows);
     count.textContent = last.total ? `${last.total} người` : '';
     host.update();
+    vote.hidden = !last.me?.done || Boolean(link.password);
+    card.update();
     if (last.open && waited && !link.password && last.me && !last.me.done) { location.hash = `${base}/play`; return; }
     waited = !last.open && Boolean(last.me);
     if (shown === 'name' && load('name') && !last.me) return; // the player is changing the name
@@ -82,12 +87,14 @@ export function lobby(root, live, room, base) {
 
   const rule = (name, title, text) => h('li flex gap-3', null, icon(name), h('span', null, h('strong', null, title), h('br'), h('span text-text-2', null, text)));
   const rules = h('section card mt-6 min-w-0 self-start p-4', null, h('h2 mb-3', null, 'Luật chơi'), h('ul flex flex-col gap-3', null,
-          rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Mỗi người có thứ tự câu riêng. Trả lời càng nhanh điểm càng cao.'),
+          rule('book_open', `${live.questions} câu, chia ${live.questions / 10} vòng`, 'Cả lớp làm cùng một vòng, thứ tự câu mỗi người một khác. 50 câu đầu là nghĩa của từ. Trả lời càng nhanh điểm càng cao.'),
+          rule('fast_forward', 'Vote Skip', 'Xong vòng thì đợi cả lớp. Khi 2/3 lớp đã xong, các bạn đó được vote. Đủ 1/3 số phiếu thì ai chưa xong bị bỏ qua các câu còn lại, không có điểm.'),
           rule('wand', '3 powerup mới mỗi vòng', 'Sau 10 câu powerup được đổi mới, cái chưa dùng sẽ mất.'),
           rule('gift', 'Sau mỗi vòng chọn 1 trong 3 hộp', 'Tổng điểm có thể ×3, ×2, ×1,75, ×1,5, ×1,25, giữ nguyên, ×0,75 hoặc ×0,5. Hộp cũng có thể thêm 1 powerup, cái này giữ được qua các vòng sau.'),
           rule('money', ALL_POWERUPS.steal.name, `${ALL_POWERUPS.steal.text}. Vòng quay chọn nạn nhân, lúc quay không tính giờ.`),
-          rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text)));
-  const host = hostDesk(link, (on) => { rules.hidden = on; });
+          rule('phone_vibrate', ALL_POWERUPS.shake.name, ALL_POWERUPS.shake.text),
+          rule('shield_checkmark', ALL_POWERUPS.shield.name, ALL_POWERUPS.shield.text)));
+  const host = hostDesk(link, live.questions, (on) => { rules.hidden = on; });
   link.on.change = update;
   link.on.event = suffer;
   draw('wait');
@@ -99,7 +106,7 @@ export function lobby(root, live, room, base) {
       h('a btn btn-subtle -ml-4 mb-2', { href: '#/' }, icon('arrow_left'), 'Trang chủ'),
       h('p caption', null, 'Live Quiz'), h('h1', null, live.title),
       h('div grid gap-x-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr]', null,
-        h('div min-w-0', null, actions,
+        h('div min-w-0', null, vote, actions,
           h('div mt-4 flex items-center gap-1', null, h('span mr-2', null, 'Nhạc, âm thanh:'), soundToggles({ memes: false })), host.el),
         h('section mt-6 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-5', null, h('div mb-3 flex items-baseline gap-3', null, h('h2', null, 'Bảng xếp hạng'), count), top.el),
         rules)),

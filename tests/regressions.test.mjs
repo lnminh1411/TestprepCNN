@@ -113,3 +113,16 @@ test('live game: boxes come every 10 questions, extras stay, fresh powerups are 
   }
   assert.equal(seen.size, 9, `${why}: every result must be possible`);
 });
+
+test('live game: the class moves from round to round together', async () => {
+  const why = 'verified 2026-12-30 with 35 simulated players: 2/3 of the class must finish a round, then 1/3 of those can skip the rest';
+  const { lateState, mayAnswer, orderOf, raiseShield, shielded, tally } = await import('../web/src/game/live.js');
+  assert.deepEqual([tally(35, 23, 0).voting, tally(35, 24, 0).voting, tally(35, 24, 7).over, tally(35, 24, 8).over, tally(35, 35, 0).over, tally(35, 23, 35).over, tally(0, 0, 0).over], [false, true, false, true, true, false, false], why);
+  assert.deepEqual([mayAnswer({ i: 9 }, 1), mayAnswer({ i: 10 }, 1), mayAnswer({ i: 10 }, 2)], [true, false, true], why);
+  assert.deepEqual([lateState(4).i, lateState(4).box], [30, 3], `${why}: who comes late starts in the running round`);
+  const questions = Array.from({ length: 40 }, (_, i) => ({ id: `q${i}`, pinned: i < 20 || undefined }));
+  const a = orderOf(questions, 'room', 'a'), b = orderOf(questions, 'room', 'b');
+  assert.deepEqual(a.slice(0, 20).map((id) => +id.slice(1) < 20).includes(false), false, `${why}: the basics fill the first rounds`);
+  for (let r = 0; r < 4; r++) assert.deepEqual(a.slice(r * 10, r * 10 + 10).sort(), b.slice(r * 10, r * 10 + 10).sort(), `${why}: a round has the same questions for everyone`);
+  assert.deepEqual([shielded(raiseShield({}, 1000), 45_999), shielded(raiseShield({}, 1000), 46_000)], [true, false], 'the shield holds for 45 seconds');
+});

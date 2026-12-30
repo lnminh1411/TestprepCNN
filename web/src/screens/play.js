@@ -29,7 +29,7 @@ export function play(root, test, live = null) {
   const home = live ? live.lobby : `#/t/${test.slug}`;
   if (!s) { location.replace(`#/t/${test.slug}`); return null; }
   const byId = new Map(test.questions.map((q) => [q.id, q]));
-  let view = null, segment = null, timer = null, onEnter = null, dead = false, redrawTray = () => {};
+  let view = null, segment = null, timer = null, onEnter = null, dead = false, turn = 0, redrawTray = () => {};
 
   const progress = h('div h-full bg-accent transition-[width]');
   const counter = h('span tabular-nums text-text-2');
@@ -59,7 +59,7 @@ export function play(root, test, live = null) {
     noisy[on ? 'add' : 'delete'](source);
     if (noisy.size > 0 !== was) hush(!was);
   }
-  stage.addEventListener('play', (e) => quiet(e.target, true), true);
+  stage.addEventListener('play', (e) => e.target.muted || quiet(e.target, true), true);
   for (const type of ['pause', 'ended', 'error']) stage.addEventListener(type, (e) => quiet(e.target, false), true);
 
   let shownScore = s.score, shownStreak = s.streak;
@@ -83,12 +83,19 @@ export function play(root, test, live = null) {
   }
 
   function show() {
+    turn++;
     clear();
     redrawTray = () => {};
     if (live) {
       if (live.boxDue()) {
+        live.sync();
         drawHud();
         return live.checkpoint(stage, dock).then(() => dead || show());
+      }
+      if (live.waiting()) {
+        live.sync();
+        drawHud();
+        return live.waitRound(stage, dock).then(() => dead || show());
       }
       live.sync();
     }
@@ -127,7 +134,7 @@ export function play(root, test, live = null) {
     const media = [
       q.image && !DRAWS_OWN_IMAGE.has(q.type) && h('img mx-auto mt-4 max-h-72 rounded-lg object-contain', { src: ctx.asset(q.image), alt: q.image_alt ?? 'Hình của câu hỏi' }),
       q.audio && h('audio mx-auto mt-4 w-full max-w-md', { src: ctx.asset(q.audio), controls: true }),
-      q.video && h('video mx-auto mt-4 max-h-80 rounded-lg', { src: ctx.asset(q.video), controls: true, playsInline: true }),
+      q.video && h('video mx-auto mt-4 max-h-80 rounded-lg', { src: ctx.asset(q.video), controls: !live, autoplay: Boolean(live), muted: Boolean(live), loop: Boolean(live), playsInline: true }), // in a live game a video is a silent moving picture
     ];
     // Hint button, then the hint with a button that gives the answer away. Gone once the question is answered.
     const help = h('div mx-auto mt-6 w-full max-w-2xl scroll-mb-28 scroll-mt-20 empty:hidden');
@@ -333,11 +340,12 @@ export function play(root, test, live = null) {
       if (leaving) return;
       leaving = true;
       onEnter = null;
+      const from = turn;
       s.i++;
       keep();
       if (mood) await showMeme(mood, undefined, Boolean(live));
       else await leave(stage.firstChild, { translate: '-24px 0' });
-      if (!dead) show();
+      if (!dead && turn === from) show(); // the class may have skipped the round meanwhile
     }
   }
 
@@ -346,7 +354,7 @@ export function play(root, test, live = null) {
     if (onEnter) { e.preventDefault(); onEnter(); }
   };
   document.addEventListener('keydown', onKey);
-  live?.watch(() => { drawHud(); redrawTray(); });
+  live?.watch(() => { drawHud(); redrawTray(); }, () => dead || show());
   show();
   return () => {
     dead = true;

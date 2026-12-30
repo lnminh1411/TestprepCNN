@@ -1,12 +1,17 @@
 // Builds web/public/tests/live-tu-vung-6/ (test.toml and its pictures) from vocab-test-6.mjs and words-test-6.txt.
 // node Scripts/live/build.mjs <folder that holds @iconify-json/fluent-emoji-flat/icons.json>
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { stringify } from 'smol-toml';
 import { seeded, shuffled } from '../../web/src/game/random.js';
-import { hints, questions, title } from './vocab-test-6.mjs';
+import { draw, scenes } from './scenes.mjs';
+import { basics, games, hints, title } from './vocab-test-6.mjs';
 
 const here = new URL('.', import.meta.url);
+const questions = [...basics.map((q) => ({ ...q, pinned: true })), ...games];
+const media = (file) => new URL(`media/${file}`, here);
+const credits = JSON.parse(readFileSync(media('credits.json'), 'utf8')); // file: 'author, license'
+const speech = (text) => `say-${text.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '').slice(0, 40)}.mp3`; // same rule in speak.py
 const out = 'web/public/tests/live-tu-vung-6';
 const { icons } = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const words = new Map(readFileSync(new URL('words-test-6.txt', here), 'utf8').trim().split('\n').map((l) => l.trim().split(' | ')).map(([w, ipa, vi]) => [w, { w, ipa, vi }]));
@@ -44,10 +49,10 @@ const vietnamese = /[ăâđêôơưáàảãạấầẩẫậắằẳẵặé�
 const meaning = (w) => `**${w}** = ${word(w).vi}.`;
 
 function hint(q) {
-  const own = hints[q.w[0]]?.[q.type];
+  const own = q.hint ?? hints[q.w[0]]?.[q.hinted ?? q.type];
   if (own) return own;
   const first = typeof q.options?.[0] === 'string' ? q.options[0] : '';
-  if (q.type === 'multiple_choice') {
+  if (q.type === 'multiple_choice' || q.type === 'quiz_audio') {
     if (vietnamese.test(first)) throw new Error(`needs a hint: ${q.prompt}`);
     if (Array.isArray(q.options[0])) return meaning(q.w[0]);
     return words.has(first) || q.prompt.includes('___') ? `Từ cần tìm nghĩa là: ${word(q.w[0]).vi}.` : meaning(q.w[0]);
@@ -63,22 +68,27 @@ function hint(q) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 const put = (name, text) => writeFileSync(join(out, name), text);
-const done = questions.map(({ e, w, note, ...q }, i) => {
+const done = questions.map(({ e, w, note, photo, video, scene, say, hinted, pinned, ...q }, i) => {
   const id = `q${String(i + 1).padStart(3, '0')}`;
   const names = e.split(' ');
   const list = w.map(word);
   const pictured = Array.isArray(q.options?.[0]);
-  if (!pictured) put(`${id}.svg`, picture(names, i));
+  const file = photo ?? video;
+  if (file) copyFileSync(media(file), join(out, file));
+  if (say) copyFileSync(media(speech(say)), join(out, speech(say)));
+  const image = photo ?? (video || pictured ? null : `${id}.svg`);
+  if (image && !photo && !say) put(image, scene ? svg(560, 260, i, draw(scenes[scene], emoji)) : picture(names, i));
   put(`${id}-card.svg`, card(names, list, i));
   const common = {
     id, type: q.type, prompt: q.prompt, time: q.time,
-    ...(!pictured && { image: `${id}.svg`, image_alt: 'Hình minh họa' }),
-    hint: hint({ ...q, w }),
-    guide: [...list.map(({ w: en, ipa, vi }) => `**${en}** ${ipa}: ${vi}`), note].join('\n'),
+    ...(pinned && { pinned }), ...(image && !say && { image, image_alt: 'Hình minh họa' }), ...(video && { video }), ...(say && { audio: speech(say) }),
+    hint: hint({ ...q, w, hinted }),
+    guide: [...list.map(({ w: en, ipa, vi }) => `**${en}** ${ipa}: ${vi}`), note, ...(file ? [`${photo ? 'Ảnh' : 'Video'}: ${credits[file]}, Wikimedia Commons.`] : [])].join('\n'),
     example_image: `${id}-card.svg`, example_alt: list.map(({ w: en, vi }) => `${en}: ${vi}`).join('; '),
   };
   const random = seeded(id);
   switch (q.type) {
+    case 'quiz_audio': return { ...common, options: q.options, answer: 0 };
     case 'multiple_choice':
       if (!pictured) return { ...common, options: q.options, answer: 0 };
       for (const [, n] of q.options) put(`o-${n}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="160" height="160">${emoji(n, 0, 0, 32)}</svg>\n`);
@@ -95,6 +105,6 @@ const done = questions.map(({ e, w, note, ...q }, i) => {
     default: throw new Error(q.type);
   }
 });
-put('test.toml', `# Built by Scripts/live/build.mjs. Change Scripts/live/vocab-test-6.mjs, not this file.\n# Pictures: Fluent Emoji by Microsoft, MIT license.\n${stringify({ title, section: 'Live Quiz', questions: done })}`);
+put('test.toml', `# Built by Scripts/live/build.mjs. Change Scripts/live/vocab-test-6.mjs, not this file.\n# Pictures: Fluent Emoji by Microsoft, MIT license. Photos and videos: see each guide.\n${stringify({ title, section: 'Live Quiz', questions: done })}`);
 const used = new Set(questions.flatMap((q) => q.w));
 console.log(`${done.length} questions. Words without a question of their own: ${[...words.keys()].filter((w) => !used.has(w)).join(', ') || 'none'}`);

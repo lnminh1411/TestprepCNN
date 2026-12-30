@@ -16,7 +16,9 @@ export const POWERUPS = {
 export const LIVE_ONLY = {
   steal: { name: 'Cướp điểm', icon: 'money', text: 'Cướp 25% đến 75% điểm của một bạn ngẫu nhiên' },
   shake: { name: 'Động đất', icon: 'phone_vibrate', text: 'Rung màn hình của một bạn ngẫu nhiên' },
+  shield: { name: 'Khiên', icon: 'shield_checkmark', text: 'Chặn cướp điểm, động đất và đòn của host trong 45 giây' },
 };
+export const SHIELD_MS = 45_000;
 export const ALL_POWERUPS = { ...POWERUPS, ...LIVE_ONLY };
 
 /** A random powerup the player does not already hold. */

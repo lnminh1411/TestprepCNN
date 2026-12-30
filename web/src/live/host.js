@@ -3,7 +3,8 @@ import { icon } from '../lib/icons.js';
 import { points } from '../lib/format.js';
 import { resize } from '../lib/motion.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
-import { BOXES, DROPS } from '../game/live.js';
+import { BOXES, DROPS, ROUND } from '../game/live.js';
+import { roundCard } from './round.js';
 
 const SAVED = 'tpc:host'; // for this tab only, so a reload does not ask again
 const clock = new Intl.DateTimeFormat('vi', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
@@ -16,6 +17,8 @@ function describe({ name, kind, data }) {
   if (kind === 'power') return [ALL_POWERUPS[data.power]?.icon ?? 'wand', `${name} dùng ${power(data.power)}, trả lời ${data.right ? 'đúng' : 'sai'}`];
   if (kind === 'steal') return ['money', `${name} cướp ${data.percent}% của ${data.to}: ${points(data.amount)} điểm`];
   if (kind === 'shake') return ['phone_vibrate', `${name} rung màn hình của ${data.to}`];
+  if (kind === 'shield') return ['shield_checkmark', `${name} bật khiên 45 giây`];
+  if (kind === 'round') return ['fast_forward', `Hết vòng ${data.round}${data.skipped ? `, ${data.skipped} bạn bị bỏ qua phần còn lại` : ''}`];
   if (kind === 'box') return ['gift', `${name} mở hộp: ${data.result === 'power' ? `thêm ${power(data.gained)}` : data.result === 'x1' ? 'không đổi gì' : `×${BOXES[data.result].times.toLocaleString('vi')}`}`];
   if (kind === 'start') return ['live', 'Host bắt đầu game'];
   if (kind === 'pause') return ['clock', 'Host tạm dừng game'];
@@ -23,7 +26,7 @@ function describe({ name, kind, data }) {
 }
 
 /** Host button, then the controls and the event log. onOpen(true) once the password is right. */
-export function hostDesk(link, onOpen) {
+export function hostDesk(link, total, onOpen) {
   const el = h('div mt-6');
   const note = h('p mt-2 text-bad empty:hidden', { role: 'status' });
   const log = h('ol max-h-[50dvh] divide-y divide-divider overflow-y-auto');
@@ -31,6 +34,8 @@ export function hostDesk(link, onOpen) {
   const start = h('button btn min-h-12 w-full text-base', { type: 'button' });
   const drops = Object.entries(DROPS).map(([id, d]) => h('button btn h-auto min-h-12 justify-start py-2 text-left whitespace-normal', { type: 'button', title: d.text, onclick: (e) => send({ drop: id }, e.currentTarget) },
     icon(d.icon), h('span min-w-0', null, h('span block font-semibold', null, d.name), h('span caption block', null, d.text))));
+  const card = roundCard(link, total, { host: true });
+  const skip = h('button btn mt-3 min-h-12 w-full', { type: 'button', onclick: () => send({ skip: link.last().round.n }, skip) }, icon('fast_forward'), 'Kết thúc vòng này ngay');
   let shown = false, newest = 0;
 
   async function send(body, button) {
@@ -50,6 +55,8 @@ export function hostDesk(link, onOpen) {
     start.textContent = open ? 'Tạm dừng game' : 'Bắt đầu cho cả phòng';
     start.classList.toggle('btn-accent', !open);
     for (const b of drops) b.hidden = !open;
+    skip.hidden = !open || link.last().round.n * ROUND > total;
+    card.update();
     const fresh = lines.filter((l) => l.id > newest).reverse();
     for (const line of fresh) {
       const [name, text] = describe(line);
@@ -68,7 +75,7 @@ export function hostDesk(link, onOpen) {
     shown = true;
     onOpen(true);
     resize(el, () => el.replaceChildren(
-      h('div card p-4', null, title, start, h('div mt-3 grid gap-2 sm:grid-cols-2', null, drops), note),
+      card.el, h('div card mt-4 p-4', null, title, start, skip, h('div mt-3 grid gap-2 sm:grid-cols-2', null, drops), note),
       h('h2 mt-6 mb-3', null, 'Nhật ký'), h('div card overflow-hidden', null, log)));
     update();
     return null;
