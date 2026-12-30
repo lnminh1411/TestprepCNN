@@ -90,3 +90,26 @@ test('a half-finished test keeps its place when questions are replaced', async (
   assert.deepEqual([r?.order, r?.i, r?.score], [['a', 'c', 'd', 'e'], 1, 900],
     'Why: replacing 2 GDQP-AN questions (2026-12-28) would have sent every student who was partway through back to question 1. Removed questions drop out, new ones come last.');
 });
+
+test('live game: boxes come every 10 questions, extras stay, fresh powerups are replaced', async () => {
+  const why = 'verified 2026-12-30 with 35 simulated players: round rules of the live quiz the class plays on 31/12';
+  const { answerQuestion, boxDue, BOXES, held, newState, openBox } = await import('../web/src/game/live.js');
+  const seen = new Set();
+  for (let game = 0; game < 400; game++) {
+    let state = newState(), score = 1000;
+    assert.equal(held(state).length, 3, why);
+    for (let i = 0; i < 10; i++) {
+      assert.equal(boxDue(state), false, why);
+      ({ state, score } = answerQuestion(state, score, { time: 20 }, { share: 1, ms: 0 }));
+    }
+    assert.equal(boxDue(state), true, why);
+    const next = openBox(state, score, game % 3, 150);
+    const result = next.opened.boxes[next.opened.choice];
+    seen.add(result);
+    assert.equal(next.score, Math.round(score * BOXES[result].times), why);
+    assert.equal(held(next.state).length, result === 'power' ? 4 : 3, why);
+    assert.equal(boxDue(next.state), false, why);
+    assert.equal(held(openBox({ ...next.state, i: 20 }, 0, 0, 20).state).length, next.state.extra.length, `${why}: no new powerups after the last question`);
+  }
+  assert.equal(seen.size, 9, `${why}: every result must be possible`);
+});

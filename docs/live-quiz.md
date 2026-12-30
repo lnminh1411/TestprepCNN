@@ -1,0 +1,49 @@
+# Live Quiz
+
+One game that everyone plays at the same time, at `#/live`. There is no host. The page opens by itself at the set time, each player answers at their own speed, and the ranking updates every 3 seconds. Someone who joins late starts from question 1.
+
+## Set up a game
+
+In `web/public/tests/catalog.toml`, under a section:
+
+```toml
+[sections.live]
+title = "Từ vựng: Practice Test 6"
+questions = 150                       # must match the test
+test = "live-tu-vung-6"               # folder in web/public/tests
+opens = 2026-12-31T13:00:00+07:00
+preview = "<SHA-256 of the test room key>"
+```
+
+The number of questions should be a multiple of 10, because a round is 10 questions. The test folder is a normal test (`docs/test-format.md`) with the live section's title as its `section`. It cannot be opened as a solo test.
+
+The server refuses to let anyone join before `opens`. To open earlier or later, change `opens` and push.
+
+The test room is `#/live/<key>`. The key starts with `x-`, and `node -e "console.log(require('crypto').createHash('sha256').update('x-...').digest('hex'))"` gives the hash for `preview`. The test room is always open and has its own ranking.
+
+The site and this repository are public, so a curious student can read the questions before the game.
+
+## Rules
+
+- Points per question are the same as in solo tests.
+- Every round starts with 3 new powerups. Unused ones from the last round are gone. All 11 have the same chance: the 9 from solo tests, "Cướp điểm" and "Động đất".
+- "Cướp điểm" takes 25% to 75% of the points of a random player who was online in the last 40 seconds or has finished. The wheel is only a picture of what the server already drew.
+- "Động đất" shakes the screen of a random player for 4.5 seconds.
+- Both work in addition to the one powerup per question, and thinking time stops during the wheel and the shaking. With no possible target the player keeps the powerup.
+- After every 10 questions the player opens one of 3 boxes. The 9 results have the same chance: total points ×3, ×2, ×1.75, ×1.5, ×1.25, ×1, ×0.75, ×0.5, or one more powerup. That extra powerup stays until it is used, also in later rounds. The box after the last question never holds a powerup.
+- Memes are always on.
+
+## Lost connections
+
+Answers go into a queue in the browser and are sent again until the server confirms them. A reload continues at the same question. The server counts a repeated answer, box or steal once.
+
+## Change the vocabulary questions
+
+Edit `Scripts/live/vocab-test-6.mjs`, then build the test folder:
+
+```
+npm install --prefix <any folder> @iconify-json/fluent-emoji-flat
+node Scripts/live/build.mjs <any folder>/node_modules/@iconify-json/fluent-emoji-flat/icons.json
+```
+
+The pictures are Microsoft's Fluent Emoji (MIT license).

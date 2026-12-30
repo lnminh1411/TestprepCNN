@@ -29,13 +29,13 @@ function picture(names, i) {
 }
 function card(names, list, i) {
   const font = "font-family=\"'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif\"";
-  const row = 74, h = Math.max(200, 40 + list.length * row);
+  const row = 82, h = Math.max(200, 40 + list.length * row);
   const text = list.map(({ w, ipa, vi }, k) => {
     const y = h / 2 - (list.length * row) / 2 + k * row;
     const big = Math.min(26, 760 / (w.length + 4)), small = Math.min(18, 760 / Math.max(vi.length, 1));
     return `<text x="180" y="${y + 28}" ${font} font-size="${big.toFixed(1)}" font-weight="700" fill="#111827">${esc(w)}</text>`
-      + `<text x="180" y="${y + 46}" ${font} font-size="${Math.min(14, 700 / ipa.length).toFixed(1)}" fill="#4b5563">${esc(ipa)}</text>`
-      + `<text x="180" y="${y + 66}" ${font} font-size="${small.toFixed(1)}" fill="#1e3a8a">${esc(vi)}</text>`;
+      + `<text x="180" y="${y + 50}" ${font} font-size="${Math.min(18, 700 / ipa.length).toFixed(1)}" fill="#4b5563">${esc(ipa)}</text>`
+      + `<text x="180" y="${y + 73}" ${font} font-size="${small.toFixed(1)}" fill="#1e3a8a">${esc(vi)}</text>`;
   }).join('');
   return svg(560, h, i, emoji(names[0], 30, h / 2 - 60, 120) + text);
 }
