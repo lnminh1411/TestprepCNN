@@ -29,6 +29,12 @@ The host page also shows how far the class is with the round, the live ranking a
 
 The password is the environment variable `LIVE_HOST_PASSWORD` on Vercel. After changing it, redeploy.
 
+## End of the game
+"Kết thúc game, công bố top 5" (press it twice) stops the game for good and starts the podium on every page at the same time: places 5 and 4, then third, second and first. It can be watched again from the ranking. Until then only the host's page shows the ranking outside the game, players see it on their question page. "Mở lại game" undoes the end, with all points kept.
+
+## Music
+The note button plays YouTube songs, and it is off until someone presses it. The waiting room has Kahoot's lobby music, a running game mixes Kahoot, Kevin MacLeod and V-pop. The lists are in `web/src/fun/songs.js`. The podium has its own drum roll and tune, which belong to the sound effects button.
+
 ## Test room
 
 The test room is `#/live/<key>`. The key starts with `x-`, and `node -e "console.log(require('crypto').createHash('sha256').update('x-...').digest('hex'))"` gives the hash for `preview`. It has its own ranking and its own start button, with the same password.

@@ -79,4 +79,5 @@ CREATE INDEX IF NOT EXISTS live_log_room ON live_log (room, id);
 
 ALTER TABLE live_rooms ADD COLUMN IF NOT EXISTS round int NOT NULL DEFAULT 1;
 
-ALTER TABLE live_players ADD COLUMN IF NOT EXISTS vote int NOT NULL DEFAULT 0
+ALTER TABLE live_players ADD COLUMN IF NOT EXISTS vote int NOT NULL DEFAULT 0;
+ALTER TABLE live_rooms ADD COLUMN IF NOT EXISTS ended_at timestamptz;

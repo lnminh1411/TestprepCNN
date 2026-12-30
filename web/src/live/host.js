@@ -21,6 +21,7 @@ function describe({ name, kind, data }) {
   if (kind === 'round') return ['fast_forward', `Hết vòng ${data.round}${data.skipped ? `, ${data.skipped} bạn bị bỏ qua phần còn lại` : ''}`];
   if (kind === 'box') return ['gift', `${name} mở hộp: ${data.result === 'power' ? `thêm ${power(data.gained)}` : data.result === 'x1' ? 'không đổi gì' : `×${BOXES[data.result].times.toLocaleString('vi')}`}`];
   if (kind === 'start') return ['live', 'Host bắt đầu game'];
+  if (kind === 'end') return ['flag', 'Host kết thúc game'];
   if (kind === 'pause') return ['clock', 'Host tạm dừng game'];
   return [DROPS[kind]?.icon ?? 'live', `Host: ${DROPS[kind]?.name ?? kind}, ${data.people} người`];
 }
@@ -36,6 +37,14 @@ export function hostDesk(link, total, onOpen) {
     icon(d.icon), h('span min-w-0', null, h('span block font-semibold', null, d.name), h('span caption block', null, d.text))));
   const card = roundCard(link, total, { host: true });
   const skip = h('button btn mt-3 min-h-12 w-full', { type: 'button', onclick: () => send({ skip: link.last().round.n }, skip) }, icon('fast_forward'), 'Kết thúc vòng này ngay');
+  const end = h('button btn mt-3 min-h-12 w-full', { type: 'button' });
+  let sure = null; // timer while the end button waits for the second press
+  const askAgain = (on) => { clearTimeout(sure); sure = on ? setTimeout(() => { askAgain(false); update(); }, 5000) : null; };
+  end.onclick = () => {
+    if (!sure) { askAgain(true); return update(); }
+    askAgain(false);
+    send({ end: true }, end);
+  };
   let shown = false, newest = 0;
 
   async function send(body, button) {
@@ -50,12 +59,16 @@ export function hostDesk(link, total, onOpen) {
 
   function update() {
     if (!shown) return;
-    const { open, log: lines = [] } = link.last();
-    title.textContent = open ? 'Host: game đang chạy' : 'Host: game chưa chạy';
-    start.textContent = open ? 'Tạm dừng game' : 'Bắt đầu cho cả phòng';
-    start.classList.toggle('btn-accent', !open);
+    const { open, ended, round, log: lines = [] } = link.last();
+    const over = round.n * ROUND > total;
+    title.textContent = open ? 'Host: game đang chạy' : ended ? 'Host: game đã kết thúc' : round.n > 1 ? 'Host: game đang tạm dừng' : 'Host: game chưa chạy';
+    start.textContent = open ? 'Tạm dừng game' : ended ? 'Mở lại game' : round.n > 1 ? 'Chạy tiếp' : 'Bắt đầu cho cả phòng';
+    start.classList.toggle('btn-accent', !open && !ended);
+    end.hidden = Boolean(ended) || (!open && round.n === 1);
+    end.replaceChildren(icon('flag'), sure ? 'Bấm lần nữa để kết thúc' : 'Kết thúc game, công bố top 5');
+    end.classList.toggle('btn-accent', open && (over || Boolean(sure)));
     for (const b of drops) b.hidden = !open;
-    skip.hidden = !open || link.last().round.n * ROUND > total;
+    skip.hidden = !open || over;
     card.update();
     const fresh = lines.filter((l) => l.id > newest).reverse();
     for (const line of fresh) {
@@ -75,7 +88,7 @@ export function hostDesk(link, total, onOpen) {
     shown = true;
     onOpen(true);
     resize(el, () => el.replaceChildren(
-      card.el, h('div card mt-4 p-4', null, title, start, skip, h('div mt-3 grid gap-2 sm:grid-cols-2', null, drops), note),
+      card.el, h('div card mt-4 p-4', null, title, start, skip, end, h('div mt-3 grid gap-2 sm:grid-cols-2', null, drops), note),
       h('h2 mt-6 mb-3', null, 'Nhật ký'), h('div card overflow-hidden', null, log)));
     update();
     return null;

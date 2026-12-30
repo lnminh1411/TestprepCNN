@@ -16,9 +16,9 @@ function shuffled(list) {
   return out;
 }
 
-/** V-pop in a visible YouTube player: YouTube forbids hidden, covered or tiny (under 200x200) players. */
-export function mountMusic(root) {
-  let queue = shuffled(SONGS);
+/** Songs in a visible YouTube player: YouTube forbids hidden, covered or tiny (under 200x200) players. */
+export function mountMusic(root, songs = SONGS) {
+  let queue = shuffled(songs);
   let song = queue.pop();
   let player = null;
   let creating = false;
@@ -44,7 +44,7 @@ export function mountMusic(root) {
     artist.textContent = artist.title = song.artist;
   }
   function next() {
-    if (!queue.length) queue = shuffled(SONGS.filter((s) => s !== song));
+    if (!queue.length) queue = shuffled(songs.filter((s) => s !== song));
     song = queue.pop();
     showSong();
     player?.[playing ? 'loadVideoById' : 'cueVideoById'](song.id);
@@ -109,6 +109,13 @@ export function mountMusic(root) {
     stop() {
       started = false;
       sync();
+    },
+    /** Goes on with songs from another list. */
+    use(list) {
+      if (list === songs) return;
+      songs = list;
+      queue = [];
+      next();
     },
     duck(on) {
       ducked = on;

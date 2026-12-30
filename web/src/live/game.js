@@ -7,6 +7,7 @@ import { play as sound } from '../lib/sound.js';
 import { burst } from '../fun/confetti.js';
 import { ALL_POWERUPS } from '../game/powerups.js';
 import { answerQuestion, boxDue, BOXES, DROPS, held, mayAnswer, orderOf, ROUND, shielded } from '../game/live.js';
+import { GAME_SONGS } from '../fun/songs.js';
 import { quake, stealWheel, toast, twist } from './fx.js';
 import { ranking } from './ranking.js';
 import { roundCard } from './round.js';
@@ -87,6 +88,7 @@ export function liveGame(link, test, room, lobby) {
 
   link.on.change = () => {
     const last = link.last();
+    if (last.ended) { location.hash = lobby; return; } // the podium is there
     const row = last.rows.find((r) => r.me);
     rank.replaceChildren(icon('trophy'), row ? `${row.rank}/${last.total}` : '');
     top.update(last.rows);
@@ -154,7 +156,7 @@ export function liveGame(link, test, room, lobby) {
   };
 
   return {
-    session: s, lobby, rank: h('span inline-flex items-center gap-3', null, rank, shield), sync,
+    session: s, lobby, songs: GAME_SONGS, rank: h('span inline-flex items-center gap-3', null, rank, shield), sync,
     panel: h('div mt-4 hidden w-72 lg:block', null, h('h3 mb-2', null, 'Bảng xếp hạng'), top.el),
     get paused() { return pauses > 0; },
     watch(draw, skip) { redraw = draw; jump = skip; link.on.change(); },

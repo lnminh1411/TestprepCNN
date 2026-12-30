@@ -46,7 +46,7 @@ export function play(root, test, live = null) {
       h('div h-1 bg-divider', { 'aria-hidden': 'true' }, progress)),
     h('main mx-auto flex w-full max-w-6xl grow flex-col gap-4 p-4 lg:flex-row', null, stage, side),
     dock);
-  const music = mountMusic(side);
+  const music = mountMusic(side, live?.songs);
   if (live) side.append(live.panel);
   music.start();
   // iPhones ignore volume changes from a page, so pause the music there.

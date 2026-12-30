@@ -110,6 +110,10 @@
   .shake { animation: shake .4s; }
   .vote { background: var(--tile-3); color: #fff; border-color: transparent; animation: glow 1s ease-in-out infinite alternate; }
   .vote .btn:not(:disabled) { background: #fff; color: #1b1b1b; } .vote .btn:disabled { color: #fff; }
+  .finale { background: radial-gradient(circle at 50% 30%, #6b2fb3, #2b1055 75%); color: #fff; }
+  .finale .btn-subtle { color: #fff; } .finale .btn:not(.btn-subtle) { background: #fff; color: #1b1b1b; }
+  .rays { position: absolute; left: 50%; top: 45%; width: 150vmax; height: 150vmax; translate: -50% -50%; border-radius: 50%; pointer-events: none; animation: spin 24s linear infinite;
+    background: repeating-conic-gradient(rgb(255 255 255 / .1) 0 12deg, transparent 12deg 24deg); mask: radial-gradient(closest-side, #000, transparent 60%); }
   .pop { animation: pop .35s cubic-bezier(.2, 1.6, .4, 1); }
   .rise { animation: rise .25s cubic-bezier(0, 0, 0, 1); }
   .fade { animation: fade .2s; }
@@ -120,6 +124,7 @@
 @keyframes glow { to { box-shadow: 0 0 0 6px color-mix(in srgb, var(--tile-3) 35%, transparent), 0 0 40px var(--tile-3); } }
 @keyframes pop { from { scale: .6; opacity: 0 } }
 @keyframes rise { from { translate: 0 16px; opacity: 0 } }
+@keyframes spin { to { rotate: 360deg } }
 @keyframes fade { from { opacity: 0 } }
 @keyframes pulse { 40% { scale: 1.03 } }
 @keyframes grow-x { from { width: 0 } }

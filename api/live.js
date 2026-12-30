@@ -66,9 +66,9 @@ async function endRound(sql, room, round, total, force) {
 }
 
 /** Players who finished the round against all who are here. Someone who finished the whole game counts as both. */
-const countRound = (sql, room) => sql`SELECT g.open, g.round, count(p.browser)::int AS players, count(*) FILTER (WHERE (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS finished,
+const countRound = (sql, room) => sql`SELECT g.open, g.round, extract(epoch FROM g.ended_at)::float8 * 1000 AS ended, count(p.browser)::int AS players, count(*) FILTER (WHERE (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS finished,
     count(*) FILTER (WHERE p.vote = g.round AND (p.state->>'i')::int >= g.round * ${ROUND}::int)::int AS votes
-  FROM live_rooms g LEFT JOIN live_players p ON p.room = g.room AND p.seen_at > now() - ${HERE}::interval WHERE g.room = ${room} GROUP BY g.open, g.round`;
+  FROM live_rooms g LEFT JOIN live_players p ON p.room = g.room AND p.seen_at > now() - ${HERE}::interval WHERE g.room = ${room} GROUP BY g.open, g.round, g.ended_at`;
 
 /** Everything the page needs. Marks the player as present, but not the host, who only watches. `since`: last event the page has shown. */
 async function snapshot(sql, room, browser, since, total, watching) {
@@ -88,7 +88,7 @@ async function look(sql, room, browser, since, watching) {
     countRound(sql, room),
   ]);
   return {
-    open: game?.open ?? false, now: Date.now(), round: { n: game?.round ?? 1, ...tally(game?.players ?? 0, game?.finished ?? 0, game?.votes ?? 0) }, me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
+    open: game?.open ?? false, ended: game?.ended ?? null, now: Date.now(), round: { n: game?.round ?? 1, ...tally(game?.players ?? 0, game?.finished ?? 0, game?.votes ?? 0) }, me: me ?? null, total: rows[0]?.total ?? 0, rows: rows.map(({ total, ...r }) => r),
     last: events.at(-1)?.id ?? since, events: events.filter((e) => e.kind),
   };
 }
@@ -162,8 +162,8 @@ async function dropOn(sql, room, kind) {
 export const OPTIONS = preflight;
 
 /**
- * Body { browser, room, action, since? }. Every reply is a snapshot: { open, now, round, me, total, rows, last, events }, for the host also log.
- * join | state | host { password, open?, drop?, skip? } | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid } | shield { rid } | vote { round }
+ * Body { browser, room, action, since? }. Every reply is a snapshot: { open, ended, now, round, me, total, rows, last, events }, for the host also log.
+ * join | state | host { password, open?, end?, drop?, skip? } | answer { i, share, ms, power, supersonic } | box { round, choice } | steal { rid } | shake { rid } | shield { rid } | vote { round }
  * All actions may be sent again after a lost reply, they count once.
  */
 export const POST = handler(async ({ browser, room, action, since, ...body }, { ok, fail }) => {
@@ -190,8 +190,11 @@ export const POST = handler(async ({ browser, room, action, since, ...body }, { 
       await new Promise((done) => setTimeout(done, 700)); // slows down guessing
       return fail(403, 'password');
     }
-    if (typeof body.open === 'boolean') await sql`INSERT INTO live_rooms (room, open) VALUES (${room}, ${body.open}) ON CONFLICT (room) DO UPDATE SET open = excluded.open, changed_at = now()`;
+    if (typeof body.open === 'boolean') await sql`INSERT INTO live_rooms (room, open) VALUES (${room}, ${body.open}) ON CONFLICT (room) DO UPDATE SET open = excluded.open, changed_at = now(), ended_at = CASE WHEN excluded.open THEN NULL ELSE live_rooms.ended_at END`;
     if (typeof body.open === 'boolean') await sql`INSERT INTO live_log (room, name, kind, data) VALUES (${room}, 'Host', ${body.open ? 'start' : 'pause'}, '{}')`;
+    // Closes the game for good, so scores no longer change, and every page shows the podium. Starting again undoes it.
+    if (body.end === true) await sql`WITH ended AS (UPDATE live_rooms SET open = false, changed_at = now(), ended_at = now() WHERE room = ${room} AND ended_at IS NULL RETURNING room)
+      INSERT INTO live_log (room, name, kind, data) SELECT room, 'Host', 'end', '{}'::jsonb FROM ended`;
     if (Object.hasOwn(DROPS, body.drop ?? '')) await dropOn(sql, room, body.drop);
     if (Number.isInteger(body.skip) && body.skip * ROUND <= total) await endRound(sql, room, body.skip, total, true);
     extra.log = await sql`SELECT id::float8 AS id, name, kind, data, extract(epoch FROM created_at)::float8 * 1000 AS at FROM live_log WHERE room = ${room} ORDER BY id DESC LIMIT 100`;
