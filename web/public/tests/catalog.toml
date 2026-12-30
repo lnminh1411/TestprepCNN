@@ -1,6 +1,16 @@
 # Dropdown sections on the home page, in order.
 # A test joins a section when its test.toml has the same `section` text, and a group when it has the same `subject`.
 # `subjects` sets the order of the groups. A test without `subject` comes before them.
+# The first section is open, the others are closed until clicked.
+# `live` makes it a live game: everyone plays one test together from `opens` on, see docs/live-quiz.md.
+[[sections]]
+title = "Live Quiz"
+
+[sections.live]
+title = "Từ vựng: Practice Test 6"
+questions = 150
+opens = 2026-12-31T13:00:00+07:00
+
 [[sections]]
 title = "Cuối Học Kỳ 1"
 subjects = ["GDQP-AN 12", "Hóa học 12", "Sinh học 12", "Tiếng Anh 12"]

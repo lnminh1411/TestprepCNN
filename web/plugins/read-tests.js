@@ -30,6 +30,7 @@ export function readTests(dir) {
       .map((t) => ({ slug: t.slug, title: t.title, subject: t.subject, count: t.questions.filter((q) => q.kind !== 'content').length })),
     subjects: s.subjects ?? [],
     comingSoon: s.coming_soon ?? [],
+    live: s.live ? { ...s.live, opens: new Date(s.live.opens).getTime() } : null,
   }));
   for (const s of sections) if (s.subjects !== undefined && !Array.isArray(s.subjects)) errors.push(`catalog.toml: "subjects" of section "${s.title}" must be a list, like ["Hóa học 12"]`);
   for (const t of Object.values(tests)) {
